@@ -146,12 +146,108 @@ html{scroll-behavior:smooth}
 @media (max-width:640px){.ct-wrap{align-items:flex-end;padding:0}.ct-panel{max-height:100vh}}
 @media (prefers-reduced-motion:reduce){.ct-panel,.ct-scrim{animation:none}.ct-line,.ct-box input,.ct-box textarea{transition:none}}
 @media (max-width:900px){.faq-wrap{grid-template-columns:minmax(0,1fr) !important;gap:32px !important}}
+/* ===== Celular (até 640px) ===== */
+.rail-dots{display:none}
+@media (max-width:640px){
+  /* tipografia: um degrau abaixo do desktop em toda a página */
+  .m-type [style*="font-size: 1.375rem"]{font-size:1.125rem !important}
+  .m-type [style*="font-size: 1.25rem"]{font-size:1.0625rem !important}
+  .m-type [style*="font-size: 1.1875rem"]{font-size:1rem !important}
+  .m-type [style*="font-size: 1.125rem"]{font-size:1rem !important}
+  .m-type [style*="font-size: 1.0625rem"]{font-size:.9375rem !important}
+  .m-type [style*="font-size: 1rem"]{font-size:.9375rem !important}
+  .m-type [style*="font-size: clamp(1.1875rem"]{font-size:1.0625rem !important}
+  .m-type [style*="font-size: clamp(1.125rem"]{font-size:1rem !important}
+  .ss-root section:not(#ingressos) h2{font-size:1.875rem !important;line-height:1.15 !important}
+  /* espaçamentos */
+  .hdr-bar{height:64px !important;padding:0 20px !important}
+  .hdr-bar>a img{width:148px !important}
+  .m-sec{padding:64px 20px !important}
+  .m-foot{padding:56px 20px 32px !important;gap:40px !important}
+  .rod-grid{gap:32px !important}
+  /* hero */
+  .hero{min-height:0 !important}
+  .hero-in{min-height:calc(100svh - 64px) !important;padding:40px 20px 72px !important}
+  .h5-grid{gap:28px !important;padding:0 !important}
+  .hero-card{padding:24px 20px !important;gap:16px !important}
+  .hero-price{font-size:2.75rem !important}
+  .hero-vbtn{right:12px !important;bottom:12px !important}
+  .hero-vbtn button{font-size:.875rem !important}
+  /* sobre + bento */
+  .ab-wrap{gap:48px !important}
+  .ab-3d{display:none !important}
+  .ab-deco{width:72px !important;height:72px !important}
+  .ab-metrics{gap:10px !important}
+  .ab-metrics>div{padding:18px 16px !important;gap:4px !important;min-width:0}
+  .ab-metrics b{font-size:1.5rem !important;white-space:nowrap}
+  .ab-metrics>div>span{font-size:.8125rem !important}
+  .bento{gap:12px !important}
+  .bento-13{min-height:0 !important;padding:28px 24px !important}
+  .bento-13>b{font-size:4.5rem !important}
+  .bento-13 h3{font-size:1.375rem !important}
+  .bento-13>img{width:140px !important;height:140px !important}
+  .bento-video{min-height:0 !important;aspect-ratio:1/1}
+  .bento-txt{min-height:0 !important;padding:24px 22px !important;gap:10px !important}
+  .bento-txt h3{font-size:1.125rem !important;margin-top:4px !important}
+  .bento-rail .ss-tile{min-height:320px !important}
+  .bento-rail>:nth-child(1){order:1}.bento-rail>:nth-child(3){order:2}.bento-rail>:nth-child(2){order:3}
+  .bento-rail>:nth-child(5){order:4}.bento-rail>:nth-child(4){order:5}.bento-rail>:nth-child(6){order:6}
+  .bento-show{min-height:280px !important}
+  .bento-show>div:last-child{padding:24px !important}
+  .bento-show h3{font-size:1.75rem !important}
+  .mq-band{height:64px !important}
+  .mq-band [style*="font-size: 1.875rem"]{font-size:1.25rem !important}
+  .mq-band img{width:28px !important;height:28px !important}
+  .mq-band span[style*="gap: 28px"]{gap:16px !important;padding-right:16px !important}
+  .mq-ctl{padding:0 12px 0 32px !important}
+  .mq-ctl button{height:36px !important;padding:0 12px !important;font-size:.8125rem !important}
+  /* territórios */
+  .terr-wrap{gap:28px !important}
+  .terr-hdr{gap:16px !important}
+  .terr-box{min-height:0 !important}
+  .terr-box>div{padding:24px 20px !important;gap:14px !important}
+  .terr-box h3{font-size:1.0625rem !important;-webkit-hyphens:auto;hyphens:auto}
+  .terr-box>div>div:first-child{align-items:flex-start !important}
+  .terr-box>div>div:first-child>div{flex-direction:column;align-items:flex-start !important;gap:2px !important;min-width:0}
+  .terr-box .terr-stat{font-size:2.5rem !important}
+  .terr-box>svg{width:88px !important;height:88px !important;top:64px !important}
+  .terr-cta{padding:24px 20px 28px !important;gap:20px !important}
+  .terr-cta>p{font-size:1.375rem !important}
+  .terr-cta>div{width:100%;align-items:stretch !important}
+  .terr-cta .ss-btn{justify-content:center;height:52px !important;padding:0 20px !important;font-size:1rem !important}
+  .terr-cta>div>span{font-size:.6875rem !important;letter-spacing:.08em !important;text-align:center}
+  /* depoimentos */
+  .dep-stack{display:contents !important}
+  .dep-video{min-height:440px !important;padding:24px 22px !important}
+  .dep-video blockquote{font-size:1.125rem !important;line-height:1.4 !important}
+  .dep-play,.dep-play:hover{left:22px !important;top:22px !important;transform:none !important;width:56px !important;height:56px !important}
+  .dep-side{min-height:0 !important;padding:24px 22px !important}
+  .dep-side blockquote{font-size:1rem !important}
+  /* faq */
+  .faq summary{min-height:60px !important;gap:16px !important;padding:14px 0 !important}
+  .faq summary+p{padding:0 0 20px !important}
+  /* carrosséis com swipe */
+  .rail{position:relative;display:flex !important;gap:12px !important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:20px;margin:0 -20px !important;padding:4px 20px 8px !important;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+  .rail::-webkit-scrollbar{display:none}
+  .rail>*,.rail>.dep-stack>*{flex:0 0 84% !important;max-width:none !important;scroll-snap-align:start;scroll-snap-stop:always;box-sizing:border-box;transition:opacity .5s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.16,1,.3,1),border-color .4s !important}
+  .spk-grid.rail>*{flex-basis:62% !important}
+  .rail.is-ready>:not(.is-on),.rail.is-ready>.dep-stack>:not(.is-on){opacity:.55;transform:scale(.95)}
+  .rail-dots{display:flex;justify-content:center;margin-top:-4px}
+  .rail-dots button{display:flex;align-items:center;justify-content:center;width:22px;height:28px;padding:0;border:0;background:none;cursor:pointer;transition:width .45s cubic-bezier(.16,1,.3,1)}
+  .rail-dots button::before{content:"";display:block;width:100%;max-width:8px;height:8px;border-radius:999px;background:rgba(0,0,73,.22);transition:max-width .45s cubic-bezier(.16,1,.3,1),background-color .3s}
+  .rail-dots button[aria-current="true"]{width:40px}
+  .rail-dots button[aria-current="true"]::before{max-width:28px;background:#40c1ac}
+  .rail-dots.dark button::before{background:rgba(255,255,255,.3)}
+  .rail-dots.dark button[aria-current="true"]::before{background:#40c1ac}
+  .rail-dots button:focus-visible{outline:2px solid #40c1ac;outline-offset:0}
+}
+@media (max-width:640px) and (prefers-reduced-motion:reduce){.rail{scroll-behavior:auto}.rail>*,.rail>.dep-stack>*,.rail-dots button,.rail-dots button::before{transition:none !important}}
 </style>
 </helmet>
-<div class="ss-root" style="width: 100%; min-height: 900px; background: #000049; color: #ffffff; font-family: 'Lexend Exa', ui-sans-serif, system-ui, sans-serif; font-weight: 300; letter-spacing: -0.08em; -webkit-font-smoothing: antialiased">
+<div class="ss-root m-type" style="width: 100%; min-height: 900px; background: #000049; color: #ffffff; font-family: 'Lexend Exa', ui-sans-serif, system-ui, sans-serif; font-weight: 300; letter-spacing: -0.08em; -webkit-font-smoothing: antialiased">
 
   <header style="position: relative; z-index: 20; background: #000049; color: #ffffff">
-    <div style="display: flex; height: 72px; align-items: center; justify-content: space-between; gap: 24px; padding: 0 32px; box-sizing: border-box">
+    <div class="hdr-bar" style="display: flex; height: 72px; align-items: center; justify-content: space-between; gap: 24px; padding: 0 32px; box-sizing: border-box">
       <a href="#" aria-label="Smart Summit 2027 — início" style="display: block; flex-shrink: 0">
         <img src="/_blob/9c15be54f44445a798db00c619915548" alt="Smart Summit 2027 — 10 anos" width="176" height="43" style="display: block; width: 176px; height: auto">
       </a>
@@ -189,7 +285,7 @@ html{scroll-behavior:smooth}
     </sc-if>
   </header>
 
-  <section aria-label="Abertura" style="position: relative; isolation: isolate; min-height: 828px; overflow: hidden; background: #000049; color: #ffffff">
+  <section class="hero" aria-label="Abertura" style="position: relative; isolation: isolate; min-height: 828px; overflow: hidden; background: #000049; color: #ffffff">
     <video ref="{{setVideo}}" src="/_blob/c1f50965ea8e0e169676fb5498511ec0" poster="/_blob/ea15a52903580faad2b880b2b28e7e05" autoplay="" muted="" loop="" playsinline="" preload="metadata" aria-hidden="true" style="position: absolute; inset: 0; z-index: -3; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.1)"></video>
     <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -2; background: #000049; mix-blend-mode: color"></div>
     <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: rgba(0,0,73,.6)"></div>
@@ -199,7 +295,7 @@ html{scroll-behavior:smooth}
       <h1 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: -1px">Smart Summit 2027, 10 anos. Conectando Mercados. Movimentando o Futuro. 4 e 5 de março, ExpoRio.</h1>
     </sc-if>
 
-    <div style="position: relative; display: flex; min-height: 828px; align-items: center; justify-content: center; padding: 64px 40px; box-sizing: border-box">
+    <div class="hero-in" style="position: relative; display: flex; min-height: 828px; align-items: center; justify-content: center; padding: 64px 40px; box-sizing: border-box">
 
       <sc-if value="{{isCount}}" hint-placeholder-val="{{ false }}">
         <div class="pop" aria-hidden="true" style="display: flex; flex-direction: column; align-items: center">
@@ -237,12 +333,12 @@ html{scroll-behavior:smooth}
             <p style="margin: 0; font-size: clamp(1.125rem, 2vw, 1.75rem); letter-spacing: -0.04em"><b>4 e 5 de março</b> · ExpoRio</p>
           </div>
 
-          <div class="rise" style="display: flex; flex-direction: column; gap: 20px; border: 1px solid rgba(255,255,255,.2); background: rgba(0,0,73,.78); backdrop-filter: blur(12px); padding: 36px; animation-delay: .25s">
+          <div class="rise hero-card" style="display: flex; flex-direction: column; gap: 20px; border: 1px solid rgba(255,255,255,.2); background: rgba(0,0,73,.78); backdrop-filter: blur(12px); padding: 36px; animation-delay: .25s">
             <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; font-size: 1rem; letter-spacing: -0.04em">
               <span style="font-weight: 600; color: #40c1ac">Ingresso VIP · pré-venda</span>
             </div>
             <p style="display: flex; align-items: flex-end; gap: 12px; margin: 0">
-              <span style="font-size: clamp(3rem, 6vw, 4.5rem); font-weight: 600; line-height: 1">{{priceLabel}}</span>
+              <span class="hero-price" style="font-size: clamp(3rem, 6vw, 4.5rem); font-weight: 600; line-height: 1">{{priceLabel}}</span>
               <span style="padding-bottom: 4px; font-size: 1.125rem; font-weight: 600; color: #40c1ac">hoje</span>
             </p>
             <div role="progressbar" aria-label="Ingressos vendidos" aria-valuemin="0" aria-valuemax="{{total}}" aria-valuenow="{{soldCount}}" style="height: 6px; width: 100%; border-radius: 999px; background: rgba(255,255,255,.1)">
@@ -279,7 +375,7 @@ html{scroll-behavior:smooth}
       </sc-if>
     </div>
 
-    <div style="position: absolute; right: 32px; bottom: 32px; z-index: 10">
+    <div class="hero-vbtn" style="position: absolute; right: 32px; bottom: 32px; z-index: 10">
       <button class="ss-ghost" type="button" aria-pressed="{{paused}}" onClick="{{toggleVideo}}" style="display: inline-flex; height: 40px; align-items: center; padding: 0 16px; border: 0; background: transparent; color: rgba(255,255,255,.8); font-family: inherit; font-weight: 600; font-size: 1rem; letter-spacing: -0.08em; cursor: pointer">{{videoLabel}}</button>
     </div>
   </section>
@@ -290,10 +386,10 @@ html{scroll-behavior:smooth}
       <div class="ss-pattern-row"><div class="ss-pattern-track" style="background-image: url(/_blob/878445d9d1dab55816236ac72865a08e)"></div></div>
       <div class="ss-pattern-row" data-dir="rev"><div class="ss-pattern-track" style="background-image: url(/_blob/8b3249bea5b9f2fdc796c2beaff37ad2)"></div></div>
     </div>
-    <img data-parallax="-0.18" src="/_blob/c5c46ffe8f9a49c62a491adc0b85c41d" alt="" aria-hidden="true" style="position: absolute; left: -48px; top: 844px; width: 140px; height: 140px; opacity: .9; pointer-events: none">
-    <img data-parallax="-0.25" src="/_blob/8064ad79f3164244b5aca741d13bf977" alt="" aria-hidden="true" style="position: absolute; right: -24px; top: 1204px; width: 96px; height: 96px; pointer-events: none">
+    <img class="ab-deco" data-parallax="-0.18" src="/_blob/c5c46ffe8f9a49c62a491adc0b85c41d" alt="" aria-hidden="true" style="position: absolute; left: -48px; top: 844px; width: 140px; height: 140px; opacity: .9; pointer-events: none">
+    <img class="ab-deco" data-parallax="-0.25" src="/_blob/8064ad79f3164244b5aca741d13bf977" alt="" aria-hidden="true" style="position: absolute; right: -24px; top: 1204px; width: 96px; height: 96px; pointer-events: none">
 
-    <div style="position: relative; max-width: 1280px; margin: 0 auto; padding: 120px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 80px">
+    <div class="m-sec ab-wrap" style="position: relative; max-width: 1280px; margin: 0 auto; padding: 120px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 80px">
 
       <div class="ab-intro" style="display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: center">
         <div style="display: flex; flex-direction: column; gap: 20px">
@@ -321,24 +417,25 @@ html{scroll-behavior:smooth}
 
       <div class="bento" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px">
 
-        <div style="grid-column: span 5; position: relative; overflow: hidden; min-height: 440px; padding: 40px; box-sizing: border-box; background: #4e008e; color: #ffffff; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px">
+        <div class="bento-13" style="grid-column: span 5; position: relative; overflow: hidden; min-height: 440px; padding: 40px; box-sizing: border-box; background: #4e008e; color: #ffffff; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px">
           <img data-parallax="-0.1" src="/_blob/66fe0da192041e25301225affa19095f" alt="" aria-hidden="true" style="position: absolute; right: -40px; top: -40px; width: 200px; height: 200px">
           <b style="position: relative; font-size: clamp(6rem, 10vw, 9rem); font-weight: 600; line-height: 1; color: #40c1ac">13</b>
           <h3 style="position: relative; margin: 0; font-size: 1.75rem; font-weight: 600">Áreas &amp; Palcos de conteúdo</h3>
           <p style="position: relative; margin: 0; font-size: 1.0625rem; color: rgba(255,255,255,.85); letter-spacing: -0.04em">Conteúdo o dia inteiro, com palestras, painéis e debates para todo perfil de profissional.</p>
         </div>
-        <div class="ss-tile" style="grid-column: span 7; position: relative; overflow: hidden; min-height: 440px; background: #000049">
+        <div class="ss-tile bento-video" style="grid-column: span 7; position: relative; overflow: hidden; min-height: 440px; background: #000049">
           <video data-parallax="0.08" ref="{{setVideo2}}" src="/_blob/c1f50965ea8e0e169676fb5498511ec0" poster="/_blob/ea15a52903580faad2b880b2b28e7e05" autoplay="" muted="" loop="" playsinline="" preload="metadata" aria-label="Aftermovie do Smart Summit 2025" style="position: absolute; left: 0; top: -15%; width: 100%; height: 130%; object-fit: cover"></video>
           <button class="ss-ghost" type="button" aria-pressed="{{v2Paused}}" onClick="{{toggleVideo2}}" style="position: absolute; right: 16px; bottom: 16px; z-index: 2; display: inline-flex; height: 40px; align-items: center; padding: 0 14px; border: 0; background: rgba(0,0,73,.55); color: #ffffff; font-family: inherit; font-weight: 600; font-size: 0.875rem; letter-spacing: -0.04em; cursor: pointer; backdrop-filter: blur(8px)">{{v2Label}}</button>
         </div>
 
-        <div style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
+        <div class="bento-rail rail" data-rail="bento" ref="{{setRail}}" role="group" aria-roledescription="carrossel" aria-label="Experiências do evento" style="display: contents">
+        <div class="bento-txt" style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
           <svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 28px; width: 21px"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>
           <h3 style="margin: 8px 0 0; font-size: 1.375rem; font-weight: 600">Conhecimento e tendências</h3>
           <p style="margin: 0; font-size: 1.0625rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em">Antecipe as transformações que vão definir o futuro.</p>
           <p style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Acesse ideias, estratégias e perspectivas de grandes nomes do mercado. Descubra tendências, amplie sua visão e prepare-se para as oportunidades que estão surgindo.</p>
         </div>
-        <div style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
+        <div class="bento-txt" style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
           <svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 28px; width: 21px"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>
           <h3 style="margin: 8px 0 0; font-size: 1.375rem; font-weight: 600">Networking e conexões estratégicas</h3>
           <p style="margin: 0; font-size: 1.0625rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em">Esteja onde as conexões certas acontecem.</p>
@@ -351,20 +448,22 @@ html{scroll-behavior:smooth}
         <div class="ss-tile" style="grid-column: span 4; position: relative; overflow: hidden; min-height: 300px; background: #000049">
           <img data-parallax="0.08" src="/_blob/5af86e19af0d495961cf533bb219cfdd" alt="Painel de debate no palco do Smart Summit 2025" style="position: absolute; left: 0; top: -15%; width: 100%; height: 130%; object-fit: cover">
         </div>
-        <div style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
+        <div class="bento-txt" style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
           <svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 28px; width: 21px"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>
           <h3 style="margin: 8px 0 0; font-size: 1.375rem; font-weight: 600">Negócios e oportunidades</h3>
           <p style="margin: 0; font-size: 1.0625rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em">Transforme ideias e conexões em novos negócios.</p>
           <p style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Descubra soluções, conheça empresas inovadoras, encontre potenciais parceiros e identifique oportunidades para expandir sua atuação e gerar resultados.</p>
         </div>
-        <div style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
+        <div class="bento-txt" style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
           <svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 28px; width: 21px"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>
           <h3 style="margin: 8px 0 0; font-size: 1.375rem; font-weight: 600">Tecnologia, IA e alta performance</h3>
           <p style="margin: 0; font-size: 1.0625rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em">Prepare-se para fazer mais, inovar e ir além.</p>
           <p style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Explore as possibilidades da inteligência artificial, conheça novas tecnologias e descubra ferramentas e estratégias para elevar sua produtividade, desenvolver habilidades e transformar resultados.</p>
         </div>
+        </div>
+        <div class="rail-dots" data-for="bento"></div>
 
-        <div class="ss-tile" style="grid-column: span 12; position: relative; overflow: hidden; min-height: 360px; background: #000049; color: #ffffff; display: flex; flex-direction: column; justify-content: flex-end">
+        <div class="ss-tile bento-show" style="grid-column: span 12; position: relative; overflow: hidden; min-height: 360px; background: #000049; color: #ffffff; display: flex; flex-direction: column; justify-content: flex-end">
           <img data-parallax="0.1" src="/_blob/e56861f30a68db2c27faf80554349c9b" alt="" aria-hidden="true" style="position: absolute; left: 0; top: -15%; width: 100%; height: 130%; object-fit: cover">
           <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,73,.95) 10%, rgba(0,0,73,.35) 70%, rgba(0,0,73,.1))"></div>
           <div style="position: relative; display: flex; flex-direction: column; gap: 12px; padding: 40px">
@@ -376,7 +475,7 @@ html{scroll-behavior:smooth}
       </div>
     </div>
 
-    <div style="position: relative; display: flex; align-items: center; height: 96px; overflow: hidden; background: #4e008e; color: #ffffff">
+    <div class="mq-band" style="position: relative; display: flex; align-items: center; height: 96px; overflow: hidden; background: #4e008e; color: #ffffff">
       <div role="img" aria-label="Investimentos, Negócios, Oportunidades, Rio de Janeiro, 10 anos" style="flex: 1; min-width: 0; overflow: hidden">
         <div ref="{{setTrack}}" style="display: flex; width: max-content; will-change: transform">
           <sc-for list="{{marquee}}" as="w" hint-placeholder-count="10">
@@ -389,14 +488,14 @@ html{scroll-behavior:smooth}
         </div>
       </div>
       <sc-if value="{{showMqBtn}}" hint-placeholder-val="{{ true }}">
-        <div style="position: absolute; right: 0; top: 0; bottom: 0; display: flex; align-items: center; padding: 0 24px 0 56px; background: linear-gradient(90deg, rgba(78,0,142,0), #4e008e 40%)">
+        <div class="mq-ctl" style="position: absolute; right: 0; top: 0; bottom: 0; display: flex; align-items: center; padding: 0 24px 0 56px; background: linear-gradient(90deg, rgba(78,0,142,0), #4e008e 40%)">
           <button type="button" aria-pressed="{{mqPaused}}" onClick="{{toggleMarquee}}" style="display: inline-flex; height: 44px; align-items: center; padding: 0 16px; border: 0; background: #ffffff; color: #000049; font-family: inherit; font-weight: 600; font-size: 0.9375rem; letter-spacing: -0.04em; cursor: pointer; white-space: nowrap">{{mqLabel}}</button>
         </div>
       </sc-if>
     </div>
   </section>
 
-  <section id="territorios" aria-labelledby="terr-titulo" style="position: relative; isolation: isolate; overflow: hidden; background: #000049; color: #ffffff; padding: 96px 48px; box-sizing: border-box">
+  <section id="territorios" class="m-sec" aria-labelledby="terr-titulo" style="position: relative; isolation: isolate; overflow: hidden; background: #000049; color: #ffffff; padding: 96px 48px; box-sizing: border-box">
     <div class="terr-gridbg" aria-hidden="true"></div>
     <sc-if value="{{terrRadar}}" hint-placeholder-val="{{ true }}">
       <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; overflow: hidden">
@@ -413,7 +512,7 @@ html{scroll-behavior:smooth}
     </div>
     </sc-if>
 
-    <div style="max-width: 1344px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+    <div class="terr-wrap" style="max-width: 1344px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
       <div class="terr-hdr" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: end">
         <div style="display: flex; flex-direction: column; gap: 16px">
           <p style="display: inline-flex; align-items: center; gap: 12px; margin: 0; font-size: 1rem; letter-spacing: -0.04em"><span aria-hidden="true" style="display: block; width: 32px; height: 2px; background: #40c1ac"></span>Os territórios de conteúdo</p>
@@ -424,7 +523,7 @@ html{scroll-behavior:smooth}
         </div>
       </div>
 
-      <ul class="terr-grid" aria-label="Territórios" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none">
+      <ul class="terr-grid rail" data-rail="terr" ref="{{setRail}}" aria-roledescription="carrossel" aria-label="Territórios" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none">
         <sc-for list="{{terrs}}" as="t" hint-placeholder-count="5">
           <li class="terr-box" style="position: relative; grid-column: span {{t.span}}; display: flex; min-height: 420px; overflow: hidden; isolation: isolate; border: 1px solid rgba(255,255,255,.15); background: rgba(255,255,255,.07); backdrop-filter: blur(24px); box-shadow: inset 0 1px 0 rgba(255,255,255,.25); --d: {{t.delay}}; --c: {{t.color}}">
             <svg viewBox="0 0 154 154" aria-hidden="true" style="position: absolute; right: -24px; top: 72px; width: 112px; height: 112px; opacity: .35; overflow: visible; pointer-events: none"><circle class="alvo-rip" cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="2"></circle><circle class="alvo-rip r2" cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="2"></circle><circle class="alvo-rip r3" cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="2"></circle><circle cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="34"></circle></svg>
@@ -445,6 +544,7 @@ html{scroll-behavior:smooth}
           </li>
         </sc-for>
       </ul>
+      <div class="rail-dots dark" data-for="terr"></div>
       <div class="terr-cta" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; padding: 36px 40px; border: 1px solid rgba(64,193,172,.35); background: linear-gradient(90deg, rgba(78,0,142,.45), rgba(64,193,172,.12)); box-sizing: border-box">
         <span class="hud tl" aria-hidden="true"></span><span class="hud br" aria-hidden="true"></span>
         <p style="display: flex; flex-direction: column; gap: 6px; margin: 0; font-size: clamp(1.5rem, 1rem + 1.6vw, 2.5rem); font-weight: 300; line-height: 1.15; text-wrap: balance">O futuro não vai esperar. <b style="color: #40c1ac">Você vai fazer parte dessa transformação?</b></p>
@@ -457,7 +557,7 @@ html{scroll-behavior:smooth}
   </section>
 
   <sc-if value="{{showSpeakers}}" hint-placeholder-val="{{ true }}">
-  <section id="palestrantes" aria-labelledby="spk-titulo" style="background: #ffffff; color: #000049; padding: 120px 40px; box-sizing: border-box">
+  <section id="palestrantes" class="m-sec" aria-labelledby="spk-titulo" style="background: #ffffff; color: #000049; padding: 120px 40px; box-sizing: border-box">
     <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
       <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
         <div style="display: flex; flex-direction: column; gap: 16px">
@@ -466,7 +566,7 @@ html{scroll-behavior:smooth}
         </div>
         <p style="margin: 0; max-width: 26rem; font-size: 1rem; color: rgba(0,0,73,.72); letter-spacing: -0.04em">{{spkNote}}</p>
       </div>
-      <ul class="spk-grid">
+      <ul class="spk-grid rail" data-rail="spk" ref="{{setRail}}" aria-roledescription="carrossel" aria-label="Palestrantes">
         <sc-for list="{{speakers}}" as="p" hint-placeholder-count="8">
           <li class="spk-card">
             <div class="spk-ph">
@@ -480,12 +580,13 @@ html{scroll-behavior:smooth}
           </li>
         </sc-for>
       </ul>
+      <div class="rail-dots" data-for="spk"></div>
     </div>
   </section>
   </sc-if>
 
   <sc-if value="{{showProg}}" hint-placeholder-val="{{ true }}">
-  <section id="programacao" aria-labelledby="prog-titulo" style="background: #f6f6fa; color: #000049; padding: 120px 40px; box-sizing: border-box">
+  <section id="programacao" class="m-sec" aria-labelledby="prog-titulo" style="background: #f6f6fa; color: #000049; padding: 120px 40px; box-sizing: border-box">
     <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
       <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
         <div style="display: flex; flex-direction: column; gap: 16px">
@@ -611,14 +712,14 @@ html{scroll-behavior:smooth}
     </div>
   </section>
 
-  <section id="depoimentos" aria-labelledby="dep-titulo" style="position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(60% 50% at 30% 0%, rgba(78,0,142,.75), transparent 70%), radial-gradient(45% 55% at 85% 60%, rgba(78,0,142,.45), transparent 70%), #000049; color: #ffffff; padding: 112px 40px 120px; box-sizing: border-box">
+  <section id="depoimentos" class="m-sec" aria-labelledby="dep-titulo" style="position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(60% 50% at 30% 0%, rgba(78,0,142,.75), transparent 70%), radial-gradient(45% 55% at 85% 60%, rgba(78,0,142,.45), transparent 70%), #000049; color: #ffffff; padding: 112px 40px 120px; box-sizing: border-box">
     <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
       <div style="display: flex; flex-direction: column; gap: 16px">
         <p style="display: inline-flex; align-items: center; gap: 12px; margin: 0; font-size: 1rem; font-weight: 600; letter-spacing: -0.04em"><span aria-hidden="true" style="display: block; width: 32px; height: 2px; background: #40c1ac"></span>Depoimentos</p>
         <h2 id="dep-titulo" style="margin: 0; max-width: 52rem; font-size: clamp(2rem, 1.1rem + 3.2vw, 3.75rem); font-weight: 300; line-height: 1.12; text-wrap: balance">O que fica depois de <b>dois dias de</b> <b>SmartSummit</b></h2>
       </div>
 
-      <div class="dep-grid" style="display: grid; grid-template-columns: minmax(0, 2.06fr) minmax(0, 1fr); gap: 24px">
+      <div class="dep-grid rail" data-rail="dep" ref="{{setRail}}" role="group" aria-roledescription="carrossel" aria-label="Depoimentos" style="display: grid; grid-template-columns: minmax(0, 2.06fr) minmax(0, 1fr); gap: 24px">
         <figure class="dep-video" style="position: relative; overflow: hidden; isolation: isolate; margin: 0; min-height: 540px; display: flex; flex-direction: column; justify-content: flex-end; padding: 36px; box-sizing: border-box; border: 1px solid rgba(255,255,255,.18); background: #000049">
           <img src="/_blob/00db1dbf62d47b7a83fd4b7e42c1bda6" alt="" aria-hidden="true" style="position: absolute; inset: 0; z-index: -3; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05)">
           <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -2; background: #000049; mix-blend-mode: color"></div>
@@ -631,7 +732,7 @@ html{scroll-behavior:smooth}
           <figcaption style="font-size: 0.9375rem; letter-spacing: -0.04em"><b>Rafale Mendes</b> · <span style="color: #40c1ac">Diretor de Marketing</span></figcaption>
         </figure>
 
-        <div style="display: flex; flex-direction: column; gap: 24px">
+        <div class="dep-stack" style="display: flex; flex-direction: column; gap: 24px">
         <figure class="dep-side" style="position: relative; overflow: hidden; margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: 28px; box-sizing: border-box; min-height: 258px; border: 1px solid rgba(255,255,255,.18); background: radial-gradient(120% 90% at 30% 100%, rgba(64,193,172,.14), transparent 60%), rgba(255,255,255,.04)">
           <blockquote style="margin: 0; font-size: 1.0625rem; line-height: 1.5; letter-spacing: -0.04em">“Um evento que me fez conectar com ideias, pessoas e negócios. Saí com insights práticos para aplicar no meu dia a dia.”</blockquote>
           <figcaption style="display: flex; flex-direction: column; gap: 4px; font-size: 0.9375rem; letter-spacing: -0.04em">
@@ -648,10 +749,11 @@ html{scroll-behavior:smooth}
         </figure>
         </div>
       </div>
+      <div class="rail-dots dark" data-for="dep"></div>
     </div>
   </section>
 
-  <section id="faq" aria-labelledby="faq-titulo" style="background: #ffffff; color: #000049; padding: 120px 40px; box-sizing: border-box">
+  <section id="faq" class="m-sec" aria-labelledby="faq-titulo" style="background: #ffffff; color: #000049; padding: 120px 40px; box-sizing: border-box">
     <div class="faq-wrap" style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start">
       <div style="display: flex; flex-direction: column; gap: 16px">
         <p style="display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em"><svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 16px; width: 12px"><polygon points="0,0 65,0 115,78 50,78" fill="#40c1ac"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#2b9d8b"></polygon></svg>FAQ</p>
@@ -695,7 +797,7 @@ html{scroll-behavior:smooth}
     </div>
   </section>
 
-  <section id="patrocinadores" aria-labelledby="pat-titulo" style="background: #f6f6fa; color: #000049; padding: 120px 40px; box-sizing: border-box">
+  <section id="patrocinadores" class="m-sec" aria-labelledby="pat-titulo" style="background: #f6f6fa; color: #000049; padding: 120px 40px; box-sizing: border-box">
     <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
       <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
         <div style="display: flex; flex-direction: column; gap: 16px">
@@ -735,7 +837,7 @@ html{scroll-behavior:smooth}
   <footer aria-labelledby="rod-titulo" style="position: relative; overflow: hidden; background: #000049; color: #ffffff">
     <div aria-hidden="true" style="height: 6px; background: linear-gradient(90deg, #4e008e, #40c1ac)"></div>
     <img src="/_blob/4fbb552ad3683095680d1d7bc794a5c3" alt="" aria-hidden="true" style="position: absolute; right: -80px; bottom: -120px; width: 520px; height: auto; opacity: .06; pointer-events: none">
-    <div style="position: relative; max-width: 1280px; margin: 0 auto; padding: 88px 40px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 64px">
+    <div class="m-foot" style="position: relative; max-width: 1280px; margin: 0 auto; padding: 88px 40px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 64px">
       <h2 id="rod-titulo" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Rodapé institucional</h2>
       <div class="rod-grid" style="display: grid; grid-template-columns: minmax(0,1.4fr) repeat(3, minmax(0,1fr)); gap: 48px">
         <div style="display: flex; flex-direction: column; gap: 24px; max-width: 26rem">
@@ -862,6 +964,68 @@ class Component extends DCLogic {
         const f = el.querySelector('input:not([disabled]),textarea:not([disabled])') || el.querySelector('button');
         if (f) f.focus();
       }, 30);
+    };
+    // Carrosséis com swipe no celular (.rail): no desktop o mesmo markup segue em grid.
+    // Chamado a cada render pelo ref; a configuração roda uma vez por elemento.
+    this.setRail = (el) => {
+      if (!el || typeof window === 'undefined') return;
+      if (el.__rail) { el.__rail.sync(); return; }
+      const items = () => Array.from(el.children)
+        .flatMap((c) => (getComputedStyle(c).display === 'contents' ? Array.from(c.children) : [c]))
+        .sort((a, b) => a.offsetLeft - b.offsetLeft);
+      const dots = el.parentElement && el.parentElement.querySelector('.rail-dots[data-for="' + el.getAttribute('data-rail') + '"]');
+      const isRail = () => getComputedStyle(el).overflowX !== 'visible' && el.scrollWidth > el.clientWidth + 4;
+      const goTo = (i) => {
+        const it = items()[i];
+        if (it) el.scrollTo({ left: it.offsetLeft - parseFloat(getComputedStyle(el).paddingLeft || 0), behavior: this.reduced() ? 'auto' : 'smooth' });
+      };
+      let idx = -1;
+      const sync = () => {
+        const list = items();
+        const on = list.length > 1 && isRail();
+        el.classList.toggle('is-ready', on);
+        let cur = 0;
+        if (on) {
+          const pad = parseFloat(getComputedStyle(el).paddingLeft || 0);
+          if (el.scrollLeft >= el.scrollWidth - el.clientWidth - 4) cur = list.length - 1;
+          else {
+            let best = Infinity;
+            list.forEach((it, i) => { const d = Math.abs(it.offsetLeft - pad - el.scrollLeft); if (d < best) { best = d; cur = i; } });
+          }
+        }
+        list.forEach((it, i) => it.classList.toggle('is-on', !on || i === cur));
+        if (dots) {
+          if (dots.childElementCount !== (on ? list.length : 0)) {
+            dots.textContent = '';
+            if (on) list.forEach((_, i) => {
+              const b = document.createElement('button');
+              b.type = 'button';
+              b.setAttribute('aria-label', 'Ir para o card ' + (i + 1) + ' de ' + list.length);
+              b.addEventListener('click', () => goTo(i));
+              dots.appendChild(b);
+            });
+            idx = -1;
+          }
+          if (cur !== idx) Array.from(dots.children).forEach((b, i) => b.setAttribute('aria-current', i === cur ? 'true' : 'false'));
+        }
+        idx = cur;
+      };
+      let raf = 0;
+      const onScroll = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; sync(); }); };
+      el.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll);
+      // Dica de swipe: na primeira vez que o carrossel aparece, ele "puxa" um pouco para o lado e volta.
+      if (typeof IntersectionObserver !== 'undefined') {
+        const io = new IntersectionObserver(([e]) => {
+          if (!e.isIntersecting) return;
+          io.disconnect();
+          if (!isRail() || el.scrollLeft > 0 || this.reduced() || !el.animate) return;
+          el.animate([{ transform: 'none' }, { transform: 'translateX(-56px)', offset: 0.45 }, { transform: 'none' }], { duration: 1100, delay: 250, easing: 'cubic-bezier(.65,0,.35,1)' });
+        }, { threshold: 0.6 });
+        io.observe(el);
+      }
+      el.__rail = { sync };
+      sync();
     };
   }
   reduced() {
@@ -1313,6 +1477,7 @@ class Component extends DCLogic {
         { value: '+' + fmt(85), label: 'Parceiros' },
         { value: fmt(5500) + 'm²', label: 'de estrutura' },
       ],
+      setRail: this.setRail,
       setAbout: (el) => { if (el && el !== this.about) { this.about = el; this.parallax(); } },
       setMetrics: (el) => { if (el && el !== this.metricsEl) { this.metricsEl = el; this.watchMetrics(); } },
       isCount: phase === 'count', isLogo: phase === 'logo', isInfo: phase === 'info', notInfo: phase !== 'info',
