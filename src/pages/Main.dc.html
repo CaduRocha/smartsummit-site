@@ -851,6 +851,18 @@ class Component extends DCLogic {
     super(props);
     this.state = { phase: 'count', n: 1, now: Date.now(), menuOpen: false, paused: false, cu: 1, mqPaused: false, terrHover: null, terrSel: 'investimentos', terrColors: true, tixMode: 'indiv', tixLine: 'vip', contactOpen: false, ctSent: false, ctErr: {}, ctName: '', ctSending: false, remote: null, progDay: 0 };
     this.timers = [];
+    // Ref estável: criado uma vez só. Se fosse recriado a cada render (o relógio re-renderiza a cada 1s),
+    // o React chamaria o ref de novo e o foco inicial roubaria o foco do campo que o usuário clicou.
+    this.setContactPanel = (el) => {
+      if (!el) { this.ctPanel = null; return; }
+      if (el === this.ctPanel) return;
+      this.ctPanel = el;
+      setTimeout(() => {
+        if (this.ctPanel !== el || el.contains(document.activeElement)) return;
+        const f = el.querySelector('input:not([disabled]),textarea:not([disabled])') || el.querySelector('button');
+        if (f) f.focus();
+      }, 30);
+    };
   }
   reduced() {
     return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1161,7 +1173,7 @@ class Component extends DCLogic {
       contactOpen: this.state.contactOpen, ctSent: this.state.ctSent, ctSendingAttr: this.state.ctSending ? true : null, ctSendLabel: this.state.ctSending ? 'Enviando…' : 'Enviar mensagem', ctForm: !this.state.ctSent, ctErr, ctName: this.state.ctName,
       openContact: (e) => { this.ctTrigger = e && e.currentTarget; this.setState({ contactOpen: true, ctSent: false, ctErr: {} }); document.documentElement.style.overflow = 'hidden'; },
       closeContact: () => { this.setState({ contactOpen: false }); document.documentElement.style.overflow = ''; const t = this.ctTrigger; if (t && t.focus) setTimeout(() => t.focus(), 0); },
-      setContactPanel: (el) => { if (el && el !== this.ctPanel) { this.ctPanel = el; setTimeout(() => { const f = el.querySelector('input,textarea,button'); if (f) f.focus(); }, 30); } if (!el) this.ctPanel = null; },
+      setContactPanel: this.setContactPanel,
       contactKey: (e) => {
         if (e.key === 'Escape') { e.preventDefault(); contactVals.closeContact(); return; }
         if (e.key !== 'Tab' || !this.ctPanel) return;

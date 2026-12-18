@@ -4,7 +4,8 @@
   "description": "Site Smart Summit 2027 (gerado das páginas do canvas)",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "preview": "npx --yes serve dist -l 4173"
+    "preview": "npx --yes serve dist -l 4173",
+    "dev": "node scripts/build.mjs && npx --yes serve dist -l 4173"
   },
   "keywords": [],
   "author": "",
@@ -12,6 +13,7 @@
   "dependencies": {
     "linkedom": "^0.18.15"
   },
+  
   "private": true,
   "type": "commonjs"
 }
