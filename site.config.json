@@ -1,0 +1,67 @@
+{
+  "siteUrl": "https://smartsummit.com.br",
+  "pixelId": "648474480088837",
+  "ga4Id": "G-T7FQ6070KT",
+  "googleAdsId": "",
+  "googleAdsCheckoutLabel": "",
+  "googleAdsLeadLabel": "",
+  "crossDomains": [
+    "sympla.com.br",
+    "www.sympla.com.br"
+  ],
+  "supabaseUrl": "https://poyquutntlnvbjfreuge.supabase.co",
+  "supabaseAnonKey": "",
+  "eventSlug": "smartsummit-2027",
+  "pages": [
+    {
+      "src": "Main.dc.html",
+      "out": "index.html",
+      "path": "/",
+      "pageName": "home",
+      "title": "Smart Summit 2027 · 10 anos | 4 e 5 de março no ExpoRio, Rio de Janeiro",
+      "description": "O maior encontro de investimentos, negócios e inovação do Rio chega à 10ª edição. Dois dias no ExpoRio com palestrantes, feira de negócios, plenária e show. Garanta seu ingresso na pré-venda.",
+      "ogImage": "/assets/ea15a52903580faad2b880b2b28e7e05.webp",
+      "event": true,
+      "index": true
+    },
+    {
+      "src": "Patrocine.dc.html",
+      "out": "patrocine/index.html",
+      "path": "/patrocine/",
+      "pageName": "patrocine",
+      "title": "Patrocine o Smart Summit 2027 · Cotas e Media Kit",
+      "description": "Coloque sua marca na edição de 10 anos do Smart Summit. Conheça as cotas Master, Prime, Smart Pro, Smart, Basic Pro e Basic e baixe o Media Kit 2027.",
+      "ogImage": "/assets/e96e045c74123e57f3e6ecf0d7d72a0f.jpg",
+      "index": true
+    },
+    {
+      "src": "MainB.dc.html",
+      "out": "lp/index.html",
+      "path": "/lp/",
+      "pageName": "home-b",
+      "title": "Smart Summit 2027 · Ingressos na pré-venda",
+      "description": "Smart Summit 2027: 4 e 5 de março no ExpoRio, Rio de Janeiro. Ingressos na pré-venda.",
+      "ogImage": "/assets/ea15a52903580faad2b880b2b28e7e05.webp",
+      "canonical": "/",
+      "index": false
+    }
+  ],
+  "event": {
+    "name": "Smart Summit 2027",
+    "startDate": "2027-03-04T09:00:00-03:00",
+    "endDate": "2027-03-05T23:00:00-03:00",
+    "venue": "ExpoRio",
+    "street": "Rua Beatriz Larragoiti Lucas, s/n",
+    "district": "Cidade Nova",
+    "city": "Rio de Janeiro",
+    "region": "RJ",
+    "postalCode": "",
+    "ticketUrl": "https://www.sympla.com.br/evento/smart-summit-2027/3645571",
+    "lowPrice": 139,
+    "highPrice": 1039,
+    "organizer": "Pivô Agência",
+    "organizerUrl": "https://pivoagencia.com/",
+    "email": "contato@smartsummit.com.br",
+    "instagram": "https://www.instagram.com/smart.summit/"
+  }
+}

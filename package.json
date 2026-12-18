@@ -1,0 +1,17 @@
+{
+  "name": "smartsummit-site",
+  "version": "1.0.0",
+  "description": "Site Smart Summit 2027 (gerado das páginas do canvas)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "npx --yes serve dist -l 4173"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "linkedom": "^0.18.15"
+  },
+  "private": true,
+  "type": "commonjs"
+}

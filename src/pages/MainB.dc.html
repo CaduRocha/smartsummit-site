@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Summit 2027 · Ingressos (versão B)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@font-face{font-family:"Lexend Exa";font-weight:300;font-display:swap;src:url(/_blob/36ed38dac92be3bd46384b73b98ebfff) format("woff2")}
+@font-face{font-family:"Lexend Exa";font-weight:600;font-display:swap;src:url(/_blob/d37b12f6e0ebb051f694971f0169f7a2) format("woff2")}
+body{margin:0;background:#000049}
+.b-root{width:100%;background:#fff;color:#000049;font-family:"Lexend Exa",ui-sans-serif,system-ui,sans-serif;letter-spacing:-0.04em;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+.b-root *{box-sizing:border-box;line-height:calc(1em + 10px)}
+.b-root b{font-weight:600}
+.b-root h1,.b-root h2,.b-root h3{letter-spacing:-0.08em;margin:0}
+.b-root p{margin:0}
+.b-root a:focus-visible,.b-root button:focus-visible,.b-root summary:focus-visible{outline:3px solid #40c1ac;outline-offset:3px}
+.b-wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+.b-btn{display:inline-flex;min-height:56px;align-items:center;justify-content:center;gap:12px;padding:0 28px;border:0;background:#40c1ac;color:#000049;font-family:inherit;font-size:1.0625rem;font-weight:600;letter-spacing:-0.04em;text-decoration:none;cursor:pointer;transition:background-color .35s cubic-bezier(.16,1,.3,1)}
+.b-btn:hover{background:#73d2c2}
+.b-btn svg{width:.66em;height:.9em;flex-shrink:0}
+.b-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.9375rem;font-weight:600;color:#40c1ac}
+.b-eyebrow svg{width:12px;height:16px;flex-shrink:0}
+/* header */
+.b-head{position:relative;z-index:20;background:#000049;color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.b-head .b-wrap{display:flex;height:72px;align-items:center;justify-content:space-between;gap:16px}
+.b-head img{display:block;height:32px;width:auto}
+.b-head-info{font-size:.875rem;color:rgba(255,255,255,.75)}
+.b-head .b-btn{min-height:44px;padding:0 18px;font-size:.9375rem}
+/* hero */
+.b-hero{position:relative;isolation:isolate;overflow:hidden;background:#000049;color:#fff}
+.b-hero-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.b-hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,73,.96) 0%,rgba(0,0,73,.82) 50%,rgba(0,0,73,.45) 100%),linear-gradient(to top,rgba(0,0,73,1),rgba(0,0,73,0) 40%)}
+.b-hero .b-wrap{display:flex;flex-direction:column;gap:28px;padding-top:72px;padding-bottom:64px}
+.b-hero h1{max-width:15ch;font-size:clamp(2.5rem,1.4rem + 4.2vw,5rem);font-weight:300;line-height:1.02}
+.b-hero h1 b{color:#40c1ac}
+.b-hero-sub{max-width:36rem;font-size:clamp(1.0625rem,1rem + .3vw,1.25rem);color:rgba(255,255,255,.86)}
+.b-offer{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.b-price{display:flex;flex-direction:column;gap:2px}
+.b-price small{font-size:.875rem;color:rgba(255,255,255,.75)}
+.b-price strong{font-size:2rem;font-weight:600;letter-spacing:-0.06em;font-variant-numeric:tabular-nums}
+.b-count{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;font-size:.9375rem;color:rgba(255,255,255,.86)}
+.b-count ol{display:flex;gap:6px;margin:0;padding:0;list-style:none}
+.b-count li{display:flex;min-width:52px;flex-direction:column;align-items:center;padding:6px 8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.b-count li>b{font-size:1.25rem;font-variant-numeric:tabular-nums}
+.b-count li>span{font-size:.6875rem;color:rgba(255,255,255,.7)}
+.b-proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14)}
+.b-proof div{display:flex;flex-direction:column;gap:2px;padding:18px 20px;background:#000049}
+.b-proof b{font-size:1.75rem;color:#40c1ac;letter-spacing:-0.06em}
+.b-proof span{font-size:.875rem;color:rgba(255,255,255,.8)}
+/* benefits */
+.b-sec{padding:88px 0}
+.b-sec-head{display:flex;flex-direction:column;gap:14px;max-width:44rem;margin-bottom:40px}
+.b-sec-head h2{font-size:clamp(2rem,1.3rem + 2.6vw,3.25rem);font-weight:300;line-height:1.08}
+.b-sec-head h2 b{color:#4e008e}
+.b-sec-head p{font-size:1.0625rem;color:rgba(0,0,73,.78)}
+.b-light .b-eyebrow{color:#4e008e}
+.b-bens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.b-ben{display:flex;flex-direction:column;gap:10px;padding:32px;background:#f6f6fa;border-top:3px solid #4e008e}
+.b-ben .n{font-size:.875rem;font-weight:600;color:#2b9d8b}
+.b-ben h3{font-size:1.375rem;font-weight:600;letter-spacing:-0.06em}
+.b-ben .t{font-size:1.0625rem;font-weight:600;color:#4e008e}
+.b-ben p:last-child{font-size:1rem;color:rgba(0,0,73,.78)}
+/* tickets */
+.b-tix{background:#000049;color:#fff}
+.b-tix .b-sec-head p{color:rgba(255,255,255,.8)}
+.b-tix .b-sec-head h2 b{color:#40c1ac}
+.b-switch{display:inline-flex;align-items:center;gap:14px;min-height:48px;margin-bottom:24px;padding:0;border:0;background:none;color:#fff;font-family:inherit;font-size:1rem;font-weight:600;letter-spacing:-0.04em;cursor:pointer;text-align:left}
+.b-switch .tr{position:relative;flex-shrink:0;width:52px;height:30px;border:2px solid rgba(255,255,255,.5);background:transparent;transition:background-color .3s,border-color .3s}
+.b-switch .th{position:absolute;top:3px;left:3px;width:20px;height:20px;background:#fff;transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.b-switch[aria-checked="true"] .tr{background:#40c1ac;border-color:#40c1ac}
+.b-switch[aria-checked="true"] .th{transform:translateX(22px);background:#000049}
+.b-switch small{display:block;font-weight:300;font-size:.875rem;color:rgba(255,255,255,.75)}
+.b-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.b-card{position:relative;display:flex;flex-direction:column;gap:20px;padding:32px;background:#fff;color:#000049}
+.b-card.feat{outline:3px solid #40c1ac;outline-offset:-3px}
+.b-card .tag{position:absolute;top:0;right:24px;padding:4px 12px;background:#40c1ac;font-size:.8125rem;font-weight:600}
+.b-card h3{font-size:1.5rem;font-weight:600;letter-spacing:-0.06em}
+.b-card .d{font-size:.9375rem;color:rgba(0,0,73,.72)}
+.b-card .p{font-size:clamp(2.25rem,1.8rem + 1.4vw,3rem);font-weight:600;letter-spacing:-0.06em;line-height:1.05;font-variant-numeric:tabular-nums}
+.b-card .pn{font-size:.875rem;color:rgba(0,0,73,.72)}
+.b-card ul{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
+.b-card li{display:flex;align-items:flex-start;gap:10px;font-size:1rem}
+.b-card li svg{flex-shrink:0;width:18px;height:18px;margin-top:3px}
+.b-card .b-btn{margin-top:auto;width:100%}
+.b-tix-note{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px;font-size:.9375rem;color:rgba(255,255,255,.8)}
+.b-tix-note b{color:#fff}
+/* testimonials */
+.b-deps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.b-dep{display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:28px;background:#4e008e;color:#fff}
+.b-dep blockquote{margin:0;font-size:1.0625rem}
+.b-dep blockquote::before{content:"\201C";display:block;height:.6em;font-size:3rem;font-weight:600;color:#40c1ac;line-height:1}
+.b-dep cite{display:flex;flex-direction:column;font-style:normal;font-size:.9375rem}
+.b-dep cite span{color:rgba(255,255,255,.75)}
+.b-photos{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;margin-top:16px}
+.b-photos img{display:block;width:100%;height:260px;object-fit:cover;background:#000049}
+/* faq */
+.b-faq{display:flex;flex-direction:column;border-top:1px solid rgba(0,0,73,.14)}
+.b-faq details{border-bottom:1px solid rgba(0,0,73,.14)}
+.b-faq summary{display:flex;min-height:64px;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;font-size:1.0625rem;font-weight:600;cursor:pointer;list-style:none}
+.b-faq summary::-webkit-details-marker{display:none}
+.b-faq summary i{position:relative;flex-shrink:0;width:16px;height:16px}
+.b-faq summary i::before,.b-faq summary i::after{content:"";position:absolute;left:0;top:7px;width:16px;height:2px;background:#4e008e;transition:transform .3s}
+.b-faq summary i::after{transform:rotate(90deg)}
+.b-faq details[open] summary i::after{transform:rotate(0)}
+.b-faq details p{padding:0 0 20px;font-size:1rem;color:rgba(0,0,73,.8);max-width:46rem}
+/* final */
+.b-final{position:relative;overflow:hidden;background:#000049;color:#fff;text-align:center}
+.b-final::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#4e008e,#40c1ac)}
+.b-final .b-wrap{display:flex;flex-direction:column;align-items:center;gap:24px}
+.b-final h2{max-width:20ch;font-size:clamp(2rem,1.3rem + 2.6vw,3.25rem);font-weight:300;line-height:1.08}
+.b-final h2 b{color:#40c1ac}
+.b-final .b-count{justify-content:center}
+/* sticky bar */
+.b-bar{position:sticky;bottom:0;z-index:30;background:rgba(0,0,73,.95);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;border-top:1px solid rgba(255,255,255,.14)}
+.b-bar .b-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.b-bar p{font-size:.9375rem}
+.b-bar p b{color:#40c1ac}
+.b-bar .b-btn{min-height:48px;padding:0 22px;font-size:1rem;white-space:nowrap}
+.b-bar .mob{display:none}
+/* footer */
+.b-foot{background:#000049;color:rgba(255,255,255,.8);font-size:.875rem;border-top:1px solid rgba(255,255,255,.1)}
+.b-foot .b-wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-top:40px;padding-bottom:40px}
+.b-foot img{display:block;height:30px;width:auto}
+.b-foot a{color:#fff;text-decoration:none;font-weight:600}
+.b-foot a:hover{color:#40c1ac}
+.b-foot .soc{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.2)}
+@media (max-width:900px){
+  .b-proof{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .b-bens,.b-cards,.b-deps{grid-template-columns:minmax(0,1fr)}
+  .b-photos{grid-template-columns:1fr 1fr}.b-photos img:first-child{grid-column:1/-1}
+  .b-head-info{display:none}
+}
+@media (max-width:600px){
+  .b-wrap{padding:0 20px}
+  .b-sec{padding:64px 0}
+  .b-hero .b-wrap{padding-top:48px;padding-bottom:40px;gap:22px}
+  .b-hero-shade{background:linear-gradient(180deg,rgba(0,0,73,.7) 0%,rgba(0,0,73,.92) 45%,#000049 100%)}
+  .b-hero .b-btn{width:100%}
+  .b-offer{gap:16px}
+  .b-ben,.b-card{padding:24px 20px}
+  .b-photos img{height:180px}
+  .b-bar .b-wrap{padding-top:10px;padding-bottom:10px;gap:12px}
+  .b-bar p{font-size:.875rem}.b-bar .opt{display:none}.b-bar .mob{display:inline}
+  .b-bar .b-btn{padding:0 16px;font-size:.9375rem}
+  .b-foot .b-wrap{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:380px){.b-bar p{display:none}.b-bar .b-btn{flex:1}}
+@media (prefers-reduced-motion:reduce){.b-btn,.b-switch .tr,.b-switch .th,.b-faq summary i::before,.b-faq summary i::after{transition:none}}
+</style>
+</helmet>
+<div class="b-root">
+  <header class="b-head">
+    <div class="b-wrap">
+      <img src="/_blob/862c7ce52f06b1e226237bb03d237732" alt="Smart Summit 2027 — 10 anos" width="140" height="32">
+      <p class="b-head-info">04 e 05 de março de 2027 · ExpoRio, Rio de Janeiro</p>
+      <a class="b-btn" href="#ingressos" data-loc="header" onClick="{{ctaClick}}">Ingressos</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="b-hero" aria-labelledby="b-titulo">
+      <img class="b-hero-bg" src="/_blob/e56861f30a68db2c27faf80554349c9b" alt="" aria-hidden="true" fetchpriority="high">
+      <div class="b-hero-shade" aria-hidden="true"></div>
+      <div class="b-wrap">
+        <p class="b-eyebrow"><svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="#40c1ac"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#2b9d8b"></polygon></svg>10ª edição · 04 e 05/03/2027 · ExpoRio, RJ</p>
+        <h1 id="b-titulo">Dois dias com quem <b>move o mercado.</b></h1>
+        <p class="b-hero-sub">Conteúdo com grandes nomes, networking com CEOs, investidores e empresários e uma feira de negócios inteira. Tudo no Smart Summit 2027, a edição de 10 anos.</p>
+        <div class="b-offer">
+          <a class="b-btn" href="#ingressos" data-loc="hero" onClick="{{ctaClick}}">Garantir meu ingresso<svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor"></polygon></svg></a>
+          <p class="b-price"><small>Pré-venda até 13/01 · a partir de</small><strong>{{fromPrice}}</strong></p>
+        </div>
+        <sc-if value="{{countOn}}" hint-placeholder-val="{{ true }}">
+          <div class="b-count" role="timer" aria-label="{{countLabel}}">
+            <span>A pré-venda termina em</span>
+            <ol aria-hidden="true">
+              <sc-for list="{{cells}}" as="c" hint-placeholder-count="4"><li><b>{{c.v}}</b><span>{{c.l}}</span></li></sc-for>
+            </ol>
+          </div>
+        </sc-if>
+        <div class="b-proof">
+          <div><b>+10 mil</b><span>participantes</span></div>
+          <div><b>+300</b><span>palestras</span></div>
+          <div><b>+85</b><span>parceiros</span></div>
+          <div><b>13</b><span>áreas de conteúdo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="b-scope">
+      <section class="b-sec b-light" aria-labelledby="b-por-que">
+        <div class="b-wrap">
+          <div class="b-sec-head">
+            <p class="b-eyebrow"><svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>Por que ir</p>
+            <h2 id="b-por-que">O que você leva do <b>Smart Summit</b></h2>
+          </div>
+          <ul class="b-bens">
+            <li class="b-ben"><span class="n">01</span><h3>Conhecimento e tendências</h3><p class="t">Antecipe as transformações que vão definir o futuro.</p><p>Acesse ideias, estratégias e perspectivas de grandes nomes do mercado. Descubra tendências, amplie sua visão e prepare-se para as oportunidades que estão surgindo.</p></li>
+            <li class="b-ben"><span class="n">02</span><h3>Networking e conexões estratégicas</h3><p class="t">Esteja onde as conexões certas acontecem.</p><p>Encontre CEOs, empresários, executivos, investidores e profissionais que movimentam o mercado. Compartilhe experiências, fortaleça relacionamentos e construa conexões que podem abrir novas portas.</p></li>
+            <li class="b-ben"><span class="n">03</span><h3>Negócios e oportunidades</h3><p class="t">Transforme ideias e conexões em novos negócios.</p><p>Descubra soluções, conheça empresas inovadoras, encontre potenciais parceiros e identifique oportunidades para expandir sua atuação e gerar resultados.</p></li>
+            <li class="b-ben"><span class="n">04</span><h3>Tecnologia, IA e alta performance</h3><p class="t">Prepare-se para fazer mais, inovar e ir além.</p><p>Explore as possibilidades da inteligência artificial, conheça novas tecnologias e descubra ferramentas e estratégias para elevar sua produtividade, desenvolver habilidades e transformar resultados.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="ingressos" ref="{{setTickets}}" class="b-sec b-tix" aria-labelledby="b-ing">
+        <div class="b-wrap">
+          <div class="b-sec-head">
+            <p class="b-eyebrow"><svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="#40c1ac"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#2b9d8b"></polygon></svg>Ingressos</p>
+            <h2 id="b-ing">Escolha seu ingresso e <b>pague menos na pré-venda.</b></h2>
+            <p>Valores por pessoa, para os 2 dias de evento. O preço sobe em 14/01.</p>
+          </div>
+          <button type="button" class="b-switch" role="switch" aria-checked="{{withShow}}" onClick="{{toggleShow}}">
+            <span class="tr" aria-hidden="true"><span class="th"></span></span>
+            <span>Incluir o Show de 10 Anos (pista)<small>Noite de 05/03 · {{showHint}}</small></span>
+          </button>
+          <div class="b-cards">
+            <sc-for list="{{cards}}" as="c" hint-placeholder-count="2">
+              <article class="{{c.cls}}" aria-labelledby="{{c.hid}}">
+                <sc-if value="{{c.feat}}" hint-placeholder-val="{{ false }}"><span class="tag">Experiência completa</span></sc-if>
+                <div><h3 id="{{c.hid}}">{{c.name}}</h3><p class="d">{{c.desc}}</p></div>
+                <div><p class="p">{{c.price}}</p><p class="pn">Lote 1, a partir de 14/01: <s>{{c.next}}</s></p></div>
+                <ul>
+                  <sc-for list="{{c.incl}}" as="f" hint-placeholder-count="3"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="#4e008e" stroke-width="2.4"/></svg>{{f}}</li></sc-for>
+                </ul>
+                <a class="b-btn" href="{{c.href}}" target="_blank" rel="noopener" onClick="{{c.buy}}">{{c.cta}}<svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor"></polygon></svg></a>
+              </article>
+            </sc-for>
+          </div>
+          <div class="b-tix-note">
+            <p>Só um dia? <b>Smart Pass 1 dia a partir de R$ 69.</b></p>
+            <p>Combos Premium e Full do show e grupos: <a href="mailto:contato@smartsummit.com.br" style="color: inherit; font-weight: 600">contato@smartsummit.com.br</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="b-sec b-light" aria-labelledby="b-dep">
+        <div class="b-wrap">
+          <div class="b-sec-head">
+            <p class="b-eyebrow"><svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>Quem foi, volta</p>
+            <h2 id="b-dep">10 anos de <b>conexões que viram negócios</b></h2>
+          </div>
+          <ul class="b-deps">
+            <li class="b-dep"><blockquote>O SmartSummit me trouxe uma visão completa das tendências de mercado e fiz conexões incríveis. Volto em 2027 ainda mais motivado!</blockquote><cite><b>Rafale Mendes</b><span>Diretor de Marketing</span></cite></li>
+            <li class="b-dep"><blockquote>Um evento que me fez conectar com ideias, pessoas e negócios. Saí com insights práticos para aplicar no meu dia a dia.</blockquote><cite><b>Juliana Carvalho</b><span>CEO</span></cite></li>
+            <li class="b-dep"><blockquote>O SmartSummit é o lugar certo para se atualizar, fazer networking de alto nível e encontrar novas oportunidades.</blockquote><cite><b>Marcelo Ferreira</b><span>Head de Inovação</span></cite></li>
+          </ul>
+          <div class="b-photos">
+            <img src="/_blob/4b756952de888e222b9f5c82d348ba6d" alt="Plenária lotada no Smart Summit" loading="lazy">
+            <img src="/_blob/00db1dbf62d47b7a83fd4b7e42c1bda6" alt="Executivos acompanhando uma palestra" loading="lazy">
+            <img src="/_blob/5af86e19af0d495961cf533bb219cfdd" alt="Painel de debate no palco" loading="lazy">
+          </div>
+        </div>
+      </section>
+
+      <section class="b-sec b-light" aria-labelledby="b-faq" style="padding-top: 0">
+        <div class="b-wrap">
+          <div class="b-sec-head">
+            <h2 id="b-faq">Dúvidas <b>rápidas</b></h2>
+          </div>
+          <div class="b-faq">
+            <details open=""><summary>Quando e onde acontece?<i aria-hidden="true"></i></summary><p>Nos dias 4 e 5 de março de 2027, na ExpoRio: Rua Beatriz Larragoiti Lucas, s/n, Cidade Nova, Rio de Janeiro.</p></details>
+            <details><summary>Qual a diferença entre Summit VIP e Smart Pass?<i aria-hidden="true"></i></summary><p>O Summit VIP dá acesso à Área VIP do evento, com Open Bar &amp; Food, além da feira de negócios e da plenária. O Smart Pass dá acesso à feira de negócios e à plenária nos dois dias.</p></details>
+            <details><summary>O show de 10 anos está incluído?<i aria-hidden="true"></i></summary><p>Só nos ingressos com show. Ative "Incluir o Show de 10 Anos" acima para ver os preços com pista. O show acontece na noite de 05/03.</p></details>
+            <details><summary>Existe ingresso para um dia só?<i aria-hidden="true"></i></summary><p>Sim, o Smart Pass de 1 dia, a partir de R$ 69 na pré-venda, válido para 04/03 ou 05/03.</p></details>
+            <details><summary>Os preços vão subir?<i aria-hidden="true"></i></summary><p>Sim, a cada lote: pré-venda de 06/01 a 13/01, Lote 1 de 14/01 a 25/01, Lote 2 de 26/01 a 15/02 e Lote 3 de 16/02 a 05/03.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="b-sec b-final" aria-labelledby="b-final">
+        <div class="b-wrap">
+          <h2 id="b-final">Garanta seu lugar <b>pelo menor preço.</b></h2>
+          <sc-if value="{{countOn}}" hint-placeholder-val="{{ true }}">
+            <div class="b-count" role="timer" aria-label="{{countLabel}}">
+              <span>A pré-venda termina em</span>
+              <ol aria-hidden="true">
+                <sc-for list="{{cells}}" as="c" hint-placeholder-count="4"><li><b>{{c.v}}</b><span>{{c.l}}</span></li></sc-for>
+              </ol>
+            </div>
+          </sc-if>
+          <a class="b-btn" href="#ingressos" data-loc="final" onClick="{{ctaClick}}">Escolher meu ingresso<svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor"></polygon></svg></a>
+        </div>
+      </section>
+
+      <div class="b-bar" role="region" aria-label="Garantir ingresso">
+        <div class="b-wrap">
+          <p><span class="opt">Pré-venda a partir de</span><span class="mob">A partir de</span> <b>{{fromPrice}}</b><span class="opt"> · até 13/01</span></p>
+          <a class="b-btn" href="#ingressos" data-loc="sticky" onClick="{{ctaClick}}">Garantir ingresso</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="b-foot">
+    <div class="b-wrap">
+      <img src="/_blob/862c7ce52f06b1e226237bb03d237732" alt="Smart Summit 2027 — 10 anos" width="130" height="30" loading="lazy">
+      <p>© 2027 Smart Summit</p>
+      <p><a href="mailto:contato@smartsummit.com.br">contato@smartsummit.com.br</a></p>
+      <a class="soc" href="https://www.instagram.com/smart.summit/" target="_blank" rel="noopener" aria-label="Instagram do Smart Summit (abre em nova aba)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <p>Organização <a href="https://pivoagencia.com/" target="_blank" rel="noopener">Pivô Agência</a></p>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4980}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { now: Date.now(), withShow: false };
+  }
+  // ---- Configuração de rastreamento (preencher antes de subir) ----
+  // META_PIXEL_ID: ID numérico do pixel da Meta. Vazio = só registra no dataLayer.
+  // CHECKOUT_URL: link da bilheteria. Vazio = botões levam para #ingressos.
+  // Links de compra no Sympla, um por grupo de ingresso. 'padrao' vale para os grupos sem link próprio.
+  // Chaves: vip-evento, vip-standard, vip-premium, vip-full, smart-evento, smart-standard, smart-premium, smart-full.
+  sympla() {
+    return {
+      padrao: 'https://www.sympla.com.br/evento/smart-summit-2027/3645571?token=cc80bea0b56ec03a7e0e392dbab0215a',
+    };
+  }
+  // Guarda UTMs e IDs de clique (Meta/Google) da primeira visita para repassar ao Sympla mesmo depois de navegar no site.
+  attrKeys() { return ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'fbclid', 'gclid', 'gbraid', 'wbraid', 'ttclid']; }
+  saveAttribution() {
+    try {
+      const q = new URLSearchParams(window.location.search), got = {};
+      this.attrKeys().forEach((k) => { if (q.get(k)) got[k] = q.get(k); });
+      if (Object.keys(got).length) window.localStorage.setItem('ss_attr', JSON.stringify(Object.assign(got, { ts: Date.now() })));
+    } catch (e) {}
+  }
+  attribution() {
+    const out = {};
+    try {
+      const s = JSON.parse(window.localStorage.getItem('ss_attr') || 'null');
+      if (s && Date.now() - (s.ts || 0) < 90 * 864e5) this.attrKeys().forEach((k) => { if (s[k]) out[k] = s[k]; });
+    } catch (e) {}
+    try { const q = new URLSearchParams(window.location.search); this.attrKeys().forEach((k) => { if (q.get(k)) out[k] = q.get(k); }); } catch (e) {}
+    return out;
+  }
+  cfg() {
+    return { variant: 'B', pixelId: '', checkoutUrl: '' };
+  }
+  componentDidMount() {
+    this.tick = setInterval(() => this.setState({ now: Date.now() }), 1000);
+    this.initPixel();
+    this.saveAttribution();
+    this.onScroll = () => this.scrollDepth();
+    window.addEventListener('scroll', this.onScroll, { passive: true, capture: true });
+  }
+  componentWillUnmount() {
+    clearInterval(this.tick);
+    window.removeEventListener('scroll', this.onScroll, { capture: true });
+    if (this.io) this.io.disconnect();
+  }
+  initPixel() {
+    const { pixelId, variant } = this.cfg();
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'ab_view', ab_variant: variant, page: 'home' });
+    if (!/^\d{8,20}$/.test(pixelId) || typeof document === 'undefined') return;
+    if (!window.fbq) {
+      const n = window.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!window._fbq) window._fbq = n;
+      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+      const s = document.createElement('script'); s.async = true; s.src = 'https://connect.facebook.net/en_US/fbevents.js';
+      document.head.appendChild(s);
+      window.fbq('init', pixelId);
+    }
+    window.fbq('track', 'PageView');
+    this.track('ABVariantView', {}, true);
+  }
+  track(name, params, custom) {
+    const { variant } = this.cfg();
+    const p = Object.assign({ ab_variant: variant, page: 'home' }, params || {});
+    const eventID = name + '.' + Date.now() + '.' + Math.random().toString(36).slice(2, 8);
+    try { if (window.fbq) window.fbq(custom ? 'trackCustom' : 'track', name, p, { eventID }); } catch (e) {}
+    (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: 'meta_' + name, event_id: eventID }, p));
+  }
+  scrollDepth() {
+    const el = document.scrollingElement || document.documentElement;
+    const max = Math.max(1, el.scrollHeight - (window.innerHeight || 800));
+    const pct = (window.scrollY || el.scrollTop || 0) / max;
+    this.depth = this.depth || {};
+    [50, 90].forEach((d) => { if (pct * 100 >= d && !this.depth[d]) { this.depth[d] = true; this.track('ScrollDepth', { percent: d }, true); } });
+  }
+  watchTickets(el) {
+    if (!el || this.io || typeof IntersectionObserver === 'undefined') return;
+    this.io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      this.io.disconnect();
+      this.track('ViewContent', { content_name: 'Ingressos', content_category: 'tickets', currency: 'BRL', value: this.state.withShow ? 199 : 139 });
+    }, { threshold: 0.3 });
+    this.io.observe(el);
+  }
+  buyHref(sku) {
+    const { variant } = this.cfg();
+    const S = this.sympla();
+    const checkoutUrl = S[sku] || S.padrao || this.cfg().checkoutUrl;
+    if (!checkoutUrl) return '#ingressos';
+    try {
+      const u = new URL(checkoutUrl);
+      const A = this.attribution();
+      Object.keys(A).forEach((k) => u.searchParams.set(k, A[k]));
+      if (!u.searchParams.get('utm_source')) { u.searchParams.set('utm_source', 'site'); u.searchParams.set('utm_medium', 'referral'); }
+      if (!u.searchParams.get('utm_content')) u.searchParams.set('utm_content', 'site-' + variant + '-' + sku);
+      return u.toString();
+    } catch (e) { return checkoutUrl; }
+  }
+  renderVals() {
+    const brl = (v) => 'R$ ' + v.toLocaleString('pt-BR');
+    const pad = (v) => String(v).padStart(2, '0');
+    const ms = Math.max(0, new Date('2027-01-14T00:00:00-03:00').getTime() - this.state.now);
+    const sec = Math.floor(ms / 1000);
+    const d = Math.floor(sec / 86400), h = Math.floor((sec % 86400) / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    const show = this.state.withShow;
+    const LINES = [
+      { id: 'smart', name: 'Smart Pass', desc: 'Feira de negócios e plenária nos 2 dias', pre: [139, 199], l1: [189, 259],
+        incl: ['2 dias de evento', 'Plenária com grandes nomes', 'Feira de negócios'] },
+      { id: 'vip', name: 'Summit VIP', desc: 'Tudo do Smart Pass + Área VIP com Open Bar & Food', pre: [739, 799], l1: [919, 999], feat: true,
+        incl: ['2 dias de evento', 'Área VIP do evento', 'Open Bar & Food na Área VIP', 'Plenária e feira de negócios'] },
+    ];
+    const k = show ? 1 : 0;
+    return {
+      countOn: ms > 0,
+      cells: [[d, 'dias'], [h, 'horas'], [m, 'min'], [s, 'seg']].map(([v, l]) => ({ v: pad(v), l })),
+      countLabel: 'Faltam ' + d + ' dias, ' + h + ' horas e ' + m + ' minutos para o fim da pré-venda',
+      fromPrice: brl(show ? 199 : 139),
+      withShow: show ? 'true' : 'false',
+      showHint: show ? 'preços abaixo já com pista no show' : 'a partir de + R$ 60',
+      toggleShow: () => { const v = !this.state.withShow; this.setState({ withShow: v }); this.track('ToggleShow', { with_show: v }, true); },
+      setTickets: (el) => { if (el && el !== this.tixEl) { this.tixEl = el; this.watchTickets(el); } },
+      ctaClick: (e) => { const loc = e && e.currentTarget && e.currentTarget.getAttribute('data-loc'); this.track('CTAClick', { location: loc || 'cta' }, true); },
+      cards: LINES.map((L) => {
+        const name = L.name + (show ? ' + Show' : '');
+        const sku = L.id + (show ? '-standard' : '-evento');
+        const value = L.pre[k];
+        return {
+          name, desc: L.desc, feat: !!L.feat, cls: L.feat ? 'b-card feat' : 'b-card', hid: 'b-card-' + L.id,
+          price: brl(value), next: brl(L.l1[k]),
+          incl: show ? L.incl.concat(['Pista no Show de 10 Anos']) : L.incl,
+          cta: 'Quero o ' + L.name, href: this.buyHref(sku),
+          buy: () => this.track('InitiateCheckout', { content_name: name, content_ids: [sku], content_type: 'product', value, currency: 'BRL', num_items: 1 }),
+        };
+      }),
+    };
+  }
+}
+</script>
+</body>
+</html>

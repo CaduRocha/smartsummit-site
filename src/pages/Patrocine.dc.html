@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Summit 2027 · Seja um Patrocinador</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.p-btn[disabled]{opacity:.6;cursor:progress}
+@font-face{font-family:"Lexend Exa";font-weight:300;font-display:swap;src:url(/_blob/36ed38dac92be3bd46384b73b98ebfff) format("woff2")}
+@font-face{font-family:"Lexend Exa";font-weight:600;font-display:swap;src:url(/_blob/d37b12f6e0ebb051f694971f0169f7a2) format("woff2")}
+body{margin:0;background:#000049}
+.p-root{width:100%;background:#fff;color:#000049;font-family:"Lexend Exa",ui-sans-serif,system-ui,sans-serif;letter-spacing:-0.04em;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+.p-root *{box-sizing:border-box;line-height:calc(1em + 10px)}
+.p-root b{font-weight:600}
+.p-root h1,.p-root h2,.p-root h3{margin:0;letter-spacing:-0.08em}
+.p-root p{margin:0}
+.p-root a:focus-visible,.p-root button:focus-visible,.p-root input:focus-visible,.p-root select:focus-visible{outline:3px solid #4e008e;outline-offset:3px}
+.p-btn{display:inline-flex;min-height:56px;align-items:center;justify-content:center;gap:12px;padding:0 28px;border:0;background:#4e008e;color:#fff;font-family:inherit;font-size:1.0625rem;font-weight:600;letter-spacing:-0.04em;text-decoration:none;cursor:pointer;transition:background-color .35s cubic-bezier(.16,1,.3,1)}
+.p-btn:hover{background:#6a1fb0}
+.p-btn svg{width:.66em;height:.9em;flex-shrink:0}
+.p-btn-line{display:inline-flex;min-height:56px;align-items:center;justify-content:center;gap:10px;padding:0 24px;border:2px solid rgba(255,255,255,.5);color:#fff;font-weight:600;font-size:1.0625rem;text-decoration:none;transition:border-color .3s,background-color .3s}
+.p-btn-line:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.p-tag{display:inline-flex;align-items:stretch;gap:6px;align-self:flex-start}
+.p-tag i{display:inline-flex;width:36px;height:36px;align-items:center;justify-content:center;background:#40c1ac}
+.p-tag i svg{width:16px;height:16px}
+.p-tag span{display:inline-flex;align-items:center;padding:0 14px;background:#4e008e;color:#fff;font-size:.875rem;font-weight:300;letter-spacing:.02em}
+/* header */
+.p-head{position:relative;z-index:20;background:#000049;color:#fff;border-bottom:3px solid #4e008e}
+.p-head-in{display:flex;height:72px;align-items:center;justify-content:space-between;gap:16px;padding:0 40px}
+.p-head-l{display:flex;align-items:center;gap:20px}
+.p-head img{display:block;height:32px;width:auto}
+.p-badge{display:inline-flex;align-items:center;height:28px;padding:0 10px;background:#4e008e;color:#fff;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.p-head-r{display:flex;align-items:center;gap:24px}
+.p-head-r a.lk{color:rgba(255,255,255,.8);text-decoration:none;font-size:.9375rem}
+.p-head-r a.lk:hover{color:#fff}
+.p-head .p-btn{min-height:44px;padding:0 18px;font-size:.9375rem}
+/* shell */
+.p-shell{display:grid;grid-template-columns:minmax(0,1fr) 440px;align-items:start}
+.p-shell>section{grid-column:1}
+.p-aside{grid-column:2;grid-row:1 / span 20;align-self:stretch;background:#4e008e;padding:40px 32px}
+.p-sticky{position:sticky;top:24px}
+.p-sec{padding:88px 56px}
+.p-sec-head{display:flex;flex-direction:column;gap:16px;max-width:40rem;margin-bottom:40px}
+.p-sec-head h2{font-size:clamp(2rem,1.3rem + 2.2vw,3rem);font-weight:300;line-height:1.08}
+.p-sec-head h2 b{color:#4e008e}
+.p-sec-head p{font-size:1.0625rem;color:rgba(0,0,73,.78)}
+/* hero */
+.p-hero{position:relative;isolation:isolate;overflow:hidden;background:#000049;color:#fff;padding-top:80px;padding-bottom:72px}
+.p-hero-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.p-hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(0,0,73,.97) 0%,rgba(0,0,73,.88) 55%,rgba(78,0,142,.7) 100%)}
+.p-hero-in{display:flex;flex-direction:column;gap:28px;max-width:46rem}
+.p-hero h1{font-size:clamp(2.25rem,1.2rem + 3.4vw,4.25rem);font-weight:300;line-height:1.04}
+.p-hero h1 b{color:#c79bf2}
+.p-hero-sub{font-size:clamp(1.0625rem,1rem + .3vw,1.25rem);color:rgba(255,255,255,.86);max-width:38rem}
+.p-hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.p-hero-meta{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:.9375rem;color:rgba(255,255,255,.75)}
+.p-hero-meta b{color:#fff}
+/* numbers */
+.p-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(0,0,73,.12);border:1px solid rgba(0,0,73,.12)}
+.p-num{display:flex;flex-direction:column;gap:6px;padding:28px 28px 32px;background:#fff}
+.p-num strong{font-size:clamp(2.5rem,1.8rem + 2vw,3.5rem);font-weight:600;letter-spacing:-0.08em;line-height:1;color:#4e008e}
+.p-num strong small{font-size:.45em;letter-spacing:-0.04em;margin-left:4px}
+.p-num span{font-size:.9375rem;font-weight:600;text-transform:uppercase;letter-spacing:.02em}
+.p-num em{font-style:normal;font-size:.875rem;color:rgba(0,0,73,.7)}
+.p-num.hi{background:#4e008e;color:#fff}.p-num.hi strong{color:#fff}.p-num.hi em{color:rgba(255,255,255,.78)}
+.p-nums-foot{margin-top:20px;font-size:1.0625rem}
+.p-nums-foot b{color:#4e008e}
+/* benefits */
+.p-mist{background:#f6f6fa}
+.p-bens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.p-ben{display:flex;flex-direction:column;gap:10px;padding:28px;background:#fff;border-left:3px solid #4e008e}
+.p-ben svg{width:28px;height:28px;color:#4e008e}
+.p-ben h3{font-size:1.1875rem;font-weight:600;letter-spacing:-0.05em}
+.p-ben p{font-size:.9375rem;color:rgba(0,0,73,.78)}
+.p-ben.wide{grid-column:1/-1;flex-direction:row;align-items:center;gap:28px;background:#000049;color:#fff;border-left-color:#40c1ac}
+.p-ben.wide p{color:rgba(255,255,255,.8)}
+.p-ben.wide h3{font-size:1.375rem}
+.p-ben.wide ul{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.p-ben.wide li{padding:6px 12px;border:1px solid rgba(255,255,255,.24);font-size:.8125rem}
+/* audience */
+.p-aud{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.p-aud li{display:flex;flex-direction:column;gap:4px;flex:1 1 220px;padding:20px 22px;border:1px solid rgba(0,0,73,.14)}
+.p-aud b{font-size:1rem;color:#4e008e}
+.p-aud span{font-size:.875rem;color:rgba(0,0,73,.75)}
+/* stand */
+.p-stand{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+.p-stand-fig{margin:0}
+.p-stand-fig img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000049}
+.p-stand-fig figcaption{padding:10px 0 0;font-size:.8125rem;color:rgba(0,0,73,.65)}
+.p-stand ul{display:flex;flex-direction:column;gap:12px;margin:0;padding:0;list-style:none}
+.p-stand li{display:flex;gap:12px;font-size:1rem}
+.p-stand li svg{flex-shrink:0;width:18px;height:18px;margin-top:3px}
+/* tiers */
+.p-tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.p-tier{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid rgba(0,0,73,.14)}
+.p-tier-img{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden;background:#000049}
+.p-tier-img img{display:block;width:100%;height:100%;object-fit:cover}
+.p-tier-img figcaption{position:absolute;left:0;bottom:0;padding:4px 10px;background:rgba(0,0,73,.82);color:#fff;font-size:.6875rem;letter-spacing:.02em}
+.p-tier-body{display:flex;flex:1;flex-direction:column;gap:16px;padding:24px}
+.p-tier-size{display:inline-flex;align-self:flex-start;padding:4px 10px;background:#f6f6fa;font-size:.8125rem;font-weight:600;color:#4e008e}
+.p-tier.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:#4e008e;color:#fff;border:0}
+.p-tier.feat .p-tier-img{aspect-ratio:auto;min-height:100%}
+.p-tier.feat .p-tier-body{padding:32px}
+.p-tier.feat .p-tier-size{background:rgba(255,255,255,.14);color:#fff}
+.p-tier .lv{font-size:.8125rem;font-weight:600;letter-spacing:.06em;color:#4e008e}
+.p-tier.feat .lv{color:#c79bf2}
+.p-tier h3{font-size:1.75rem;font-weight:600;letter-spacing:-0.06em}
+.p-tier .ds{font-size:.9375rem;color:rgba(0,0,73,.75)}
+.p-tier.feat .ds{color:rgba(255,255,255,.85)}
+.p-tier ul{display:flex;flex-direction:column;gap:9px;margin:0;padding:0;list-style:none}
+.p-tier li{display:flex;gap:10px;font-size:.9375rem}
+.p-tier li svg{flex-shrink:0;width:16px;height:16px;margin-top:4px}
+.p-tier .go{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding:0;min-height:44px;border:0;background:none;font-family:inherit;font-size:1rem;font-weight:600;letter-spacing:-0.04em;color:#4e008e;cursor:pointer;text-align:left}
+.p-tier .go:hover{text-decoration:underline;text-underline-offset:4px}
+.p-tier.feat .go{color:#fff}
+.p-tier .go svg{width:.62em;height:.85em}
+.p-tier-l{display:flex;flex-direction:column;gap:10px}
+.p-tiers-note{margin-top:20px;font-size:.9375rem;color:rgba(0,0,73,.75)}
+/* logos */
+.p-logos{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.p-logos li{padding:10px 14px;border:1px solid rgba(0,0,73,.12);font-size:.875rem;font-weight:600;color:rgba(0,0,73,.72)}
+/* final */
+.p-final{background:#000049;color:#fff;position:relative;overflow:hidden}
+.p-final::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#4e008e,#40c1ac)}
+.p-final h2{font-size:clamp(2.25rem,1.4rem + 2.8vw,3.75rem);font-weight:300;line-height:1.05}
+.p-final h2 b{color:#c79bf2}
+.p-final .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.p-final p.s{margin-top:16px;font-size:1.0625rem;color:rgba(255,255,255,.82)}
+/* form */
+.p-form-card{background:#fff;color:#000049;box-shadow:0 30px 70px -30px rgba(0,0,40,.6)}
+.p-form-card::before{content:"";display:block;height:4px;background:linear-gradient(90deg,#4e008e,#40c1ac)}
+.p-form{display:flex;flex-direction:column;gap:14px;padding:28px}
+.p-form h2{font-size:1.5rem;font-weight:600;letter-spacing:-0.06em}
+.p-form .sub{font-size:.9375rem;color:rgba(0,0,73,.75)}
+.p-f{display:flex;flex-direction:column;gap:6px}
+.p-f label{font-size:.8125rem;font-weight:600}
+.p-f label i{font-style:normal;color:#4e008e}
+.p-f label small{font-weight:300;color:rgba(0,0,73,.6)}
+.p-box{position:relative}
+.p-box input,.p-box select{display:block;width:100%;height:46px;padding:0 14px;border:1px solid rgba(0,0,73,.14);border-radius:2px;background:#fff;font-family:inherit;font-size:1rem;letter-spacing:-0.04em;color:#000049;-webkit-appearance:none;appearance:none}
+.p-box select{padding-right:40px;cursor:pointer}
+.p-box .chev{position:absolute;right:14px;top:50%;width:12px;height:12px;margin-top:-6px;pointer-events:none}
+.p-box input:hover,.p-box select:hover{border-color:rgba(0,0,73,.4)}
+.p-box input:focus-visible,.p-box select:focus-visible{outline:none;border-color:#4e008e;box-shadow:0 0 0 3px rgba(78,0,142,.18)}
+.p-line{position:absolute;inset:auto 0 0 0;height:2px;background:#4e008e;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.16,1,.3,1);pointer-events:none}
+.p-box:focus-within .p-line{transform:scaleX(1)}
+.p-box[data-error="true"] input,.p-box[data-error="true"] select{border-color:#c0123c}
+.p-box[data-error="true"] .p-line{background:#c0123c;transform:scaleX(1)}
+.p-err{display:flex;align-items:center;gap:6px;font-size:.75rem;font-weight:600;color:#c0123c}
+.p-row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.p-check{display:flex;align-items:flex-start;gap:10px;font-size:.8125rem;color:rgba(0,0,73,.8);cursor:pointer}
+.p-check input{flex-shrink:0;width:20px;height:20px;margin:1px 0 0;accent-color:#4e008e}
+.p-check[data-error="true"]{color:#c0123c}
+.p-form .p-btn{width:100%}
+.p-form .fine{font-size:.75rem;color:rgba(0,0,73,.6)}
+.p-done{display:flex;flex-direction:column;gap:14px;padding:32px 28px}
+.p-done .ok{display:inline-flex;width:48px;height:48px;align-items:center;justify-content:center;background:#40c1ac}
+.p-done h2{font-size:1.5rem;font-weight:600;letter-spacing:-0.06em}
+.p-done p{font-size:.9375rem;color:rgba(0,0,73,.78)}
+.p-done .again{align-self:flex-start;padding:0;min-height:44px;border:0;background:none;font-family:inherit;font-size:.9375rem;font-weight:600;color:#4e008e;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.p-aside-foot{display:flex;flex-direction:column;gap:6px;margin-top:20px;color:rgba(255,255,255,.85);font-size:.875rem}
+.p-aside-foot a{color:#fff;font-weight:600}
+/* mobile bar */
+.p-bar{display:none}
+/* footer */
+.p-foot{background:#000049;color:rgba(255,255,255,.8);font-size:.875rem;border-top:1px solid rgba(255,255,255,.1)}
+.p-foot-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:40px}
+.p-foot img{display:block;height:30px;width:auto}
+.p-foot a{color:#fff;text-decoration:none;font-weight:600}
+.p-foot a:hover{color:#40c1ac}
+@media (max-width:1180px){
+  .p-shell{grid-template-columns:minmax(0,1fr) 380px}
+  .p-sec{padding:72px 40px}
+  .p-nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .p-tiers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .p-tier.feat{grid-template-columns:minmax(0,1fr)}
+  .p-tier.feat .p-tier-img{aspect-ratio:16/9}
+  .p-stand{grid-template-columns:minmax(0,1fr)}
+  .p-head-r a.lk{display:none}
+}
+@media (max-width:900px){
+  .p-shell{grid-template-columns:minmax(0,1fr)}
+  .p-aside{grid-column:1;grid-row:auto;padding:32px 20px}
+  .p-sticky{position:static}
+  .p-sec{padding:64px 20px}
+  .p-hero{padding-top:48px;padding-bottom:48px}
+  .p-head-in{padding:0 20px}
+  .p-badge{display:none}
+  .p-bens{grid-template-columns:minmax(0,1fr)}
+  .p-ben.wide{flex-direction:column;align-items:flex-start}
+  .p-bar{display:block;position:sticky;bottom:0;z-index:30;background:rgba(0,0,73,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:3px solid #4e008e}
+  .p-bar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;color:#fff;font-size:.875rem}
+  .p-bar .p-btn{min-height:48px;padding:0 18px;font-size:.9375rem;white-space:nowrap}
+  .p-foot-in{flex-direction:column;align-items:flex-start;padding:32px 20px}
+}
+@media (max-width:600px){
+  .p-nums,.p-tiers,.p-row2{grid-template-columns:minmax(0,1fr)}
+  .p-hero-cta>*{width:100%}
+  .p-tier.feat .p-tier-body{padding:24px 20px}
+  .p-head .p-btn{padding:0 14px}
+}
+@media (max-width:380px){.p-bar-in p{display:none}.p-bar .p-btn{flex:1}}
+@media (prefers-reduced-motion:reduce){.p-btn,.p-btn-line,.p-line{transition:none}}
+</style>
+</helmet>
+<div class="p-root">
+  <header class="p-head">
+    <div class="p-head-in">
+      <div class="p-head-l">
+        <a href="./Main.dc.html" aria-label="Smart Summit 2027, voltar para o início"><img src="/_blob/862c7ce52f06b1e226237bb03d237732" alt="Smart Summit 2027 — 10 anos" width="140" height="32"></a>
+        <span class="p-badge">Área do patrocinador</span>
+      </div>
+      <div class="p-head-r">
+        <a class="lk" href="#cotas">Cotas</a>
+        <a class="lk" href="#beneficios">Benefícios</a>
+        <a class="lk" href="./Main.dc.html">Site do evento</a>
+        <a class="p-btn" href="#kit" data-loc="header" onClick="{{ctaClick}}">Baixar Media Kit</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="p-shell">
+    <section class="p-sec p-hero" aria-labelledby="p-titulo">
+      <img class="p-hero-bg" src="/_blob/00db1dbf62d47b7a83fd4b7e42c1bda6" alt="" aria-hidden="true" fetchpriority="high">
+      <div class="p-hero-shade" aria-hidden="true"></div>
+      <div class="p-hero-in">
+        <p class="p-tag"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="#000049"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z"></path></svg></i><span>SEJA UM PATROCINADOR</span></p>
+        <h1 id="p-titulo">Mais que visibilidade: <b>uma plataforma para ampliar conexões e gerar valor.</b></h1>
+        <p class="p-hero-sub">Coloque sua marca diante de líderes, investidores, empresários e executivos na edição de 10 anos do Smart Summit, o ponto de encontro da nova economia no Rio de Janeiro.</p>
+        <div class="p-hero-cta">
+          <a class="p-btn" href="#kit" data-loc="hero" onClick="{{ctaClick}}">Baixar o Media Kit<svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor"></polygon></svg></a>
+          <a class="p-btn-line" href="#cotas" data-loc="hero-cotas" onClick="{{ctaClick}}">Ver cotas disponíveis</a>
+        </div>
+        <p class="p-hero-meta"><span><b>04 e 05/03/2027</b> · ExpoRio, Rio de Janeiro</span><span><b>10ª edição</b></span></p>
+      </div>
+    </section>
+
+    <aside id="kit" class="p-aside" aria-labelledby="p-kit-titulo">
+      <div class="p-sticky">
+        <div class="p-form-card">
+          <sc-if value="{{formOn}}" hint-placeholder-val="{{ true }}">
+            <form class="p-form" novalidate="" onSubmit="{{submitKit}}">
+              <h2 id="p-kit-titulo">Baixe o Media Kit 2027</h2>
+              <p class="sub">Cotas, contrapartidas e valores completos para a sua marca.</p>
+              <div class="p-f">
+                <label for="k-nome">Nome <i>*</i></label>
+                <div class="p-box" data-error="{{err.nomeOn}}"><input id="k-nome" name="nome" type="text" autocomplete="name" aria-invalid="{{err.nomeOn}}" aria-describedby="k-nome-e"><span class="p-line" aria-hidden="true"></span></div>
+                <sc-if value="{{err.nomeOn}}" hint-placeholder-val="{{ false }}"><p class="p-err" id="k-nome-e">{{err.nome}}</p></sc-if>
+              </div>
+              <div class="p-f">
+                <label for="k-email">E-mail corporativo <i>*</i></label>
+                <div class="p-box" data-error="{{err.emailOn}}"><input id="k-email" name="email" type="email" autocomplete="email" inputmode="email" aria-invalid="{{err.emailOn}}" aria-describedby="k-email-e"><span class="p-line" aria-hidden="true"></span></div>
+                <sc-if value="{{err.emailOn}}" hint-placeholder-val="{{ false }}"><p class="p-err" id="k-email-e">{{err.email}}</p></sc-if>
+              </div>
+              <div class="p-row2">
+                <div class="p-f">
+                  <label for="k-empresa">Empresa <i>*</i></label>
+                  <div class="p-box" data-error="{{err.empresaOn}}"><input id="k-empresa" name="empresa" type="text" autocomplete="organization" aria-invalid="{{err.empresaOn}}" aria-describedby="k-empresa-e"><span class="p-line" aria-hidden="true"></span></div>
+                  <sc-if value="{{err.empresaOn}}" hint-placeholder-val="{{ false }}"><p class="p-err" id="k-empresa-e">{{err.empresa}}</p></sc-if>
+                </div>
+                <div class="p-f">
+                  <label for="k-cargo">Cargo <small>(opcional)</small></label>
+                  <div class="p-box"><input id="k-cargo" name="cargo" type="text" autocomplete="organization-title"><span class="p-line" aria-hidden="true"></span></div>
+                </div>
+              </div>
+              <div class="p-f">
+                <label for="k-tel">Telefone / WhatsApp <i>*</i></label>
+                <div class="p-box" data-error="{{err.telOn}}"><input id="k-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="(21) 90000-0000" aria-invalid="{{err.telOn}}" aria-describedby="k-tel-e"><span class="p-line" aria-hidden="true"></span></div>
+                <sc-if value="{{err.telOn}}" hint-placeholder-val="{{ false }}"><p class="p-err" id="k-tel-e">{{err.tel}}</p></sc-if>
+              </div>
+              <div class="p-f">
+                <label for="k-cota">Cota de interesse <small>(opcional)</small></label>
+                <div class="p-box"><select id="k-cota" name="cota" ref="{{setCota}}" onChange="{{pickCota}}"><option value="">Ainda não sei</option><option value="master">Master</option><option value="prime">Prime</option><option value="smart-pro">Smart Pro</option><option value="smart">Smart</option><option value="basic-pro">Basic Pro</option><option value="basic">Basic</option></select><svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="#4e008e" stroke-width="2"></path></svg><span class="p-line" aria-hidden="true"></span></div>
+              </div>
+              <label class="p-check" data-error="{{err.aceiteOn}}"><input type="checkbox" name="aceite" aria-invalid="{{err.aceiteOn}}"><span>Autorizo o contato da equipe comercial do Smart Summit sobre patrocínio. <b style="color: #4e008e">*</b></span></label>
+              <sc-if value="{{err.aceiteOn}}" hint-placeholder-val="{{ false }}"><p class="p-err">{{err.aceite}}</p></sc-if>
+              <sc-if value="{{err.formOn}}" hint-placeholder-val="{{ false }}"><p class="p-err" role="alert">{{err.form}}</p></sc-if>
+              <button type="submit" class="p-btn" disabled="{{kitSendingAttr}}">{{kitLabel}}<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg></button>
+              <p class="fine">Campos com <b style="color: #4e008e">*</b> são obrigatórios. Seus dados são usados só para o contato comercial.</p>
+            </form>
+          </sc-if>
+          <sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+            <div class="p-done" role="status">
+              <span class="ok" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="#000049" stroke-width="2.6"></path></svg></span>
+              <h2>Pronto, {{firstName}}!</h2>
+              <p>Seu Media Kit está liberado. Nossa equipe comercial também vai entrar em contato para entender os objetivos da sua marca.</p>
+              <a class="p-btn" href="{{kitUrl}}" target="_blank" rel="noopener" onClick="{{kitOpen}}">Abrir Media Kit (PDF)<svg viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg></a>
+              <button type="button" class="again" onClick="{{resetKit}}">Enviar para outra pessoa</button>
+            </div>
+          </sc-if>
+        </div>
+        <div class="p-aside-foot">
+          <span>Prefere falar direto com o comercial?</span>
+          <a href="mailto:contato@smartsummit.com.br" data-loc="aside-email" onClick="{{ctaClick}}">contato@smartsummit.com.br</a>
+        </div>
+      </div>
+    </aside>
+
+    <section class="p-sec" aria-labelledby="p-num-t">
+      <div class="p-sec-head">
+        <p class="p-tag"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="#000049"><path d="M4 20V10h4v10zm6 0V4h4v16zm6 0v-7h4v7z"></path></svg></i><span>O TAMANHO QUE JÁ EXISTE</span></p>
+        <h2 id="p-num-t">Uma base consolidada, com <b>alcance real e espaço para crescer.</b></h2>
+      </div>
+      <div class="p-nums">
+        <div class="p-num hi"><strong>+10<small>mil</small></strong><span>Participantes</span><em>líderes, investidores e empresários</em></div>
+        <div class="p-num"><strong>+85</strong><span>Parceiros</span><em>marcas patrocinadoras em 2026</em></div>
+        <div class="p-num"><strong>+300</strong><span>Palestras</span><em>em 13 áreas de conteúdo</em></div>
+        <div class="p-num"><strong>5.500<small>m²</small></strong><span>De estrutura</span><em>feira, palcos e lounges</em></div>
+        <div class="p-num"><strong>10ª</strong><span>Edição em 2027</span><em>uma década no calendário do Rio</em></div>
+        <div class="p-num"><strong>365</strong><span>Dias de presença</span><em>conteúdo, News e digital o ano todo</em></div>
+      </div>
+      <p class="p-nums-foot">Uma <b>trajetória de sucesso</b> no calendário de eventos do Rio de Janeiro.</p>
+    </section>
+
+    <section id="beneficios" class="p-sec p-mist" aria-labelledby="p-ben-t">
+      <div class="p-sec-head">
+        <p class="p-tag"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="#000049"><path d="M3 12V4h8l10 10-8 8zM7.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"></path></svg></i><span>POR QUE SUA MARCA DEVE ESTAR AQUI</span></p>
+        <h2 id="p-ben-t">O que sua marca <b>ganha patrocinando</b></h2>
+      </div>
+      <ul class="p-bens">
+        <li class="p-ben"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 11a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7zm8.5 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM1.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5zm14.4 0c0-2-.7-3.9-2-5.3a5.6 5.6 0 0 1 8.6 5.3z"></path></svg><h3>Público qualificado</h3><p>Conexão com líderes, investidores, empreendedores, executivos e estudantes que movimentam mercados e constroem o futuro.</p></li>
+        <li class="p-ben"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 16.7l-5.9 3.2 1.3-6.5L2.5 8.8l6.6-.8z"></path></svg><h3>Posicionamento estratégico</h3><p>Associação a um evento que reúne diferentes setores e valoriza o conhecimento, a inovação e a transformação dos negócios.</p></li>
+        <li class="p-ben"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 6V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V6h5a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm1.5 0h3V4.5h-3z"></path></svg><h3>Geração de negócios</h3><p>Ambiente favorável a parcerias, atração de investimentos e novas oportunidades em diferentes setores da economia.</p></li>
+        <li class="p-ben"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 1 4 12.7V17H8v-2.3A7 7 0 0 1 12 2zM9 19h6v1.5a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 20.5z"></path></svg><h3>Conteúdo e inovação</h3><p>Presença em discussões relevantes sobre tendências, tecnologia, transformações de mercado e perspectivas para o Brasil e o mundo.</p></li>
+        <li class="p-ben wide"><div><h3>Alcance amplificado, 365 dias por ano</h3><p>Relacionamento que não termina em dois dias de evento: sua marca em diferentes canais, com repercussão na mídia e continuidade no digital ao longo do ano.</p><ul><li>Conteúdo contínuo</li><li>Smart Summit News (impressa e digital)</li><li>Podcast Mesa de Sócio</li><li>Presença digital multiplataforma</li></ul></div></li>
+      </ul>
+    </section>
+
+    <section class="p-sec" aria-labelledby="p-aud-t">
+      <div class="p-sec-head">
+        <p class="p-tag"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="#000049"><path d="M12 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm-8 8c0-4.4 3.6-7 8-7s8 2.6 8 7z"></path></svg></i><span>QUEM SUA MARCA ENCONTRA</span></p>
+        <h2 id="p-aud-t">Um ecossistema <b>plural e decisor</b></h2>
+      </div>
+      <ul class="p-aud">
+        <li><b>Executivos</b><span>Tomadores de decisão que definem estratégias e orientam resultados.</span></li>
+        <li><b>Investidores</b><span>Alocam capital, identificam oportunidades e movimentam mercados.</span></li>
+        <li><b>Empresários</b><span>Líderes à frente de empresas de diferentes setores e portes.</span></li>
+        <li><b>Empreendedores</b><span>Criam soluções e transformam ideias em negócios.</span></li>
+        <li><b>Formadores de opinião</b><span>Criadores, jornalistas e especialistas que conectam audiências.</span></li>
+        <li><b>Professores e estudantes</b><span>Academia que renova o olhar sobre o futuro.</span></li>
+      </ul>
+    </section>
+
+
+    <section id="cotas" ref="{{setCotas}}" class="p-sec p-mist" aria-labelledby="p-cotas-t">
+      <div class="p-sec-head">
+        <p class="p-tag"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="#000049"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm1 4h-2v1.1c-1.7.4-2.8 1.6-2.8 3.1 0 1.9 1.5 2.6 3.3 3.1 1.4.4 1.9.7 1.9 1.3s-.6 1-1.6 1c-1.1 0-1.8-.5-1.9-1.4H7.8c.1 1.7 1.3 2.9 3.2 3.3V19h2v-1.5c1.8-.4 2.9-1.6 2.9-3.2 0-2-1.5-2.7-3.4-3.2-1.4-.4-1.8-.7-1.8-1.2s.5-.9 1.4-.9 1.5.4 1.6 1.2h2.1c-.1-1.6-1.1-2.7-2.8-3.1z"></path></svg></i><span>COTAS DE PATROCÍNIO E APOIO</span></p>
+        <h2 id="p-cotas-t">Uma cota para cada <b>objetivo de marca</b></h2>
+        <p>Diferentes possibilidades de participação, de forma estratégica e alinhada aos seus objetivos. Valores e a lista completa de contrapartidas estão no Media Kit.</p>
+      </div>
+      <div class="p-tiers">
+        <sc-for list="{{tiers}}" as="t" hint-placeholder-count="6">
+          <article class="{{t.cls}}" aria-labelledby="{{t.hid}}">
+            <sc-if value="{{t.hasImg}}" hint-placeholder-val="{{ true }}"><figure class="p-tier-img"><img src="{{t.img}}" alt="{{t.alt}}" width="1400" height="788" loading="lazy"><figcaption>Projeção ilustrativa</figcaption></figure></sc-if>
+            <div class="p-tier-body">
+            <div class="p-tier-l">
+              <span class="lv">{{t.level}}</span>
+              <h3 id="{{t.hid}}">{{t.name}}</h3>
+              <span class="p-tier-size">{{t.size}}</span>
+              <p class="ds">{{t.desc}}</p>
+            </div>
+            <ul>
+              <sc-for list="{{t.items}}" as="f" hint-placeholder-count="4"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="{{t.check}}" stroke-width="2.4"></path></svg>{{f}}</li></sc-for>
+            </ul>
+            <button type="button" class="go" data-cota="{{t.id}}" onClick="{{chooseCota}}">Quero a cota {{t.name}}<svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor"></polygon></svg></button>
+            </div>
+          </article>
+        </sc-for>
+      </div>
+      <p class="p-tiers-note">Projetos especiais e ativações sob medida também são possíveis. Fale com o comercial.</p>
+    </section>
+
+    <section class="p-sec" aria-labelledby="p-logos-t">
+      <div class="p-sec-head">
+        <h2 id="p-logos-t">Marcas que já fazem <b>parte dessa história</b></h2>
+        <p>Algumas das marcas patrocinadoras da edição de 2026.</p>
+      </div>
+      <ul class="p-logos">
+        <li>Paramis Capital</li><li>AZ Quest</li><li>be.smart</li><li>InvestSmart XP</li><li>Nelogica</li><li>OnTick</li><li>Sebrae</li><li>Avenue</li><li>MetLife</li><li>Inter Asset</li><li>Itaú Asset</li><li>BNP Paribas AM</li><li>Safra</li><li>Verde Asset</li><li>SPX Capital</li><li>Vinci Compass</li><li>Hashdex</li><li>Mercado Bitcoin</li><li>Porto Bank</li><li>Icatu Seguros</li><li>Mapfre Investimentos</li><li>Anbima</li><li>Sympla</li><li>+ 60 marcas</li>
+      </ul>
+    </section>
+
+    <section class="p-sec p-final" aria-labelledby="p-final-t">
+      <h2 id="p-final-t">Vamos conversar? <b>Sua marca também pode fazer parte dessa história.</b></h2>
+      <p class="s">Diferentes mercados. Diferentes perspectivas. Um mesmo lugar para se encontrar.</p>
+      <div class="row">
+        <a class="p-btn" href="#kit" data-loc="final" onClick="{{ctaClick}}">Baixar o Media Kit<svg viewBox="0 0 115 156" aria-hidden="true"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor"></polygon></svg></a>
+        <a class="p-btn-line" href="mailto:contato@smartsummit.com.br" data-loc="final-email" onClick="{{ctaClick}}">contato@smartsummit.com.br</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="p-bar" role="region" aria-label="Baixar Media Kit">
+    <div class="p-bar-in">
+      <p>Cotas a partir do Basic · <b>Media Kit 2027</b></p>
+      <a class="p-btn" href="#kit" data-loc="sticky" onClick="{{ctaClick}}">Baixar Media Kit</a>
+    </div>
+  </div>
+
+  <footer class="p-foot">
+    <div class="p-foot-in">
+      <a href="./Main.dc.html" aria-label="Smart Summit 2027, voltar para o início"><img src="/_blob/862c7ce52f06b1e226237bb03d237732" alt="Smart Summit 2027 — 10 anos" width="130" height="30" loading="lazy"></a>
+      <p>© 2027 Smart Summit</p>
+      <p><a href="mailto:contato@smartsummit.com.br">contato@smartsummit.com.br</a></p>
+      <p><a href="https://www.instagram.com/smart.summit/" target="_blank" rel="noopener">@smart.summit</a> · Organização <a href="https://pivoagencia.com/" target="_blank" rel="noopener">Pivô Agência</a></p>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6860}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { done: false, err: {}, firstName: '', sending: false };
+  }
+  // ---- Configuração (preencher antes de subir) ----
+  // pixelId: ID numérico do pixel da Meta. kitUrl: link do PDF do Media Kit.
+  // No canvas o envio é simulado. No site publicado, site.js substitui sendForm para gravar no Supabase.
+  sendForm(kind, data) { return new Promise((res) => setTimeout(() => res({ ok: true }), 600)); }
+  // Guarda UTMs e IDs de clique (Meta/Google) da primeira visita para repassar ao Sympla mesmo depois de navegar no site.
+  attrKeys() { return ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'fbclid', 'gclid', 'gbraid', 'wbraid', 'ttclid']; }
+  saveAttribution() {
+    try {
+      const q = new URLSearchParams(window.location.search), got = {};
+      this.attrKeys().forEach((k) => { if (q.get(k)) got[k] = q.get(k); });
+      if (Object.keys(got).length) window.localStorage.setItem('ss_attr', JSON.stringify(Object.assign(got, { ts: Date.now() })));
+    } catch (e) {}
+  }
+  attribution() {
+    const out = {};
+    try {
+      const s = JSON.parse(window.localStorage.getItem('ss_attr') || 'null');
+      if (s && Date.now() - (s.ts || 0) < 90 * 864e5) this.attrKeys().forEach((k) => { if (s[k]) out[k] = s[k]; });
+    } catch (e) {}
+    try { const q = new URLSearchParams(window.location.search); this.attrKeys().forEach((k) => { if (q.get(k)) out[k] = q.get(k); }); } catch (e) {}
+    return out;
+  }
+  cfg() {
+    return { pixelId: '', kitUrl: '/_blob/0e8440e64d4a3c5fca86af7b6d85e1a9' };
+  }
+  componentDidMount() { this.initPixel(); this.saveAttribution(); }
+  componentWillUnmount() { if (this.io) this.io.disconnect(); }
+  initPixel() {
+    const { pixelId } = this.cfg();
+    window.dataLayer = window.dataLayer || [];
+    if (!/^\d{8,20}$/.test(pixelId) || typeof document === 'undefined') return;
+    if (!window.fbq) {
+      const n = window.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!window._fbq) window._fbq = n;
+      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+      const s = document.createElement('script'); s.async = true; s.src = 'https://connect.facebook.net/en_US/fbevents.js';
+      document.head.appendChild(s);
+      window.fbq('init', pixelId);
+    }
+    window.fbq('track', 'PageView');
+  }
+  track(name, params, custom) {
+    const p = Object.assign({ page: 'patrocine' }, params || {});
+    const eventID = name + '.' + Date.now() + '.' + Math.random().toString(36).slice(2, 8);
+    try { if (window.fbq) window.fbq(custom ? 'trackCustom' : 'track', name, p, { eventID }); } catch (e) {}
+    (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: 'meta_' + name, event_id: eventID }, p));
+  }
+  goKit() {
+    const el = document.getElementById('kit');
+    if (el && el.scrollIntoView) el.scrollIntoView({ behavior: window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    setTimeout(() => { const f = document.getElementById('k-nome'); if (f) f.focus({ preventScroll: true }); }, 400);
+  }
+  renderVals() {
+    const E = this.state.err || {};
+    const err = {};
+    ['nome', 'email', 'empresa', 'tel', 'aceite', 'form'].forEach((k) => { err[k] = E[k] || ''; err[k + 'On'] = E[k] ? 'true' : 'false'; });
+    const chk = (c) => c;
+    const TIERS = [
+      { id: 'master', img: '/_blob/e96e045c74123e57f3e6ecf0d7d72a0f', alt: 'Estande Master com lounge, mesa de reunião, balcão e torres iluminadas', size: 'Estande 36 m²', level: 'PATROCÍNIO · 01', name: 'Master', desc: 'Posicionamento de liderança, máxima exposição e experiências exclusivas.', feat: true,
+        items: ['Estande de 36 m² com montagem incluída', 'Palestra exclusiva de 40 min no palco Negócios e Oportunidades', 'Painel na Plenária Principal', 'Assinatura de um lounge de relacionamento', 'Acesso ao mailing do evento, conforme a LGPD', 'Conteúdo na Smart Summit News: 2 páginas em 2 edições', '4 ingressos com open beer para o show de 10 anos'] },
+      { id: 'prime', img: '/_blob/46884b9fb59a63c576a7cfc3b4687711', alt: 'Estande Prime com painel de marca, lounge, mesa de reunião e torre com TV', size: 'Estande 24 m²', level: 'PATROCÍNIO · 02', name: 'Prime', desc: 'Visibilidade ampliada, conteúdo exclusivo e conexões estratégicas.',
+        items: ['Estande de 24 m² com montagem incluída', 'Palestra exclusiva de 30 min', 'Painel na Plenária Principal', '1 página em 2 edições da Smart Summit News'] },
+      { id: 'smart-pro', img: '/_blob/0d5da53d16dd72c7e71ae716e752c937', alt: 'Estande Smart Pro fechado com TV, lounge e balcão de atendimento', size: 'Estande 12 m²', level: 'PATROCÍNIO · 03', name: 'Smart Pro', desc: 'Presença ampliada, conteúdo e oportunidades de conexão.',
+        items: ['Estande de 12 m² com montagem incluída', 'Painel de 25 min no palco Negócios e Oportunidades', '1 página em 1 edição da Smart Summit News', 'Marca nos materiais digitais oficiais'] },
+      { id: 'smart', img: '', alt: '', size: 'Estande 6 m²', level: 'PATROCÍNIO · 04', name: 'Smart', desc: 'Presença estratégica para conectar sua marca a públicos qualificados.',
+        items: ['Estande de 6 m² com montagem incluída', 'Painel de 20 min no palco Melhor Investimento', 'Marca nos materiais digitais oficiais'] },
+      { id: 'basic-pro', img: '/_blob/5a1bd1dae14e17b7b854090be6f1dd59', alt: 'Estande Basic Pro com painel de marca e balcão', size: 'Estande 4 m² · Mezanino', level: 'APOIO · 05', name: 'Basic Pro', desc: 'Mais visibilidade para ampliar a presença da sua marca.',
+        items: ['Estande de 4 m² no Mezanino', 'Marca no site oficial do evento', 'Marca em 2 painéis de LED'] },
+      { id: 'basic', img: '/_blob/90dcee244d24b1fc2658b2611a375119', alt: 'Totem e balcão Basic com a marca do evento', size: 'Totem + balcão · Mezanino', level: 'APOIO · 06', name: 'Basic', desc: 'Uma porta de entrada para conectar sua marca ao Smart Summit.',
+        items: ['Totem + balcão no Mezanino', 'Acesso ao público qualificado', 'Marca em 1 painel de LED'] },
+    ];
+    return {
+      formOn: !this.state.done, done: this.state.done, err, firstName: this.state.firstName,
+      kitUrl: this.cfg().kitUrl,
+      tiers: TIERS.map((t) => ({ ...t, cls: t.feat ? 'p-tier feat' : 'p-tier', hasImg: !!t.img, hid: 'p-t-' + t.id, check: chk(t.feat ? '#40c1ac' : '#4e008e') })),
+      setCota: (el) => { if (el) this.cotaEl = el; },
+      setCotas: (el) => {
+        if (!el || this.io || typeof IntersectionObserver === 'undefined') return;
+        this.io = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; this.io.disconnect(); this.track('ViewContent', { content_name: 'Cotas de patrocínio', content_category: 'sponsorship' }); }, { threshold: 0.2 });
+        this.io.observe(el);
+      },
+      pickCota: (e) => this.track('SelectCota', { cota: e.currentTarget.value || 'indefinida' }, true),
+      chooseCota: (e) => {
+        const id = e.currentTarget.getAttribute('data-cota');
+        if (this.state.done) this.setState({ done: false });
+        setTimeout(() => { const s = this.cotaEl || document.getElementById('k-cota'); if (s) s.value = id; }, 0);
+        this.track('CTAClick', { location: 'cota', cota: id }, true);
+        this.goKit();
+      },
+      ctaClick: (e) => { const loc = e && e.currentTarget && e.currentTarget.getAttribute('data-loc'); this.track('CTAClick', { location: loc || 'cta' }, true); },
+      kitLabel: this.state.sending ? 'Enviando…' : 'Baixar o Media Kit', kitSendingAttr: this.state.sending ? true : null,
+      submitKit: (e) => {
+        e.preventDefault();
+        const f = e.currentTarget, v = (n) => ((f.elements[n] && f.elements[n].value) || '').trim();
+        const er = {};
+        if (!v('nome')) er.nome = 'Informe seu nome.';
+        if (!v('email')) er.email = 'Informe seu e-mail.';
+        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))) er.email = 'Digite um e-mail válido, como nome@empresa.com.';
+        if (!v('empresa')) er.empresa = 'Informe sua empresa.';
+        if (v('tel').replace(/\D/g, '').length < 10) er.tel = 'Informe um telefone com DDD.';
+        if (!f.elements.aceite.checked) er.aceite = 'Marque a autorização para continuar.';
+        if (Object.keys(er).length) {
+          this.setState({ err: er });
+          const k = ['nome', 'email', 'empresa', 'tel', 'aceite'].find((n) => er[n]);
+          setTimeout(() => { const el = f.elements[k]; if (el) el.focus(); }, 0);
+          return;
+        }
+        if (this.state.sending) return;
+        const cota = v('cota') || 'indefinida';
+        const data = { nome: v('nome'), email: v('email'), empresa: v('empresa'), cargo: v('cargo'), telefone: v('tel'), cota, aceite: true };
+        this.setState({ sending: true, err: {} });
+        this.sendForm('media_kit', data).then((r) => {
+          if (!r || !r.ok) throw new Error('falha');
+          this.track('Lead', { content_name: 'Media Kit 2027', content_category: 'sponsorship', cota });
+          this.setState({ sending: false, done: true, firstName: data.nome.split(' ')[0] });
+        }).catch(() => this.setState({ sending: false, err: { form: 'Não foi possível enviar agora. Tente de novo ou escreva para contato@smartsummit.com.br.' } }));
+      },
+      kitOpen: () => this.track('MediaKitDownload', {}, true),
+      resetKit: () => { this.setState({ done: false, err: {} }); setTimeout(() => { const n = document.getElementById('k-nome'); if (n) n.focus(); }, 30); },
+    };
+  }
+}
+</script>
+</body>
+</html>

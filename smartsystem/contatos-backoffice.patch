@@ -1,0 +1,342 @@
+From c22474312e83dcbbaec7848f99c7ca9996d2f8fd Mon Sep 17 00:00:00 2001
+From: SmartSummit <noreply@anthropic.com>
+Date: Fri, 18 Dec 2026 19:29:25 +0000
+Subject: [PATCH] =?UTF-8?q?Contatos=20do=20site:=20tabela=20contacts,=20fu?=
+ =?UTF-8?q?n=C3=A7=C3=A3o=20submit=5Fcontact=20e=20tela=20no=20backoffice?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_0122AGWAWfDMmAESccd2J6f7
+---
+ apps/admin/src/app/(painel)/contatos/page.tsx | 91 +++++++++++++++++++
+ apps/admin/src/components/admin/nav.ts        |  1 +
+ apps/admin/src/components/admin/status.tsx    |  4 +
+ packages/shared/src/lib/data/mock/index.ts    |  1 +
+ packages/shared/src/lib/data/mock/seed.ts     |  7 +-
+ packages/shared/src/lib/data/source.ts        |  4 +-
+ .../shared/src/lib/data/supabase/index.ts     |  2 +-
+ .../shared/src/lib/data/supabase/schema.ts    |  1 +
+ packages/shared/src/lib/data/types.ts         | 16 ++++
+ .../20261218120000_contatos_site.sql          | 75 +++++++++++++++
+ 10 files changed, 199 insertions(+), 3 deletions(-)
+ create mode 100644 apps/admin/src/app/(painel)/contatos/page.tsx
+ create mode 100644 supabase/migrations/20261218120000_contatos_site.sql
+
+diff --git a/apps/admin/src/app/(painel)/contatos/page.tsx b/apps/admin/src/app/(painel)/contatos/page.tsx
+new file mode 100644
+index 0000000..b4a4546
+--- /dev/null
++++ b/apps/admin/src/app/(painel)/contatos/page.tsx
+@@ -0,0 +1,91 @@
++"use client";
++import { useState } from "react";
++import { db } from "@/lib/data";
++import type { Contact, ContactStatus } from "@/lib/data/types";
++import { useCollection } from "@/lib/use-collection";
++import { EVENT_ID } from "@/components/admin/AdminContext";
++import { DataTable } from "@/components/ds/DataTable";
++import { Button, DescList, IconButton, KpiPanel, PageHeader, Segmented } from "@/components/ds/primitives";
++import { ConfirmDialog, Modal, useToast } from "@/components/ds/overlays";
++import { Icon } from "@/components/ds/Icon";
++import { StatusTag } from "@/components/admin/status";
++import { num } from "@/lib/format";
++
++type Filter = "todos" | ContactStatus;
++const ORIGIN_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "page"];
++const origin = (c: Contact) => {
++  const t = c.tracking ?? {};
++  const src = [t.utm_source, t.utm_campaign].filter(Boolean).join(" · ");
++  return src || (t.gclid ? "Google Ads" : t.fbclid ? "Meta (Facebook/Instagram)" : "Direto");
++};
++const replyHref = (c: Contact) =>
++  `mailto:${encodeURIComponent(c.email)}?subject=${encodeURIComponent("SmartSummit 2027 · resposta ao seu contato")}&body=${encodeURIComponent(`Olá, ${c.name.split(" ")[0]}!\n\n\n\n---\nSua mensagem:\n${c.message}`)}`;
++
++/** Mensagens do formulário "Fale com a gente" do site (tabela contacts). */
++export default function ContactsPage() {
++  const toast = useToast();
++  const ct = useCollection(db.contacts, { eventId: EVENT_ID });
++  const [filter, setFilter] = useState<Filter>("novo");
++  const [open, setOpen] = useState<Contact | null>(null);
++  const [del, setDel] = useState<Contact | null>(null);
++  const count = (s: ContactStatus) => ct.items.filter((c) => c.status === s).length;
++  const rows = filter === "todos" ? ct.items : ct.items.filter((c) => c.status === filter);
++  const setStatus = async (c: Contact, status: ContactStatus) => {
++    await ct.update(c.id, { status });
++    toast(status === "respondido" ? "Marcado como respondido." : status === "arquivado" ? "Mensagem arquivada." : "Mensagem reaberta.", { icon: "check-circle" });
++    setOpen(null);
++  };
++  return (
++    <>
++      <PageHeader crumbs={[{ label: "Conteúdo" }, { label: "Contatos do site" }]} title="Contatos do site"
++        description="Mensagens enviadas pelo formulário “Fale com a gente” do site. Responda por e-mail e marque como respondido." />
++      <KpiPanel loading={ct.loading} items={[
++        { label: "Novos", value: num(count("novo")), hint: "aguardando resposta" },
++        { label: "Respondidos", value: num(count("respondido")) },
++        { label: "Total recebido", value: num(ct.items.length) },
++      ]} />
++      <DataTable label="Contatos do site" rows={rows} loading={ct.loading} onRowClick={(c) => setOpen(c)}
++        toolbar={<Segmented label="Filtrar por status" value={filter} onChange={setFilter} items={[
++          { value: "novo", label: `Novos (${count("novo")})` },
++          { value: "respondido", label: "Respondidos" },
++          { value: "arquivado", label: "Arquivados" },
++          { value: "todos", label: "Todos" },
++        ]} />}
++        empty={{ title: "Nenhuma mensagem aqui", text: filter === "novo" ? "Tudo respondido. As novas mensagens do site aparecem nesta lista." : "Troque o filtro para ver outras mensagens." }}
++        columns={[
++          { key: "d", header: "Recebido em", width: 172, sortValue: (c) => c.createdAt.split(" ")[0].split("/").reverse().join("") + c.createdAt.split(" ")[1], render: (c) => <span className="nowrap">{c.createdAt}</span> },
++          { key: "n", header: "Nome", width: "22%", sortValue: (c) => c.name, render: (c) => <span className="person-cell__tx"><span>{c.name}</span><span className="ds-text-backoffice-body-sm muted ellipsis">{c.email}</span></span> },
++          { key: "m", header: "Mensagem", render: (c) => <span className="ellipsis">{c.message}</span>, hideOnMobile: true },
++          { key: "o", header: "Origem", width: 170, render: (c) => <span className="ds-text-backoffice-body-sm ellipsis">{origin(c)}</span>, hideOnMobile: true },
++          { key: "s", header: "Status", width: 128, render: (c) => <StatusTag status={`contato-${c.status}`} /> },
++          { key: "a", header: "", width: 96, render: (c) => <span className="act-cell" onClick={(e) => e.stopPropagation()}><IconButton icon="eye" label={`Abrir mensagem de ${c.name}`} onClick={() => setOpen(c)} /><IconButton icon="trash" label={`Excluir mensagem de ${c.name}`} onClick={() => setDel(c)} /></span> },
++        ]} />
++      <Modal open={!!open} onClose={() => setOpen(null)} title={open ? `Mensagem de ${open.name}` : ""} width="lg"
++        footer={open && <>
++          {open.status !== "arquivado"
++            ? <Button variant="tertiary" onClick={() => setStatus(open, "arquivado")}>Arquivar</Button>
++            : <Button variant="tertiary" onClick={() => setStatus(open, "novo")}>Reabrir</Button>}
++          {open.status !== "respondido" && <Button variant="secondary" onClick={() => setStatus(open, "respondido")}>Marcar como respondido</Button>}
++          <a className="btn btn--primary ds-text-backoffice-label-md" href={replyHref(open)} target="_blank" rel="noreferrer"><Icon name="envelope-simple" />Responder por e-mail</a>
++        </>}>
++        {open && <>
++          <DescList cols={2} items={[
++            { label: "Nome", value: open.name },
++            { label: "E-mail", value: <a className="link" href={`mailto:${open.email}`}>{open.email}</a> },
++            { label: "Empresa", value: open.company },
++            { label: "Recebido em", value: open.createdAt },
++            { label: "Status", value: <StatusTag status={`contato-${open.status}`} /> },
++            { label: "Origem", value: origin(open) },
++          ]} />
++          <p className="ds-text-backoffice-body-md" style={{ whiteSpace: "pre-wrap", marginTop: 16 }}>{open.message}</p>
++          {Object.keys(open.tracking ?? {}).length > 0 && (
++            <DescList cols={2} items={Object.entries(open.tracking).filter(([k]) => ORIGIN_KEYS.includes(k) || k.endsWith("clid")).map(([k, v]) => ({ label: k, value: String(v) }))} />
++          )}
++        </>}
++      </Modal>
++      <ConfirmDialog open={!!del} onClose={() => setDel(null)} title="Excluir mensagem?" danger confirmLabel="Excluir"
++        text={<>A mensagem de “{del?.name}” será apagada de vez. Para só tirar da lista, use Arquivar.</>}
++        onConfirm={() => { if (!del) return; ct.remove(del.id); toast("Mensagem excluída."); }} />
++    </>
++  );
++}
+diff --git a/apps/admin/src/components/admin/nav.ts b/apps/admin/src/components/admin/nav.ts
+index a037572..ac5ed55 100644
+--- a/apps/admin/src/components/admin/nav.ts
++++ b/apps/admin/src/components/admin/nav.ts
+@@ -22,6 +22,7 @@ export const NAV: NavSection[] = [
+       { label: "Patrocinadores", href: "/patrocinadores", icon: "handshake", module: "patrocinadores" },
+       { label: "Palcos", href: "/palcos", icon: "map-pin", module: "palcos" },
+       { label: "Programação", href: "/programacao", icon: "calendar-blank", module: "programacao" },
++      { label: "Contatos do site", href: "/contatos", icon: "envelope-simple", module: "site" },
+     ],
+   },
+   {
+diff --git a/apps/admin/src/components/admin/status.tsx b/apps/admin/src/components/admin/status.tsx
+index b839af6..ec578c5 100644
+--- a/apps/admin/src/components/admin/status.tsx
++++ b/apps/admin/src/components/admin/status.tsx
+@@ -46,6 +46,10 @@ const MAP: Record<string, Def> = {
+   ativo: { label: "Ativo", tone: "success" },
+   inativo: { label: "Inativo", tone: "neutral", icon: "minus" },
+   // palcos
++  // contatos do site
++  "contato-novo": { label: "Novo", tone: "primary", icon: "envelope-simple" },
++  "contato-respondido": { label: "Respondido", tone: "success" },
++  "contato-arquivado": { label: "Arquivado", tone: "neutral" },
+   "palco-ativo": { label: "Ativo", tone: "success" },
+   "palco-inativo": { label: "Inativo", tone: "neutral", icon: "minus" },
+ };
+diff --git a/packages/shared/src/lib/data/mock/index.ts b/packages/shared/src/lib/data/mock/index.ts
+index c67b7f7..e3a9434 100644
+--- a/packages/shared/src/lib/data/mock/index.ts
++++ b/packages/shared/src/lib/data/mock/index.ts
+@@ -23,6 +23,7 @@ export const mockDataSource: DataSource = {
+   booths: memoryRepo(seed.booths, "bo"),
+   tasks: memoryRepo(seed.tasks, "ta"),
+   notifications,
++  contacts: memoryRepo(seed.contacts, "ct"),
+   roles: memoryRepo(seed.roles, "rl"),
+   users: memoryRepo(seed.users, "us"),
+ 
+diff --git a/packages/shared/src/lib/data/mock/seed.ts b/packages/shared/src/lib/data/mock/seed.ts
+index 87e7fc0..ad8d7f7 100644
+--- a/packages/shared/src/lib/data/mock/seed.ts
++++ b/packages/shared/src/lib/data/mock/seed.ts
+@@ -11,7 +11,7 @@
+  */
+ import { freeCoupon, friendsCoupon } from "../../coupons";
+ import type {
+-  AppUser, Booth, EventEdition, Notification, Role, Session, Speaker, Sponsor, SponsorCategory, Stage, Talk, Task, TicketCategory, TicketImport, TicketSale, Track, Action, ModuleKey,
++  AppUser, Booth, Contact, EventEdition, Notification, Role, Session, Speaker, Sponsor, SponsorCategory, Stage, Talk, Task, TicketCategory, TicketImport, TicketSale, Track, Action, ModuleKey,
+ } from "../types";
+ import { MODULES, ACTIONS } from "../types";
+ 
+@@ -142,3 +142,8 @@ export const tasks: Task[] = [{
+ export const notifications: Notification[] = [
+   { id: uid(17, 1), eventId: E, at: "há 1 h", kind: "prazo", title: "Prazo próximo", text: "Enviar briefing aos palestrantes confirmados até 15/12.", read: false, href: "/tarefas" },
+ ];
++
++// ---------- Contatos do site (formulário "Fale com a gente") ----------
++export const contacts: Contact[] = [
++  { id: uid(18, 1), eventId: E, name: "Marina Costa", email: "marina.costa@exemplo.com", company: "Empresa Exemplo", message: "Gostaria de saber se haverá meia-entrada para estudantes.", tracking: { utm_source: "instagram", utm_campaign: "lancamento" }, status: "novo", createdAt: "10/12/2026 14:32" },
++];
+diff --git a/packages/shared/src/lib/data/source.ts b/packages/shared/src/lib/data/source.ts
+index 879a9ca..7e42c57 100644
+--- a/packages/shared/src/lib/data/source.ts
++++ b/packages/shared/src/lib/data/source.ts
+@@ -8,7 +8,7 @@
+  * trocar a exportação em `src/lib/data/index.ts`. As interfaces não mudam.
+  */
+ import type {
+-  AppUser, Booth, EventEdition, Notification, Role, Session, Speaker, Sponsor, SponsorCategory, Stage, Talk, Task, TicketCategory, TicketImport, TicketSale, Track, ID,
++  AppUser, Booth, EventEdition, Contact, Notification, Role, Session, Speaker, Sponsor, SponsorCategory, Stage, Talk, Task, TicketCategory, TicketImport, TicketSale, Track, ID,
+ } from "./types";
+ 
+ export type Query<T> = Partial<Pick<T, Extract<keyof T, string>>>;
+@@ -39,6 +39,8 @@ export interface DataSource {
+   booths: Repository<Booth>;
+   tasks: Repository<Task>;
+   notifications: Repository<Notification>;
++  /** Mensagens do formulário de contato do site (só leitura e mudança de status). */
++  contacts: Repository<Contact>;
+   roles: Repository<Role>;
+   users: Repository<AppUser>;
+ 
+diff --git a/packages/shared/src/lib/data/supabase/index.ts b/packages/shared/src/lib/data/supabase/index.ts
+index 7c6963b..4dc29de 100644
+--- a/packages/shared/src/lib/data/supabase/index.ts
++++ b/packages/shared/src/lib/data/supabase/index.ts
+@@ -96,7 +96,7 @@ export function createSupabaseDataSource(audience: "public" | "team"): DataSourc
+   return {
+     events: r("events"), speakers: r("speakers"), tracks: r("tracks"), talks: r("talks"), stages: r("stages"), sessions: r("sessions"),
+     sponsorCategories: r("sponsorCategories"), sponsors: r("sponsors"), ticketCategories: r("ticketCategories"), ticketSales: r("ticketSales"),
+-    ticketImports: r("ticketImports"), booths: r("booths"), tasks: r("tasks"), notifications: r("notifications"), roles: r("roles"), users: r("users"),
++    ticketImports: r("ticketImports"), booths: r("booths"), tasks: r("tasks"), notifications: r("notifications"), roles: r("roles"), users: r("users"), contacts: r("contacts"),
+ 
+     async submitSpeakerApplication(input) {
+       const { data, error } = await getSupabase().rpc("submit_speaker_application", { p: input });
+diff --git a/packages/shared/src/lib/data/supabase/schema.ts b/packages/shared/src/lib/data/supabase/schema.ts
+index fe5d6c1..d5181a7 100644
+--- a/packages/shared/src/lib/data/supabase/schema.ts
++++ b/packages/shared/src/lib/data/supabase/schema.ts
+@@ -64,6 +64,7 @@ export const TABLES = {
+   ticketSales: { table: "ticket_sales", read: { amount: num }, order: { column: "date", ascending: false } },
+   booths: { table: "booths", read: { price: num }, order: { column: "code", ascending: true } },
+   tasks: { table: "tasks", cols: { start: "start_date" } },
++  contacts: { table: "contacts", read: { createdAt: brDateTime }, write: { createdAt: drop }, order: { column: "created_at", ascending: false } },
+   notifications: { table: "notifications", cols: { at: "created_at", text: "body" }, read: { at: relative }, write: { at: drop } },
+ } satisfies Record<string, TableDef>;
+ export type TableKey = keyof typeof TABLES;
+diff --git a/packages/shared/src/lib/data/types.ts b/packages/shared/src/lib/data/types.ts
+index 78b405b..2b86223 100644
+--- a/packages/shared/src/lib/data/types.ts
++++ b/packages/shared/src/lib/data/types.ts
+@@ -272,6 +272,22 @@ export interface Notification {
+   href?: string;
+ }
+ 
++/** Mensagem do formulário "Fale com a gente" do site (tabela contacts, função submit_contact). */
++export type ContactStatus = "novo" | "respondido" | "arquivado";
++export interface Contact {
++  id: ID;
++  eventId: ID;
++  name: string;
++  email: string;
++  company: string;
++  message: string;
++  /** Origem da visita (utm_*, fbclid, gclid, página). */
++  tracking: Record<string, string>;
++  status: ContactStatus;
++  /** "dd/mm/aaaa hh:mm" (horário de Brasília). */
++  createdAt: string;
++}
++
+ // ---------- Acesso ----------
+ export const MODULES = [
+   "dashboard",
+diff --git a/supabase/migrations/20261218120000_contatos_site.sql b/supabase/migrations/20261218120000_contatos_site.sql
+new file mode 100644
+index 0000000..19bf497
+--- /dev/null
++++ b/supabase/migrations/20261218120000_contatos_site.sql
+@@ -0,0 +1,75 @@
++-- SmartSummit · formulário "Fale conosco" do site público
++-- Copie este arquivo para supabase/migrations/ do repositório SmartSystem e aplique como as outras
++-- migrações (`npx supabase db push`), ou rode no SQL Editor do projeto.
++--
++-- Segue os mesmos princípios do esquema inicial:
++--   * o visitante (anon) não lê nada: só grava pela função submit_contact (security definer);
++--   * a equipe lê pela RLS, por edição e permissão do módulo "site";
++--   * cada mensagem vira notificação no backoffice.
++-- O Media Kit da página Patrocine usa a função que já existe, submit_lead (kind = 'patrocinio').
++
++-- Seguro para produção: não apaga nem altera nada que já exista.
++-- Se a tabela contacts ou a função submit_contact já existirem, o script para antes de mudar qualquer coisa.
++-- Tudo roda numa transação: ou aplica inteiro, ou não aplica nada.
++
++begin;
++
++do $$
++begin
++  if to_regclass('public.contacts') is not null then
++    raise exception 'A tabela public.contacts já existe: nada foi alterado.';
++  end if;
++  if exists (select 1 from pg_proc where proname = 'submit_contact' and pronamespace = 'public'::regnamespace) then
++    raise exception 'A função public.submit_contact já existe: nada foi alterado.';
++  end if;
++end $$;
++
++create table public.contacts (
++  id uuid primary key default gen_random_uuid(),
++  event_id uuid not null references public.events(id) on delete cascade,
++  name text not null check (char_length(name) between 1 and 120),
++  email text not null check (char_length(email) <= 254),
++  company text not null default '' check (char_length(company) <= 120),
++  message text not null check (char_length(message) between 1 and 4000),
++  tracking jsonb not null default '{}'::jsonb,   -- utm_*, fbclid, gclid, _fbp/_fbc, página e versão A/B
++  status text not null default 'novo' check (status in ('novo','respondido','arquivado')),
++  created_at timestamptz not null default now()
++);
++create index contacts_event_created_idx on public.contacts (event_id, created_at desc);
++
++alter table public.contacts enable row level security;
++
++create policy contacts_select on public.contacts for select to authenticated
++  using (event_id = public.current_event_id() and public.can('site', 'ver'));
++create policy contacts_update on public.contacts for update to authenticated
++  using (event_id = public.current_event_id() and public.can('site', 'editar'));
++create policy contacts_delete on public.contacts for delete to authenticated
++  using (event_id = public.current_event_id() and public.can('site', 'excluir'));
++
++grant select, update, delete on public.contacts to authenticated;
++grant all on public.contacts to service_role;
++
++create function public.submit_contact(p jsonb) returns void
++language plpgsql security definer set search_path = public as $$
++declare ev uuid := (p->>'eventId')::uuid;
++begin
++  if ev is null or not exists (select 1 from events where id = ev) then raise exception 'Edição inválida'; end if;
++  if coalesce(trim(p->>'name'),'') = '' or (p->>'email') !~* '^[^@\s]+@[^@\s]+\.[^@\s]+$'
++     or coalesce(trim(p->>'message'),'') = '' then
++    raise exception 'Dados inválidos';
++  end if;
++  insert into contacts (event_id, name, email, company, message, tracking)
++  values (ev, left(trim(p->>'name'),120), left(trim(p->>'email'),254), left(coalesce(p->>'company',''),120),
++          left(trim(p->>'message'),4000),
++          case when jsonb_typeof(p->'tracking') = 'object' then p->'tracking' else '{}'::jsonb end);
++  insert into notifications (event_id, kind, title, body, href)
++  values (ev, 'sistema', 'Nova mensagem pelo site',
++          format('%s (%s) · %s · %s', trim(p->>'name'), coalesce(nullif(p->>'company',''),'sem empresa'), trim(p->>'email'),
++                 left(trim(p->>'message'), 140)),
++          null);
++end $$;
++-- Por padrão o Postgres deixa qualquer papel executar funções novas; aqui limitamos a anon e authenticated (vale só para esta função nova).
++revoke all on function public.submit_contact(jsonb) from public;
++grant execute on function public.submit_contact(jsonb) to anon, authenticated;
++
++commit;
+-- 
+2.43.0
+

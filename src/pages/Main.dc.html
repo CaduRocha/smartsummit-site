@@ -1,0 +1,1330 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Summit 2027 · Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:"Lexend Exa";font-weight:300;font-display:swap;src:url(/_blob/36ed38dac92be3bd46384b73b98ebfff) format("woff2")}
+@font-face{font-family:"Lexend Exa";font-weight:600;font-display:swap;src:url(/_blob/d37b12f6e0ebb051f694971f0169f7a2) format("woff2")}
+body{margin:0;background:#000049}
+.ss-root,.ss-root *{line-height:calc(1em + 10px)}
+.ss-root b{font-weight:600}
+.ss-root a:focus-visible,.ss-root button:focus-visible{outline:3px solid #40c1ac;outline-offset:3px}
+.ss-nl .bar{transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.ss-nl:hover .bar,.ss-nl[aria-current="page"] .bar{transform:scaleX(1)}
+.ss-btn{transition:background-color .45s cubic-bezier(.16,1,.3,1)}.ss-btn:hover{background:#73d2c2 !important}
+.ss-btn .seta{animation:ss-jump 2.2s cubic-bezier(.16,1,.3,1) infinite}
+.ss-ghost:hover{background:rgba(255,255,255,.08) !important}
+.nav-burger{display:none !important}
+html{scroll-behavior:smooth}
+.ss-root section[id],.ss-root footer{scroll-margin-top:16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.seg{position:relative;isolation:isolate;display:inline-grid !important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.seg>button{position:relative;z-index:1;background:transparent !important;transition:color .3s}
+.seg>button{white-space:nowrap}
+@media (max-width:640px){.seg>button{padding:0 14px !important;font-size:.9375rem !important}}
+.seg-pill{position:absolute;z-index:0;top:4px;bottom:4px;left:4px;background:#40c1ac;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.tix-swap{animation:ss-swap .5s cubic-bezier(.16,1,.3,1) both}
+@keyframes ss-swap{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){.seg-pill{transition:none}.tix-swap{animation:none}}
+.spk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:24px 16px;margin:0;padding:0;list-style:none}
+.spk-card{display:flex;flex-direction:column;gap:12px}
+.spk-ph{position:relative;aspect-ratio:1/1;overflow:hidden;background:#000049}
+.spk-ph img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .6s,transform .8s cubic-bezier(.16,1,.3,1)}
+.spk-card:hover .spk-ph img{filter:none;transform:scale(1.04)}
+.spk-ini{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#40c1ac;font-size:2.5rem;font-weight:600;letter-spacing:-0.06em}
+.prog-row{display:grid;grid-template-columns:132px minmax(0,1fr) minmax(0,220px);gap:8px 32px;align-items:start;padding:24px 0;border-top:1px solid rgba(0,0,73,.14)}
+@media (max-width:767px){.prog-row{grid-template-columns:minmax(0,1fr);gap:6px}}
+@media (min-width:768px) and (max-width:1099px){.nav-links{display:none !important}.nav-burger{display:inline-flex !important}}
+.logo-cell img{display:block;max-width:72%;max-height:60%;object-fit:contain}
+.logo-cell a{display:flex;width:100%;height:100%;align-items:center;justify-content:center}
+.ct-send[disabled]{opacity:.6;cursor:progress}
+@media (max-width:767px){.nav-links{display:none !important}.nav-burger{display:inline-flex !important}}
+@media (max-width:447px){.nav-cta{display:none !important}}
+@media (max-width:1023px){.h5-grid{grid-template-columns:minmax(0,1fr) !important;gap:40px !important}}
+.rise{animation:ss-rise 1s cubic-bezier(.22,1,.36,1) both}
+.pop{animation:ss-pop .9s cubic-bezier(.22,1,.36,1) both}
+.blurin{animation:ss-blurin 1.6s cubic-bezier(.22,1,.36,1) both}
+@keyframes ss-rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes ss-pop{from{opacity:0;transform:scale(.9)}}
+@keyframes ss-blurin{from{opacity:0;transform:scale(.92);filter:blur(14px)}}
+@keyframes ss-jump{0%,40%{transform:translateX(0)}60%{transform:translateX(140%);opacity:0}61%{transform:translateX(-140%);opacity:0}100%{transform:translateX(0);opacity:1}}
+@media (prefers-reduced-motion:reduce){.rise,.pop,.blurin,.ss-btn .seta{animation:none}}
+.ss-pattern{position:relative;overflow:hidden;background:#000049;contain:paint;--row-h:32px;--period:73.7px;--dur:2.46s}
+.ss-pattern-row{position:relative;overflow:hidden;height:var(--row-h)}
+.ss-pattern-track{position:absolute;inset:0 auto 0 0;width:calc(100% + var(--period));background-repeat:repeat-x;background-size:var(--period) 100%;will-change:transform;animation:ss-pat-x var(--dur) linear infinite}
+.ss-pattern-row[data-dir="rev"] .ss-pattern-track{animation-direction:reverse}
+@keyframes ss-pat-x{from{transform:translateX(0)}to{transform:translateX(calc(-1 * var(--period)))}}
+@media (prefers-reduced-motion:reduce){.ss-pattern-track{animation:none}}
+.terr-card{transition:flex-grow .7s cubic-bezier(.65,0,.35,1),border-color .4s}
+.terr-card::before{content:"";position:absolute;inset:auto 0 0 0;height:3px;z-index:2;background:linear-gradient(90deg,transparent 0 20%,#40c1ac 50%,transparent 80% 100%);background-size:250% 100%;animation:ss-run 4.4s linear infinite;animation-delay:var(--d,0s)}
+.terr-line{transform:scaleX(0);transform-origin:left;transition:transform .7s cubic-bezier(.16,1,.3,1)}.terr-card:hover .terr-line,.terr-card[data-on="1"] .terr-line{transform:scaleX(1)}
+.trem svg{animation:ss-seta-march 1.9s cubic-bezier(.65,0,.35,1) infinite}.trem svg+svg{animation-delay:.2s}.trem svg+svg+svg{animation-delay:.4s}
+.alvo-rip{transform-box:fill-box;transform-origin:center;animation:ss-rip 2.8s cubic-bezier(.16,1,.3,1) infinite}.alvo-rip.r2{animation-delay:.93s}.alvo-rip.r3{animation-delay:1.86s}
+.fadein{animation:ss-fade .5s .15s cubic-bezier(.16,1,.3,1) both}
+@keyframes ss-run{from{background-position:100% 0}to{background-position:-100% 0}}
+@keyframes ss-seta-march{0%{opacity:.18;transform:translateX(-.45em) scale(.92)}38%{opacity:1;transform:none}68%{opacity:1;transform:translateX(.18em)}100%{opacity:.18;transform:translateX(.45em) scale(.92)}}
+@keyframes ss-rip{from{transform:scale(.7);opacity:.8}to{transform:scale(1.6);opacity:0}}
+@keyframes ss-fade{from{opacity:0;transform:translateY(8px)}}
+.radar .rip{fill:none;stroke:#7a2fc4;stroke-width:2;transform-box:fill-box;transform-origin:center;opacity:0;animation:ss-alvo-ripple 3.6s cubic-bezier(.16,1,.3,1) infinite}.radar .rip+.rip{animation-delay:1.2s}.radar .rip+.rip+.rip{animation-delay:2.4s}
+.radar .ring{fill:none;stroke:#4e008e;stroke-width:34;animation:ss-alvo-breathe 4.2s cubic-bezier(.65,0,.35,1) infinite}
+@media (max-width:767px){.radar .ring{animation:none}.radar .rip{animation:none;opacity:.55;transform:scale(1.3)}.radar .rip+.rip{opacity:.35;transform:scale(1.65)}.radar .rip+.rip+.rip{opacity:.18;transform:scale(2)}}
+@keyframes ss-alvo-ripple{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.1);opacity:0}}
+@keyframes ss-alvo-breathe{0%,100%{stroke-width:34}50%{stroke-width:24}}
+@media (prefers-reduced-motion:reduce){.radar .rip{animation:none;opacity:0}.radar .ring{animation:none}}
+.ing-lines{background:rgba(78,0,142,.16);-webkit-mask:url(/_blob/97b4acaa7f4437432f144a95ffad4870) no-repeat center/contain;mask:url(/_blob/97b4acaa7f4437432f144a95ffad4870) no-repeat center/contain}
+.seg button{transition:background-color .3s,color .3s}.seg button[aria-pressed="false"]:hover{background:rgba(0,0,73,.06) !important}
+.tix-card{transition:transform .45s cubic-bezier(.16,1,.3,1),box-shadow .45s}.tix-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(0,0,73,.45)}
+@media (max-width:1100px){.tix-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.lotes{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+@media (max-width:640px){.tix-grid,.lotes{grid-template-columns:minmax(0,1fr) !important}}
+@media (prefers-reduced-motion:reduce){.tix-card,.tix-card:hover{transition:none;transform:none}}
+.lq{position:absolute;border-radius:50%;filter:blur(70px);animation:lq-drift 18s ease-in-out infinite alternate}.lq.b{animation-duration:23s;animation-delay:-7s}.lq.c{animation-duration:27s;animation-delay:-13s}
+@keyframes lq-drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(9%,-7%) scale(1.18)}100%{transform:translate(-7%,9%) scale(.92)}}
+.lg-card{position:relative;overflow:hidden;isolation:isolate;border-radius:4px;background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.04));-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);border:1px solid rgba(255,255,255,.26);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(255,255,255,.1),inset 0 0 28px rgba(255,255,255,.07),0 30px 60px -30px rgba(0,0,40,.65);transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.lg-card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 60% at 15% 0%,rgba(255,255,255,.24),transparent 55%);pointer-events:none}.lg-card:hover{transform:translateY(-4px)}
+@media (max-width:900px){.dep-grid{grid-template-columns:minmax(0,1fr) !important}.dep-video{min-height:440px !important}}
+.dep-play{transition:transform .45s cubic-bezier(.16,1,.3,1)}.dep-play:hover{transform:translate(-50%,-50%) scale(1.08) !important}.dep-play:focus-visible{outline:3px solid #ffffff !important;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.lq{animation:none}.lg-card{transition:none}.lg-card:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){.terr-card::before,.trem svg,.fadein{animation:none}.alvo-rip{animation:none;opacity:0}.terr-card{transition:none}}
+@media (max-width:1023px){.terr-row{flex-direction:column !important}.terr-card{flex:none !important;height:auto !important;min-height:96px}.terr-vert{display:none !important}.terr-mtitle{display:block !important}.terr-hdr{grid-template-columns:minmax(0,1fr) !important}.terr-hdr .r{align-items:flex-start !important;text-align:left !important}}
+.ss-tile img{transition:scale .8s cubic-bezier(.16,1,.3,1)}.ss-tile:hover img{scale:1.04}
+@media (max-width:960px){.ab-intro,.bento{grid-template-columns:minmax(0,1fr) !important}.bento>*{grid-column:auto !important}.ab-metrics{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.ab-3d{max-width:260px;justify-self:center}}
+.faq summary::-webkit-details-marker{display:none}.faq .faq-ic span+span{transition:transform .35s cubic-bezier(.16,1,.3,1)}.faq[open] .faq-ic span+span{transform:scaleY(0)}.faq summary:hover{color:#4e008e}
+.faq summary:focus-visible{outline:3px solid #000049;outline-offset:4px}
+@media (max-width:640px){.seg-tipo>button{padding:0 14px !important;font-size:.9375rem !important}}
+@media (max-width:640px){.logo-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:8px !important}.logo-cell{height:64px !important;font-size:.6875rem !important}}
+.logo-cell{transition:border-color .3s,box-shadow .3s}.logo-cell:hover{border-color:rgba(64,193,172,.8) !important;box-shadow:0 12px 30px -20px rgba(0,0,73,.5)}
+.rod-links a{display:inline-flex;min-height:36px;align-items:center;color:rgba(255,255,255,.86);text-decoration:none;font-size:.9375rem;letter-spacing:-0.04em;background:linear-gradient(#40c1ac,#40c1ac) left bottom/0 2px no-repeat;transition:background-size .45s cubic-bezier(.16,1,.3,1),color .2s}
+.rod-links a:hover{color:#fff;background-size:100% 2px}
+.rod-inline a{font-size:.8125rem;color:rgba(255,255,255,.6)}
+.rod-social{display:inline-flex;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.24);color:#fff;transition:background-color .3s,color .3s}.rod-social:hover{background:#40c1ac;color:#000049}.rod-social svg{width:20px;height:20px}
+@media (max-width:1023px){.rod-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important}.rod-grid>:first-child{grid-column:1/-1}}
+@media (max-width:640px){.rod-grid{grid-template-columns:minmax(0,1fr) !important}}
+@media (prefers-reduced-motion:reduce){.rod-links a,.rod-social{transition:none}}
+.cta-bar{position:sticky;bottom:0;z-index:30;background:rgba(0,0,73,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff;border-top:1px solid rgba(255,255,255,.12);box-shadow:0 -12px 32px rgba(0,0,40,.28)}
+.cta-bar::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:linear-gradient(90deg,#4e008e,#40c1ac)}
+.cta-inner{max-width:1280px;margin:0 auto;padding:14px 40px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.cta-text{margin:0;font-size:1.125rem;letter-spacing:-0.04em}.cta-text b{color:#40c1ac}
+.cta-btn{display:inline-flex;height:52px;align-items:center;gap:12px;padding:0 28px;background:#40c1ac;color:#000049;font-weight:600;font-size:1.0625rem;text-decoration:none;white-space:nowrap;flex-shrink:0}
+@media (max-width:640px){.cta-inner{padding:10px 16px;gap:12px}.cta-text{font-size:.875rem}.cta-btn{height:48px;padding:0 16px;font-size:.9375rem}}
+@media (max-width:420px){.cta-text{display:none}.cta-inner{justify-content:stretch}.cta-btn{flex:1;justify-content:center}}
+.terr-box::before{content:"";position:absolute;inset:auto 0 0 0;height:3px;z-index:2;background:linear-gradient(90deg,transparent 0 20%,#40c1ac 50%,transparent 80% 100%);background-size:250% 100%;animation:ss-run 4.4s linear infinite;animation-delay:var(--d,0s)}
+.terr-box{transition:border-color .4s,transform .5s cubic-bezier(.16,1,.3,1)}.terr-box:hover{border-color:rgba(255,255,255,.35) !important;transform:translateY(-4px)}
+.terr-glow{opacity:.3;transition:opacity .7s}.terr-box:hover .terr-glow{opacity:.6}
+.terr-box:hover .terr-line{transform:scaleX(1)}
+@media (max-width:1023px){.terr-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.terr-box{grid-column:auto !important}.terr-box:first-child{grid-column:1/-1 !important}}
+@media (max-width:640px){.terr-grid{grid-template-columns:minmax(0,1fr) !important}.terr-box{min-height:240px !important}}
+@media (prefers-reduced-motion:reduce){.terr-box::before{animation:none}.terr-box,.terr-glow{transition:none}.terr-box:hover{transform:none}}
+.terr-gridbg{position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(64,193,172,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(64,193,172,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%)}
+.terr-stat,.terr-glowtxt{text-shadow:0 0 28px rgba(64,193,172,.45)}
+.hud{position:absolute;width:18px;height:18px;z-index:4;pointer-events:none;border-color:#40c1ac;border-style:solid;opacity:.8;transition:width .4s cubic-bezier(.16,1,.3,1),height .4s cubic-bezier(.16,1,.3,1)}.hud.tl{left:0;top:0;border-width:2px 0 0 2px}.hud.br{right:0;bottom:0;border-width:0 2px 2px 0}
+.terr-box:hover .hud{width:32px;height:32px}
+@media (prefers-reduced-motion:reduce){.hud{transition:none}}
+.rod-msg{display:inline-flex;min-height:36px;align-items:center;gap:8px;padding:0;border:0;background:none;cursor:pointer;font-family:inherit;font-size:.9375rem;font-weight:600;letter-spacing:-0.04em;color:#40c1ac}.rod-msg:hover{color:#73d2c2}
+.ct-wrap{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;color:#000049}
+.ct-scrim{position:absolute;inset:0;background:rgba(0,0,73,.7);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);animation:ss-fade .3s both}
+.ct-panel{position:relative;width:100%;max-width:32rem;max-height:calc(100vh - 48px);overflow:auto;background:#fff;box-shadow:0 40px 90px -30px rgba(0,0,73,.7);animation:ct-in .45s cubic-bezier(.16,1,.3,1) both}
+@keyframes ct-in{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+.ct-x{display:inline-flex;width:44px;height:44px;flex-shrink:0;align-items:center;justify-content:center;margin:-4px -8px 0 0;border:0;background:none;color:#000049;cursor:pointer}.ct-x:hover{background:#f6f6fa}
+.ct-f{display:flex;flex-direction:column;gap:8px}.ct-f label{font-size:.875rem;font-weight:600;letter-spacing:-0.04em}
+.ct-box{position:relative}.ct-box input,.ct-box textarea{display:block;width:100%;box-sizing:border-box;padding:0 16px;border:1px solid rgba(0,0,73,.14);border-radius:2px;background:transparent;font-family:inherit;font-weight:300;font-size:1rem;letter-spacing:-0.04em;color:#000049;outline:none;transition:border-color .3s,box-shadow .3s}
+.ct-box input{height:48px}.ct-box textarea{min-height:128px;padding:12px 16px;resize:vertical}
+.ct-box input:hover,.ct-box textarea:hover{border-color:rgba(0,0,73,.4)}
+.ct-box input:focus-visible,.ct-box textarea:focus-visible{border-color:#000049;box-shadow:0 0 0 3px rgba(0,0,73,.18)}
+.ct-line{position:absolute;inset:auto 0 0 0;height:2px;background:#40c1ac;transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.16,1,.3,1);pointer-events:none}
+.ct-box:focus-within .ct-line{transform:scaleX(1)}
+.ct-box[data-error="true"] input,.ct-box[data-error="true"] textarea{border-color:#c0123c}.ct-box[data-error="true"] .ct-line{background:#c0123c;transform:scaleX(1)}
+.ct-err{display:flex;align-items:center;gap:8px;margin:0;font-size:.8125rem;font-weight:600}.ct-err span{display:inline-flex;width:16px;height:16px;align-items:center;justify-content:center;background:#c0123c;color:#fff;font-size:10px}
+.ct-ghost{height:48px;padding:0 20px;border:0;background:none;font-family:inherit;font-size:1rem;font-weight:600;letter-spacing:-0.04em;color:#000049;cursor:pointer}.ct-ghost:hover{background:#f6f6fa}
+.ct-send{display:inline-flex;height:48px;align-items:center;gap:10px;padding:0 24px;border:0;background:#40c1ac;color:#000049;font-family:inherit;font-size:1rem;font-weight:600;letter-spacing:-0.04em;cursor:pointer}
+@media (max-width:640px){.ct-wrap{align-items:flex-end;padding:0}.ct-panel{max-height:100vh}}
+@media (prefers-reduced-motion:reduce){.ct-panel,.ct-scrim{animation:none}.ct-line,.ct-box input,.ct-box textarea{transition:none}}
+@media (max-width:900px){.faq-wrap{grid-template-columns:minmax(0,1fr) !important;gap:32px !important}}
+</style>
+</helmet>
+<div class="ss-root" style="width: 100%; min-height: 900px; background: #000049; color: #ffffff; font-family: 'Lexend Exa', ui-sans-serif, system-ui, sans-serif; font-weight: 300; letter-spacing: -0.08em; -webkit-font-smoothing: antialiased">
+
+  <header style="position: relative; z-index: 20; background: #000049; color: #ffffff">
+    <div style="display: flex; height: 72px; align-items: center; justify-content: space-between; gap: 24px; padding: 0 32px; box-sizing: border-box">
+      <a href="#" aria-label="Smart Summit 2027 — início" style="display: block; flex-shrink: 0">
+        <img src="/_blob/9c15be54f44445a798db00c619915548" alt="Smart Summit 2027 — 10 anos" width="176" height="43" style="display: block; width: 176px; height: auto">
+      </a>
+      <nav class="nav-links" aria-label="Principal" style="display: block">
+        <ul style="display: flex; align-items: center; gap: 4px; margin: 0; padding: 0; list-style: none">
+          <li><a class="ss-nl" href="#sobre" style="position: relative; display: inline-flex; height: 44px; align-items: center; padding: 0 10px; white-space: nowrap; font-size: 0.8125rem; color: #ffffff; text-decoration: none">Sobre o evento<span class="bar" aria-hidden="true" style="position: absolute; left: 10px; right: 10px; bottom: 6px; height: 2px; background: #40c1ac"></span></a></li>
+          <li><a class="ss-nl" href="#territorios" style="position: relative; display: inline-flex; height: 44px; align-items: center; padding: 0 10px; white-space: nowrap; font-size: 0.8125rem; color: #ffffff; text-decoration: none">Conteúdo<span class="bar" aria-hidden="true" style="position: absolute; left: 10px; right: 10px; bottom: 6px; height: 2px; background: #40c1ac"></span></a></li>
+          <sc-if value="{{showSpeakers}}" hint-placeholder-val="{{ true }}"><li><a class="ss-nl" href="#palestrantes" style="position: relative; display: inline-flex; height: 44px; align-items: center; padding: 0 10px; white-space: nowrap; font-size: 0.8125rem; color: #ffffff; text-decoration: none">Palestrantes<span class="bar" aria-hidden="true" style="position: absolute; left: 10px; right: 10px; bottom: 6px; height: 2px; background: #40c1ac"></span></a></li></sc-if>
+          <sc-if value="{{showProg}}" hint-placeholder-val="{{ true }}"><li><a class="ss-nl" href="#programacao" style="position: relative; display: inline-flex; height: 44px; align-items: center; padding: 0 10px; white-space: nowrap; font-size: 0.8125rem; color: #ffffff; text-decoration: none">Programação<span class="bar" aria-hidden="true" style="position: absolute; left: 10px; right: 10px; bottom: 6px; height: 2px; background: #40c1ac"></span></a></li></sc-if>
+          <li><a class="ss-nl" href="#depoimentos" style="position: relative; display: inline-flex; height: 44px; align-items: center; padding: 0 10px; white-space: nowrap; font-size: 0.8125rem; color: #ffffff; text-decoration: none">Depoimentos<span class="bar" aria-hidden="true" style="position: absolute; left: 10px; right: 10px; bottom: 6px; height: 2px; background: #40c1ac"></span></a></li>
+          <li><a class="ss-nl" href="#faq" style="position: relative; display: inline-flex; height: 44px; align-items: center; padding: 0 10px; white-space: nowrap; font-size: 0.8125rem; color: #ffffff; text-decoration: none">FAQ<span class="bar" aria-hidden="true" style="position: absolute; left: 10px; right: 10px; bottom: 6px; height: 2px; background: #40c1ac"></span></a></li>
+          <li><a class="ss-nl" href="#patrocinadores" style="position: relative; display: inline-flex; height: 44px; align-items: center; padding: 0 10px; white-space: nowrap; font-size: 0.8125rem; color: #ffffff; text-decoration: none">Patrocinadores<span class="bar" aria-hidden="true" style="position: absolute; left: 10px; right: 10px; bottom: 6px; height: 2px; background: #40c1ac"></span></a></li>
+        </ul>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 8px">
+        <a class="ss-btn nav-cta" href="#ingressos" data-loc="header" onClick="{{ctaClick}}" style="display: inline-flex; height: 40px; align-items: center; padding: 0 16px; background: #40c1ac; color: #000049; font-weight: 600; font-size: 1rem; text-decoration: none; white-space: nowrap">Inscreva-se</a>
+        <button class="nav-burger" type="button" aria-expanded="{{menuOpen}}" aria-label="{{menuLabel}}" onClick="{{toggleMenu}}" style="width: 44px; height: 44px; align-items: center; justify-content: center; background: none; border: 0; color: #ffffff; cursor: pointer; padding: 0">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="{{burgerA}}" stroke="currentColor" stroke-width="2"></path><path d="{{burgerB}}" stroke="currentColor" stroke-width="2"></path></svg>
+        </button>
+      </div>
+    </div>
+    <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+      <nav aria-label="Principal (mobile)" style="border-top: 1px solid rgba(255,255,255,.16); background: #000049">
+        <ul style="display: flex; flex-direction: column; margin: 0; padding: 12px; list-style: none">
+          <li><a href="#sobre" onClick="{{closeMenu}}" style="display: flex; height: 48px; align-items: center; padding: 0 12px; color: #ffffff; text-decoration: none; font-size: 1rem">Sobre o evento</a></li>
+          <li><a href="#territorios" onClick="{{closeMenu}}" style="display: flex; height: 48px; align-items: center; padding: 0 12px; color: #ffffff; text-decoration: none; font-size: 1rem">Conteúdo</a></li>
+          <sc-if value="{{showSpeakers}}" hint-placeholder-val="{{ true }}"><li><a href="#palestrantes" onClick="{{closeMenu}}" style="display: flex; height: 48px; align-items: center; padding: 0 12px; color: #ffffff; text-decoration: none; font-size: 1rem">Palestrantes</a></li></sc-if>
+          <sc-if value="{{showProg}}" hint-placeholder-val="{{ true }}"><li><a href="#programacao" onClick="{{closeMenu}}" style="display: flex; height: 48px; align-items: center; padding: 0 12px; color: #ffffff; text-decoration: none; font-size: 1rem">Programação</a></li></sc-if>
+          <li><a href="#depoimentos" onClick="{{closeMenu}}" style="display: flex; height: 48px; align-items: center; padding: 0 12px; color: #ffffff; text-decoration: none; font-size: 1rem">Depoimentos</a></li>
+          <li><a href="#faq" onClick="{{closeMenu}}" style="display: flex; height: 48px; align-items: center; padding: 0 12px; color: #ffffff; text-decoration: none; font-size: 1rem">FAQ</a></li>
+          <li><a href="#patrocinadores" onClick="{{closeMenu}}" style="display: flex; height: 48px; align-items: center; padding: 0 12px; color: #ffffff; text-decoration: none; font-size: 1rem">Patrocinadores</a></li>
+          <li style="padding: 12px"><a class="ss-btn" href="#ingressos" onClick="{{closeMenu}}" style="display: flex; height: 48px; align-items: center; justify-content: center; background: #40c1ac; color: #000049; font-weight: 600; text-decoration: none">Inscreva-se</a></li>
+        </ul>
+      </nav>
+    </sc-if>
+  </header>
+
+  <section aria-label="Abertura" style="position: relative; isolation: isolate; min-height: 828px; overflow: hidden; background: #000049; color: #ffffff">
+    <video ref="{{setVideo}}" src="/_blob/c1f50965ea8e0e169676fb5498511ec0" poster="/_blob/ea15a52903580faad2b880b2b28e7e05" autoplay="" muted="" loop="" playsinline="" preload="metadata" aria-hidden="true" style="position: absolute; inset: 0; z-index: -3; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.1)"></video>
+    <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -2; background: #000049; mix-blend-mode: color"></div>
+    <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: rgba(0,0,73,.6)"></div>
+    <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse at center, transparent 30%, #000049 95%)"></div>
+
+    <sc-if value="{{notInfo}}" hint-placeholder-val="{{ true }}">
+      <h1 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: -1px">Smart Summit 2027, 10 anos. Conectando Mercados. Movimentando o Futuro. 4 e 5 de março, ExpoRio.</h1>
+    </sc-if>
+
+    <div style="position: relative; display: flex; min-height: 828px; align-items: center; justify-content: center; padding: 64px 40px; box-sizing: border-box">
+
+      <sc-if value="{{isCount}}" hint-placeholder-val="{{ false }}">
+        <div class="pop" aria-hidden="true" style="display: flex; flex-direction: column; align-items: center">
+          <span style="display: block; font-size: clamp(7rem, 22vw, 20rem); font-weight: 600; line-height: 1.05; font-variant-numeric: tabular-nums; text-align: center; color: {{numColor}}">{{n}}</span>
+          <span style="margin-top: 8px; font-size: clamp(1.25rem, 3vw, 2.25rem)">{{anosLabel}}</span>
+          <span style="display: block; margin-top: 20px; width: 288px; height: 3px; background: rgba(255,255,255,.18); overflow: hidden"><span style="display: block; height: 100%; background: #40c1ac; transform-origin: 0 50%; transition: transform .2s cubic-bezier(.22,1,.36,1); transform: scaleX({{trackScale}})"></span></span>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{isLogo}}" hint-placeholder-val="{{ false }}">
+        <div class="blurin" style="display: flex; width: 100%; max-width: 896px; flex-direction: column; align-items: center; gap: 32px; text-align: center">
+          <img src="/_blob/862c7ce52f06b1e226237bb03d237732" alt="" aria-hidden="true" style="display: block; width: min(88%, 736px); height: auto">
+          <p aria-hidden="true" style="display: flex; flex-wrap: wrap; justify-content: center; column-gap: 0.4em; margin: 0; font-size: clamp(1.125rem, 2.6vw, 2rem)">
+            <span class="rise" style="display: block; animation-delay: 1.4s">Conectando <b style="color: #40c1ac">Mercados</b>.</span>
+            <span class="rise" style="display: block; animation-delay: 2.6s">Movimentando o <b style="color: #40c1ac">Futuro</b></span>
+          </p>
+          <button class="ss-btn rise" type="button" onClick="{{goInfo}}" style="display: inline-flex; height: 56px; align-items: center; gap: 12px; padding: 0 32px; border: 0; background: #40c1ac; color: #000049; font-family: inherit; font-weight: 600; font-size: 1.25rem; letter-spacing: -0.08em; cursor: pointer; white-space: nowrap; animation-delay: 3.9s">
+            Garanta seu ingresso
+            <span style="display: inline-block; overflow: hidden; font-size: 0.95em; line-height: 1"><svg class="seta" viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 1em; width: 0.737em"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor" opacity="0.72"></polygon></svg></span>
+          </button>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{isInfo}}" hint-placeholder-val="{{ true }}">
+        <div class="h5-grid" style="display: grid; width: 100%; max-width: 1344px; grid-template-columns: minmax(0, 1fr) minmax(0, 36rem); align-items: center; gap: 64px; padding: 24px 0; margin: 0 auto">
+          <div class="rise" style="display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+            <span style="display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; border: 1px solid rgba(64,193,172,.4); background: rgba(64,193,172,.1); padding: 8px 16px; font-size: 1rem; font-weight: 600; color: #40c1ac; letter-spacing: -0.04em">
+              <span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 999px; background: rgba(64,193,172,.6)"></span>
+              Pré-venda até 13/01/2027
+            </span>
+            <h1 style="margin: 0; font-weight: 300; line-height: 1.02">
+              <span style="display: block; font-size: clamp(1.925rem, 4.48vw, 4.025rem); line-height: 1.02">Smart Summit</span>
+              <span style="display: block; font-size: clamp(1.925rem, 4.48vw, 4.025rem); line-height: 1.02; font-weight: 600; color: #40c1ac">10 Anos</span>
+            </h1>
+            <p style="margin: 0; font-size: clamp(1.125rem, 2vw, 1.75rem); letter-spacing: -0.04em"><b>4 e 5 de março</b> · ExpoRio</p>
+          </div>
+
+          <div class="rise" style="display: flex; flex-direction: column; gap: 20px; border: 1px solid rgba(255,255,255,.2); background: rgba(0,0,73,.78); backdrop-filter: blur(12px); padding: 36px; animation-delay: .25s">
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; font-size: 1rem; letter-spacing: -0.04em">
+              <span style="font-weight: 600; color: #40c1ac">Ingresso VIP · pré-venda</span>
+            </div>
+            <p style="display: flex; align-items: flex-end; gap: 12px; margin: 0">
+              <span style="font-size: clamp(3rem, 6vw, 4.5rem); font-weight: 600; line-height: 1">{{priceLabel}}</span>
+              <span style="padding-bottom: 4px; font-size: 1.125rem; font-weight: 600; color: #40c1ac">hoje</span>
+            </p>
+            <div role="progressbar" aria-label="Ingressos vendidos" aria-valuemin="0" aria-valuemax="{{total}}" aria-valuenow="{{soldCount}}" style="height: 6px; width: 100%; border-radius: 999px; background: rgba(255,255,255,.1)">
+              <span style="display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #4e008e, #40c1ac); width: {{soldPct}}"></span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; font-size: 1rem; letter-spacing: -0.04em">
+              <div style="display: flex; flex-direction: column; gap: 8px; border-top: 2px solid #40c1ac; padding-top: 12px">
+                <span style="font-size: 0.75rem; font-weight: 600; color: #40c1ac">Hoje</span>
+                <b>{{priceLabel}}</b>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 8px; border-top: 2px solid rgba(255,255,255,.2); padding-top: 12px; color: rgba(255,255,255,.75)">
+                <span style="font-size: 0.75rem">Em 14/01</span>
+                <span>{{nextPriceLabel}}</span>
+              </div>
+            </div>
+            <sc-if value="{{showUrgency}}" hint-placeholder-val="{{ true }}">
+            <p style="margin: 0; font-size: 1rem; color: rgba(255,255,255,.8); letter-spacing: -0.04em">O preço de {{priceLabel}} termina em 13/01</p>
+            <div aria-label="{{countdownLabel}}" role="timer" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+              <sc-for list="{{cells}}" as="cell" hint-placeholder-count="4">
+                <div aria-hidden="true" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border: 1px solid rgba(255,255,255,.2); padding: 16px 0">
+                  <sc-if value="{{cell.big}}" hint-placeholder-val="{{ true }}"><b style="font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1">{{cell.v}}</b></sc-if>
+                  <sc-if value="{{cell.small}}" hint-placeholder-val="{{ false }}"><b style="font-size: 1rem">{{cell.v}}</b></sc-if>
+                  <span style="font-size: 0.75rem; color: rgba(255,255,255,.75)">{{cell.l}}</span>
+                </div>
+              </sc-for>
+            </div>
+            </sc-if>
+            <a class="ss-btn" href="#ingressos" data-loc="hero" onClick="{{ctaClick}}" style="display: flex; height: 56px; align-items: center; justify-content: center; gap: 12px; padding: 0 32px; background: #40c1ac; color: #000049; font-weight: 600; font-size: 1.25rem; text-decoration: none; white-space: nowrap">
+              Garantir meu VIP
+              <span style="display: inline-block; overflow: hidden; font-size: 0.95em; line-height: 1"><svg class="seta" viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 1em; width: 0.737em"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor" opacity="0.72"></polygon></svg></span>
+            </a>
+          </div>
+        </div>
+      </sc-if>
+    </div>
+
+    <div style="position: absolute; right: 32px; bottom: 32px; z-index: 10">
+      <button class="ss-ghost" type="button" aria-pressed="{{paused}}" onClick="{{toggleVideo}}" style="display: inline-flex; height: 40px; align-items: center; padding: 0 16px; border: 0; background: transparent; color: rgba(255,255,255,.8); font-family: inherit; font-weight: 600; font-size: 1rem; letter-spacing: -0.08em; cursor: pointer">{{videoLabel}}</button>
+    </div>
+  </section>
+
+  <div class="cta-scope">
+  <section id="sobre" ref="{{setAbout}}" aria-labelledby="sobre-titulo" style="position: relative; overflow: hidden; background: #ffffff; color: #000049">
+    <div class="ss-pattern" aria-hidden="true">
+      <div class="ss-pattern-row"><div class="ss-pattern-track" style="background-image: url(/_blob/878445d9d1dab55816236ac72865a08e)"></div></div>
+      <div class="ss-pattern-row" data-dir="rev"><div class="ss-pattern-track" style="background-image: url(/_blob/8b3249bea5b9f2fdc796c2beaff37ad2)"></div></div>
+    </div>
+    <img data-parallax="-0.18" src="/_blob/c5c46ffe8f9a49c62a491adc0b85c41d" alt="" aria-hidden="true" style="position: absolute; left: -48px; top: 844px; width: 140px; height: 140px; opacity: .9; pointer-events: none">
+    <img data-parallax="-0.25" src="/_blob/8064ad79f3164244b5aca741d13bf977" alt="" aria-hidden="true" style="position: absolute; right: -24px; top: 1204px; width: 96px; height: 96px; pointer-events: none">
+
+    <div style="position: relative; max-width: 1280px; margin: 0 auto; padding: 120px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 80px">
+
+      <div class="ab-intro" style="display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: center">
+        <div style="display: flex; flex-direction: column; gap: 20px">
+          <p style="display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em">
+            <svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 16px; width: 12px"><polygon points="0,0 65,0 115,78 50,78" fill="#40c1ac"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#2b9d8b"></polygon></svg>
+            O que é o Smart Summit
+          </p>
+          <h2 id="sobre-titulo" style="margin: 0; font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 300; line-height: 1.08; text-wrap: balance"><b style="color: #4e008e">10 Anos</b> de História!</h2>
+          <p style="margin: 0; font-size: clamp(1.1875rem, 1.6vw, 1.375rem); letter-spacing: -0.04em">Uma década conectando pessoas, negócios e oportunidades.</p>
+          <p style="margin: 0; max-width: 42rem; font-size: 1.125rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Palestras, feira de negócios e um dos ambientes de networking mais concorridos do setor — tudo pensado para gerar conhecimento, conexões e oportunidades reais. É por isso que vale colocar o Smart Summit na sua agenda.</p>
+        </div>
+        <div class="ab-3d" style="position: relative; width: 100%; max-width: 440px; justify-self: end">
+          <img data-parallax="-0.12" src="/_blob/4fbb552ad3683095680d1d7bc794a5c3" alt="Cubos 3D da marca com a assinatura de 10 anos" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 40px 50px rgba(0,0,40,.35))">
+        </div>
+      </div>
+
+      <div ref="{{setMetrics}}" class="ab-metrics" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+        <sc-for list="{{metrics}}" as="m" hint-placeholder-count="4">
+          <div style="display: flex; flex-direction: column; gap: 8px; border: 1px solid rgba(0,0,73,.14); border-top: 3px solid #40c1ac; padding: 28px; background: #ffffff">
+            <b style="font-size: clamp(2.25rem, 3.6vw, 3.25rem); font-weight: 600; line-height: 1.05; font-variant-numeric: tabular-nums; color: #000049">{{m.value}}</b>
+            <span style="font-size: 1rem; color: rgba(0,0,73,.75); letter-spacing: -0.04em">{{m.label}}</span>
+          </div>
+        </sc-for>
+      </div>
+
+      <div class="bento" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px">
+
+        <div style="grid-column: span 5; position: relative; overflow: hidden; min-height: 440px; padding: 40px; box-sizing: border-box; background: #4e008e; color: #ffffff; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px">
+          <img data-parallax="-0.1" src="/_blob/66fe0da192041e25301225affa19095f" alt="" aria-hidden="true" style="position: absolute; right: -40px; top: -40px; width: 200px; height: 200px">
+          <b style="position: relative; font-size: clamp(6rem, 10vw, 9rem); font-weight: 600; line-height: 1; color: #40c1ac">13</b>
+          <h3 style="position: relative; margin: 0; font-size: 1.75rem; font-weight: 600">Áreas &amp; Palcos de conteúdo</h3>
+          <p style="position: relative; margin: 0; font-size: 1.0625rem; color: rgba(255,255,255,.85); letter-spacing: -0.04em">Conteúdo o dia inteiro, com palestras, painéis e debates para todo perfil de profissional.</p>
+        </div>
+        <div class="ss-tile" style="grid-column: span 7; position: relative; overflow: hidden; min-height: 440px; background: #000049">
+          <video data-parallax="0.08" ref="{{setVideo2}}" src="/_blob/c1f50965ea8e0e169676fb5498511ec0" poster="/_blob/ea15a52903580faad2b880b2b28e7e05" autoplay="" muted="" loop="" playsinline="" preload="metadata" aria-label="Aftermovie do Smart Summit 2025" style="position: absolute; left: 0; top: -15%; width: 100%; height: 130%; object-fit: cover"></video>
+          <button class="ss-ghost" type="button" aria-pressed="{{v2Paused}}" onClick="{{toggleVideo2}}" style="position: absolute; right: 16px; bottom: 16px; z-index: 2; display: inline-flex; height: 40px; align-items: center; padding: 0 14px; border: 0; background: rgba(0,0,73,.55); color: #ffffff; font-family: inherit; font-weight: 600; font-size: 0.875rem; letter-spacing: -0.04em; cursor: pointer; backdrop-filter: blur(8px)">{{v2Label}}</button>
+        </div>
+
+        <div style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
+          <svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 28px; width: 21px"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>
+          <h3 style="margin: 8px 0 0; font-size: 1.375rem; font-weight: 600">Conhecimento e tendências</h3>
+          <p style="margin: 0; font-size: 1.0625rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em">Antecipe as transformações que vão definir o futuro.</p>
+          <p style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Acesse ideias, estratégias e perspectivas de grandes nomes do mercado. Descubra tendências, amplie sua visão e prepare-se para as oportunidades que estão surgindo.</p>
+        </div>
+        <div style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
+          <svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 28px; width: 21px"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>
+          <h3 style="margin: 8px 0 0; font-size: 1.375rem; font-weight: 600">Networking e conexões estratégicas</h3>
+          <p style="margin: 0; font-size: 1.0625rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em">Esteja onde as conexões certas acontecem.</p>
+          <p style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Encontre CEOs, empresários, executivos, investidores e profissionais que movimentam o mercado. Compartilhe experiências, fortaleça relacionamentos e construa conexões que podem abrir novas portas.</p>
+        </div>
+        <div class="ss-tile" style="grid-column: span 4; position: relative; overflow: hidden; min-height: 300px; background: #000049">
+          <img data-parallax="0.08" src="/_blob/00db1dbf62d47b7a83fd4b7e42c1bda6" alt="Plateia de executivos acompanhando uma palestra" style="position: absolute; left: 0; top: -15%; width: 100%; height: 130%; object-fit: cover">
+        </div>
+
+        <div class="ss-tile" style="grid-column: span 4; position: relative; overflow: hidden; min-height: 300px; background: #000049">
+          <img data-parallax="0.08" src="/_blob/5af86e19af0d495961cf533bb219cfdd" alt="Painel de debate no palco do Smart Summit 2025" style="position: absolute; left: 0; top: -15%; width: 100%; height: 130%; object-fit: cover">
+        </div>
+        <div style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
+          <svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 28px; width: 21px"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>
+          <h3 style="margin: 8px 0 0; font-size: 1.375rem; font-weight: 600">Negócios e oportunidades</h3>
+          <p style="margin: 0; font-size: 1.0625rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em">Transforme ideias e conexões em novos negócios.</p>
+          <p style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Descubra soluções, conheça empresas inovadoras, encontre potenciais parceiros e identifique oportunidades para expandir sua atuação e gerar resultados.</p>
+        </div>
+        <div style="grid-column: span 4; display: flex; flex-direction: column; gap: 14px; padding: 32px; min-height: 300px; box-sizing: border-box; background: #f6f6fa">
+          <svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 28px; width: 21px"><polygon points="0,0 65,0 115,78 50,78" fill="#4e008e"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#40c1ac"></polygon></svg>
+          <h3 style="margin: 8px 0 0; font-size: 1.375rem; font-weight: 600">Tecnologia, IA e alta performance</h3>
+          <p style="margin: 0; font-size: 1.0625rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em">Prepare-se para fazer mais, inovar e ir além.</p>
+          <p style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Explore as possibilidades da inteligência artificial, conheça novas tecnologias e descubra ferramentas e estratégias para elevar sua produtividade, desenvolver habilidades e transformar resultados.</p>
+        </div>
+
+        <div class="ss-tile" style="grid-column: span 12; position: relative; overflow: hidden; min-height: 360px; background: #000049; color: #ffffff; display: flex; flex-direction: column; justify-content: flex-end">
+          <img data-parallax="0.1" src="/_blob/e56861f30a68db2c27faf80554349c9b" alt="" aria-hidden="true" style="position: absolute; left: 0; top: -15%; width: 100%; height: 130%; object-fit: cover">
+          <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,73,.95) 10%, rgba(0,0,73,.35) 70%, rgba(0,0,73,.1))"></div>
+          <div style="position: relative; display: flex; flex-direction: column; gap: 12px; padding: 40px">
+            <span aria-hidden="true" style="display: block; width: 64px; height: 4px; background: linear-gradient(90deg, #4e008e, #40c1ac)"></span>
+            <h3 style="margin: 0; font-size: clamp(2rem, 3.6vw, 3rem); font-weight: 300; line-height: 1.1">Show de <b style="color: #40c1ac">10 Anos</b></h3>
+            <p style="margin: 0; max-width: 32rem; font-size: 1.125rem; color: rgba(255,255,255,.88); letter-spacing: -0.04em">Para comemorar, uma grande atração no final.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="position: relative; display: flex; align-items: center; height: 96px; overflow: hidden; background: #4e008e; color: #ffffff">
+      <div role="img" aria-label="Investimentos, Negócios, Oportunidades, Rio de Janeiro, 10 anos" style="flex: 1; min-width: 0; overflow: hidden">
+        <div ref="{{setTrack}}" style="display: flex; width: max-content; will-change: transform">
+          <sc-for list="{{marquee}}" as="w" hint-placeholder-count="10">
+            <span style="display: flex; flex-shrink: 0; align-items: center; gap: 28px; padding-right: 28px">
+              <sc-if value="{{w.accent}}" hint-placeholder-val="{{ false }}"><span style="white-space: nowrap; font-size: 1.875rem; font-weight: 600; color: #40c1ac">{{w.text}}</span></sc-if>
+              <sc-if value="{{w.plain}}" hint-placeholder-val="{{ true }}"><span style="white-space: nowrap; font-size: 1.875rem; font-weight: 300">{{w.text}}</span></sc-if>
+              <img src="{{w.icon}}" alt="" aria-hidden="true" style="display: block; width: 44px; height: 44px; flex-shrink: 0">
+            </span>
+          </sc-for>
+        </div>
+      </div>
+      <sc-if value="{{showMqBtn}}" hint-placeholder-val="{{ true }}">
+        <div style="position: absolute; right: 0; top: 0; bottom: 0; display: flex; align-items: center; padding: 0 24px 0 56px; background: linear-gradient(90deg, rgba(78,0,142,0), #4e008e 40%)">
+          <button type="button" aria-pressed="{{mqPaused}}" onClick="{{toggleMarquee}}" style="display: inline-flex; height: 44px; align-items: center; padding: 0 16px; border: 0; background: #ffffff; color: #000049; font-family: inherit; font-weight: 600; font-size: 0.9375rem; letter-spacing: -0.04em; cursor: pointer; white-space: nowrap">{{mqLabel}}</button>
+        </div>
+      </sc-if>
+    </div>
+  </section>
+
+  <section id="territorios" aria-labelledby="terr-titulo" style="position: relative; isolation: isolate; overflow: hidden; background: #000049; color: #ffffff; padding: 96px 48px; box-sizing: border-box">
+    <div class="terr-gridbg" aria-hidden="true"></div>
+    <sc-if value="{{terrRadar}}" hint-placeholder-val="{{ true }}">
+      <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; overflow: hidden">
+        <svg class="radar" viewBox="0 0 154 154" style="position: absolute; left: 72%; top: 50%; width: 640px; height: 640px; transform: translate(-50%, -50%); overflow: visible; opacity: .9"><circle class="rip" cx="77" cy="77" r="77"></circle><circle class="rip" cx="77" cy="77" r="77"></circle><circle class="rip" cx="77" cy="77" r="77"></circle><circle class="ring" cx="77" cy="77" r="60"></circle></svg>
+        <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at 72% 50%, transparent 20%, rgba(0,0,73,.55) 75%)"></div>
+      </div>
+    </sc-if>
+    <sc-if value="{{terrBrilhos}}" hint-placeholder-val="{{ false }}">
+    <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1">
+      <div style="position: absolute; left: -128px; top: 40px; width: 448px; height: 448px; border-radius: 999px; background: rgba(78,0,142,.7); filter: blur(120px)"></div>
+      <div style="position: absolute; right: 0; top: 33%; width: 384px; height: 384px; border-radius: 999px; filter: blur(120px); opacity: .35; transition: background .7s; background: {{terrBlob}}"></div>
+      <div style="position: absolute; left: 33%; bottom: 0; width: 416px; height: 416px; border-radius: 999px; background: rgba(64,193,172,.25); filter: blur(140px)"></div>
+      <img src="/_blob/7b78e2cce80a3293a323e3f4a0ac0625" alt="" style="position: absolute; left: 0; bottom: 0; width: 100%; height: auto; opacity: .08">
+    </div>
+    </sc-if>
+
+    <div style="max-width: 1344px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <div class="terr-hdr" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: end">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <p style="display: inline-flex; align-items: center; gap: 12px; margin: 0; font-size: 1rem; letter-spacing: -0.04em"><span aria-hidden="true" style="display: block; width: 32px; height: 2px; background: #40c1ac"></span>Os territórios de conteúdo</p>
+          <h2 id="terr-titulo" style="margin: 0; font-size: clamp(2rem, 1.1rem + 3.4vw, 4.25rem); font-weight: 300; line-height: calc(1em + 10px); text-wrap: balance">2026 mudou o jogo. <b class="terr-glowtxt" style="color: #40c1ac">E você?</b></h2>
+        </div>
+        <div class="r" style="display: flex; flex-direction: column; align-items: flex-end; gap: 16px; text-align: right">
+          <p style="margin: 0; max-width: 36rem; font-size: clamp(1.1875rem, 1.1rem + 0.35vw, 1.375rem); color: rgba(255,255,255,.8); letter-spacing: -0.04em">Cinco movimentos que estão redefinindo negócios, carreiras e oportunidades — <b style="color: #40c1ac">e que vão acelerar em 2027.</b></p>
+        </div>
+      </div>
+
+      <ul class="terr-grid" aria-label="Territórios" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none">
+        <sc-for list="{{terrs}}" as="t" hint-placeholder-count="5">
+          <li class="terr-box" style="position: relative; grid-column: span {{t.span}}; display: flex; min-height: 420px; overflow: hidden; isolation: isolate; border: 1px solid rgba(255,255,255,.15); background: rgba(255,255,255,.07); backdrop-filter: blur(24px); box-shadow: inset 0 1px 0 rgba(255,255,255,.25); --d: {{t.delay}}; --c: {{t.color}}">
+            <svg viewBox="0 0 154 154" aria-hidden="true" style="position: absolute; right: -24px; top: 72px; width: 112px; height: 112px; opacity: .35; overflow: visible; pointer-events: none"><circle class="alvo-rip" cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="2"></circle><circle class="alvo-rip r2" cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="2"></circle><circle class="alvo-rip r3" cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="2"></circle><circle cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="34"></circle></svg>
+            <span class="terr-glow" aria-hidden="true" style="position: absolute; right: -64px; top: -64px; width: 280px; height: 280px; border-radius: 999px; filter: blur(56px); background: {{t.color}}"></span>
+            <span class="hud tl" aria-hidden="true"></span><span class="hud br" aria-hidden="true"></span>
+            <div style="position: relative; display: flex; flex-direction: column; gap: 18px; width: 100%; padding: 28px; box-sizing: border-box">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+                <div style="display: inline-flex; align-items: baseline; gap: 12px"><span style="font-size: 1rem; font-weight: 600; color: #40c1ac; font-variant-numeric: tabular-nums">{{t.n}}</span><h3 style="margin: 0; font-size: {{t.titleSize}}; font-weight: 600; line-height: 1.15">{{t.title}}</h3></div>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="display: block; width: 32px; height: 32px; flex-shrink: 0; color: rgba(255,255,255,.85)"><path d="{{t.icon}}"></path></svg>
+              </div>
+              <p style="display: flex; flex-direction: column; gap: 8px; margin: 8px 0 0">
+                <span class="terr-stat" style="font-size: {{t.statSize}}; font-weight: 600; line-height: 1; color: #40c1ac; letter-spacing: -0.06em; font-variant-numeric: tabular-nums">{{t.stat}}<sc-if value="{{t.hasUnit}}" hint-placeholder-val="{{ false }}"> <span style="font-size: .5em">{{t.unit}}</span></sc-if></span>
+                <span style="max-width: 30rem; font-size: 1.0625rem; color: rgba(255,255,255,.85); letter-spacing: -0.04em">{{t.desc}}</span>
+              </p>
+              <p style="margin: auto 0 0; padding-top: 18px; border-top: 1px solid rgba(64,193,172,.35); max-width: 30rem; font-size: 1.125rem; letter-spacing: -0.04em">{{t.q}} <b style="color: #40c1ac">{{t.qHi}}</b></p>
+            </div>
+            <span class="terr-line" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; height: 4px; background: #40c1ac"></span>
+          </li>
+        </sc-for>
+      </ul>
+      <div class="terr-cta" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; padding: 36px 40px; border: 1px solid rgba(64,193,172,.35); background: linear-gradient(90deg, rgba(78,0,142,.45), rgba(64,193,172,.12)); box-sizing: border-box">
+        <span class="hud tl" aria-hidden="true"></span><span class="hud br" aria-hidden="true"></span>
+        <p style="display: flex; flex-direction: column; gap: 6px; margin: 0; font-size: clamp(1.5rem, 1rem + 1.6vw, 2.5rem); font-weight: 300; line-height: 1.15; text-wrap: balance">O futuro não vai esperar. <b style="color: #40c1ac">Você vai fazer parte dessa transformação?</b></p>
+        <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+          <a class="ss-btn" href="#ingressos" data-loc="territorios" onClick="{{ctaClick}}" style="display: inline-flex; height: 56px; align-items: center; gap: 12px; padding: 0 32px; background: #40c1ac; color: #000049; font-weight: 600; font-size: 1.125rem; text-decoration: none; white-space: nowrap">Garantir meu ingresso<svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 0.9em; width: 0.66em"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor" opacity="0.72"></polygon></svg></a>
+          <span style="font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.12em; color: rgba(255,255,255,.6)">SMARTSUMMIT 2027 · IDEIAS QUE MOVEM RESULTADOS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <sc-if value="{{showSpeakers}}" hint-placeholder-val="{{ true }}">
+  <section id="palestrantes" aria-labelledby="spk-titulo" style="background: #ffffff; color: #000049; padding: 120px 40px; box-sizing: border-box">
+    <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <p style="display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em"><svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 16px; width: 12px"><polygon points="0,0 65,0 115,78 50,78" fill="#40c1ac"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#2b9d8b"></polygon></svg>Palestrantes</p>
+          <h2 id="spk-titulo" style="margin: 0; max-width: 44rem; font-size: clamp(2rem, 1.1rem + 3.2vw, 3.5rem); font-weight: 300; line-height: 1.1; text-wrap: balance">Quem sobe ao palco <b style="color: #4e008e">em 2027</b></h2>
+        </div>
+        <p style="margin: 0; max-width: 26rem; font-size: 1rem; color: rgba(0,0,73,.72); letter-spacing: -0.04em">{{spkNote}}</p>
+      </div>
+      <ul class="spk-grid">
+        <sc-for list="{{speakers}}" as="p" hint-placeholder-count="8">
+          <li class="spk-card">
+            <div class="spk-ph">
+              <sc-if value="{{p.hasFoto}}" hint-placeholder-val="{{ false }}"><img src="{{p.foto}}" alt="{{p.alt}}" loading="lazy" width="400" height="400"></sc-if>
+              <sc-if value="{{p.noFoto}}" hint-placeholder-val="{{ true }}"><span class="spk-ini" aria-hidden="true">{{p.ini}}</span></sc-if>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 4px">
+              <h3 style="margin: 0; font-size: 1.125rem; font-weight: 600; letter-spacing: -0.05em">{{p.nome}}</h3>
+              <p style="margin: 0; font-size: 0.875rem; color: rgba(0,0,73,.72); letter-spacing: -0.04em">{{p.sub}}</p>
+            </div>
+          </li>
+        </sc-for>
+      </ul>
+    </div>
+  </section>
+  </sc-if>
+
+  <sc-if value="{{showProg}}" hint-placeholder-val="{{ true }}">
+  <section id="programacao" aria-labelledby="prog-titulo" style="background: #f6f6fa; color: #000049; padding: 120px 40px; box-sizing: border-box">
+    <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <p style="display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em"><svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 16px; width: 12px"><polygon points="0,0 65,0 115,78 50,78" fill="#40c1ac"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#2b9d8b"></polygon></svg>Programação</p>
+          <h2 id="prog-titulo" style="margin: 0; max-width: 44rem; font-size: clamp(2rem, 1.1rem + 3.2vw, 3.5rem); font-weight: 300; line-height: 1.1; text-wrap: balance">Dois dias, <b style="color: #4e008e">uma agenda intensa</b></h2>
+        </div>
+        <div class="seg" role="group" aria-label="Dia do evento" style="padding: 4px; gap: 4px; background: #ffffff; border: 1px solid rgba(0,0,73,.14)">
+          <span class="seg-pill" aria-hidden="true" style="width: {{dayPillW}}; transform: translateX({{dayPos}})"></span>
+          <sc-for list="{{progDays}}" as="d" hint-placeholder-count="2">
+            <button type="button" aria-pressed="{{d.on}}" onClick="{{d.pick}}" style="height: 44px; padding: 0 20px; border: 0; cursor: pointer; font-family: inherit; font-size: 1rem; font-weight: 600; letter-spacing: -0.04em; white-space: nowrap; color: #000049">{{d.label}}</button>
+          </sc-for>
+        </div>
+      </div>
+      <ol class="tix-swap" ref="{{setProgList}}" style="margin: 0; padding: 0; list-style: none; border-bottom: 1px solid rgba(0,0,73,.14)">
+        <sc-for list="{{progItems}}" as="it" hint-placeholder-count="5">
+          <li class="prog-row">
+            <p style="margin: 0; font-size: 1.125rem; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.04em">{{it.hora}}</p>
+            <div style="display: flex; flex-direction: column; gap: 6px">
+              <h3 style="margin: 0; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.05em">{{it.titulo}}</h3>
+              <sc-if value="{{it.hasDesc}}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 0.9375rem; color: rgba(0,0,73,.75); letter-spacing: -0.04em">{{it.descricao}}</p></sc-if>
+              <sc-if value="{{it.hasPal}}" hint-placeholder-val="{{ true }}"><p style="margin: 0; font-size: 0.9375rem; color: #4e008e; letter-spacing: -0.04em">{{it.palestrantes}}</p></sc-if>
+            </div>
+            <p style="margin: 0; display: flex; flex-wrap: wrap; gap: 6px">
+              <span style="display: inline-flex; padding: 4px 10px; background: #ffffff; border: 1px solid rgba(0,0,73,.14); font-size: 0.8125rem; font-weight: 600; letter-spacing: -0.02em">{{it.palco}}</span>
+              <sc-if value="{{it.hasTrilha}}" hint-placeholder-val="{{ false }}"><span style="display: inline-flex; padding: 4px 10px; background: #000049; color: #40c1ac; font-size: 0.8125rem; font-weight: 600; letter-spacing: -0.02em">{{it.trilha}}</span></sc-if>
+            </p>
+          </li>
+        </sc-for>
+      </ol>
+    </div>
+  </section>
+  </sc-if>
+
+  <section id="ingressos" ref="{{setTickets}}" aria-labelledby="ing-titulo" style="background: #000049">
+    <div data-reveal="" style="position: relative; isolation: isolate; overflow: hidden; transform-origin: 50% 0; background: #f6f6fa; color: #000049">
+      <div aria-hidden="true" style="height: 8px; background: linear-gradient(90deg, #4e008e, #40c1ac)"></div>
+
+      <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; pointer-events: none">
+        <svg data-parallax="0.08" viewBox="0 0 154 154" style="position: absolute; right: -120px; bottom: -80px; width: 420px; height: 420px; opacity: .14"><circle cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="34"></circle></svg>
+      </div>
+
+      <div style="max-width: 1280px; margin: 0 auto; padding: 112px 40px 120px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
+          <p style="display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em"><svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 16px; width: 12px"><polygon points="0,0 65,0 115,78 50,78" fill="#40c1ac"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#2b9d8b"></polygon></svg>Ingressos</p>
+          <h2 id="ing-titulo" style="margin: 0; max-width: 72rem; font-size: clamp(1.75rem, 0.9rem + 2.5vw, 3.25rem); font-weight: 300; line-height: 1.12; text-wrap: balance">Não fique de fora das conversas<br> que vão <b style="color: #4e008e">transformar o mercado.</b></h2>
+          <p style="margin: 0; font-size: 1.125rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em"><b style="color: #000049">Pré-venda</b> · 06/01 a 13/01/2027 · passaporte para os dois dias</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+          <div class="seg seg-tipo" role="group" aria-label="Tipo de compra" style="max-width: 100%; padding: 4px; gap: 4px; background: #ffffff; border: 1px solid rgba(0,0,73,.14)">
+            <span class="seg-pill" aria-hidden="true" style="width: calc(50% - 6px); transform: translateX({{tipoPos}})"></span>
+            <button type="button" aria-pressed="{{isIndiv}}" onClick="{{setIndiv}}" style="height: 44px; padding: 0 24px; border: 0; cursor: pointer; font-family: inherit; font-size: 1rem; font-weight: 600; letter-spacing: -0.04em; background: {{indivBg}}; color: {{indivFg}}">Individual</button>
+            <button type="button" aria-pressed="{{isGroup}}" onClick="{{setGroup}}" style="height: 44px; padding: 0 24px; border: 0; cursor: pointer; font-family: inherit; font-size: 1rem; font-weight: 600; letter-spacing: -0.04em; background: {{groupBg}}; color: {{groupFg}}">Grupos</button>
+          </div>
+          <div class="seg" role="group" aria-label="Linha de ingresso" style="padding: 4px; gap: 4px; background: #ffffff; border: 1px solid rgba(0,0,73,.14)">
+            <span class="seg-pill" aria-hidden="true" style="width: calc(50% - 6px); transform: translateX({{linhaPos}})"></span>
+            <button type="button" aria-pressed="{{isVip}}" onClick="{{setVip}}" style="height: 44px; padding: 0 24px; border: 0; cursor: pointer; font-family: inherit; font-size: 1rem; font-weight: 600; letter-spacing: -0.04em; background: {{vipBg}}; color: {{vipFg}}">Summit VIP</button>
+            <button type="button" aria-pressed="{{isSmart}}" onClick="{{setSmart}}" style="height: 44px; padding: 0 24px; border: 0; cursor: pointer; font-family: inherit; font-size: 1rem; font-weight: 600; letter-spacing: -0.04em; background: {{smartBg}}; color: {{smartFg}}">Smart Pass</button>
+          </div>
+          <p style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.75); letter-spacing: -0.04em">{{lineDesc}}</p>
+          <sc-if value="{{isGroup}}" hint-placeholder-val="{{ false }}">
+            <p style="margin: 0; padding: 10px 16px; background: #ffffff; border-left: 3px solid #40c1ac; font-size: 1rem; letter-spacing: -0.04em">Comprando para sua equipe? Condições especiais a partir de <b>[Nº DE INGRESSOS]</b> ingressos.</p>
+          </sc-if>
+        </div>
+
+        <div class="tix-grid" ref="{{setTixGrid}}" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; align-items: stretch">
+          <sc-for list="{{tiers}}" as="c" hint-placeholder-count="4">
+            <article class="tix-card" style="position: relative; display: flex; flex-direction: column; gap: 18px; padding: 28px 24px; box-sizing: border-box; border: 1px solid {{c.border}}; background: {{c.bg}}; color: {{c.fg}}">
+              <sc-if value="{{c.featured}}" hint-placeholder-val="{{ false }}">
+                <span style="position: absolute; top: -1px; right: 20px; padding: 4px 10px; background: #40c1ac; color: #000049; font-size: 0.8125rem; font-weight: 600; letter-spacing: -0.04em">Mais completo</span>
+              </sc-if>
+              <div style="display: flex; flex-direction: column; gap: 4px">
+                <h3 style="margin: 0; font-size: 1.1875rem; font-weight: 600">{{c.name}}</h3>
+                <span style="font-size: 0.9375rem; letter-spacing: -0.04em; color: {{c.accent}}">{{c.sub}}</span>
+              </div>
+              <sc-if value="{{c.indiv}}" hint-placeholder-val="{{ true }}">
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <p style="margin: 0; font-size: clamp(2rem, 2.6vw, 2.5rem); font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums">{{c.price}}</p>
+                  <p style="margin: 0; font-size: 0.875rem; letter-spacing: -0.04em; color: {{c.muted}}">por pessoa · 2 dias</p>
+                  <p style="margin: 0; font-size: 0.875rem; letter-spacing: -0.04em; color: {{c.muted}}">Lote 1, a partir de 14/01: <s>{{c.next}}</s></p>
+                </div>
+              </sc-if>
+              <sc-if value="{{c.group}}" hint-placeholder-val="{{ false }}">
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <p style="margin: 0; font-size: 1.75rem; font-weight: 600; line-height: 1.2">[PREÇO GRUPO]</p>
+                  <p style="margin: 0; font-size: 0.875rem; letter-spacing: -0.04em; color: {{c.muted}}">por pessoa · 2 dias</p>
+                  <p style="margin: 0; font-size: 0.875rem; letter-spacing: -0.04em; color: {{c.muted}}">Individual na pré-venda: {{c.price}}</p>
+                </div>
+              </sc-if>
+              <span aria-hidden="true" style="display: block; height: 1px; background: {{c.border}}"></span>
+              <ul style="display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none">
+                <sc-for list="{{c.features}}" as="f" hint-placeholder-count="3">
+                  <li style="display: flex; align-items: flex-start; gap: 10px; font-size: 0.9375rem; letter-spacing: -0.04em"><svg viewBox="0 0 24 24" aria-hidden="true" style="display: block; flex-shrink: 0; width: 18px; height: 18px; margin-top: 3px"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="{{c.check}}" stroke-width="3" stroke-linecap="square"></path></svg><span>{{f}}</span></li>
+                </sc-for>
+              </ul>
+              <a class="ss-btn" href="{{c.href}}" target="{{c.target}}" rel="noopener" onClick="{{c.buy}}" style="display: flex; height: 48px; margin-top: auto; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 1rem; white-space: nowrap; background: {{c.btnBg}}; color: {{c.btnFg}}">{{c.cta}}<svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 0.9em; width: 0.66em"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor" opacity="0.72"></polygon></svg></a>
+              <sc-if value="{{c.indiv}}" hint-placeholder-val="{{ true }}">
+                <div class="tix-share" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin-top: -4px">
+                  <span style="font-size: 0.8125rem; letter-spacing: -0.04em; color: {{c.muted}}">Compartilhar</span>
+                  <a href="{{c.wa}}" target="_blank" rel="noopener" aria-label="Compartilhar {{c.name}} no WhatsApp" onClick="{{c.shareWa}}" style="display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border: 1px solid {{c.border}}; color: {{c.accent}}"><svg viewBox="0 0 24 24" aria-hidden="true" style="display: block; width: 18px; height: 18px"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.35-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.27-.2-.57-.34M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41Z"></path></svg></a>
+                  <button type="button" aria-label="Copiar link de {{c.name}}" onClick="{{c.copy}}" style="display: inline-flex; height: 40px; min-width: 40px; align-items: center; justify-content: center; gap: 6px; padding: 0 10px; border: 1px solid {{c.border}}; background: transparent; color: {{c.accent}}; font-family: inherit; font-size: 0.8125rem; font-weight: 600; letter-spacing: -0.04em; cursor: pointer"><svg viewBox="0 0 24 24" aria-hidden="true" style="display: block; width: 18px; height: 18px"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"></path></svg><span role="status">{{c.copyLabel}}</span></button>
+                </div>
+              </sc-if>
+            </article>
+          </sc-for>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <p style="margin: 0; font-size: 1rem; font-weight: 600; letter-spacing: -0.04em">O preço sobe a cada lote · {{lineName}}, somente evento</p>
+          <ol class="lotes" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none">
+            <sc-for list="{{lotes}}" as="l" hint-placeholder-count="4">
+              <li style="display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; background: {{l.bg}}; color: {{l.fg}}; border-top: 3px solid {{l.bar}}">
+                <span style="font-size: 0.8125rem; font-weight: 600; letter-spacing: -0.04em; color: {{l.tag}}">{{l.status}}</span>
+                <b style="font-size: 1.0625rem">{{l.name}}</b>
+                <span style="font-size: 0.875rem; letter-spacing: -0.04em; opacity: .8">{{l.dates}}</span>
+                <span style="font-size: 1.125rem; font-weight: 600; font-variant-numeric: tabular-nums">{{l.price}}</span>
+              </li>
+            </sc-for>
+          </ol>
+          <p style="margin: 0; font-size: 0.875rem; color: rgba(0,0,73,.72); letter-spacing: -0.04em">Preços por ingresso, passaporte dos dois dias (4 e 5 de março, ExpoRio). O show acontece na noite de 05/03.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="depoimentos" aria-labelledby="dep-titulo" style="position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(60% 50% at 30% 0%, rgba(78,0,142,.75), transparent 70%), radial-gradient(45% 55% at 85% 60%, rgba(78,0,142,.45), transparent 70%), #000049; color: #ffffff; padding: 112px 40px 120px; box-sizing: border-box">
+    <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        <p style="display: inline-flex; align-items: center; gap: 12px; margin: 0; font-size: 1rem; font-weight: 600; letter-spacing: -0.04em"><span aria-hidden="true" style="display: block; width: 32px; height: 2px; background: #40c1ac"></span>Depoimentos</p>
+        <h2 id="dep-titulo" style="margin: 0; max-width: 52rem; font-size: clamp(2rem, 1.1rem + 3.2vw, 3.75rem); font-weight: 300; line-height: 1.12; text-wrap: balance">O que fica depois de <b>dois dias de</b> <b>SmartSummit</b></h2>
+      </div>
+
+      <div class="dep-grid" style="display: grid; grid-template-columns: minmax(0, 2.06fr) minmax(0, 1fr); gap: 24px">
+        <figure class="dep-video" style="position: relative; overflow: hidden; isolation: isolate; margin: 0; min-height: 540px; display: flex; flex-direction: column; justify-content: flex-end; padding: 36px; box-sizing: border-box; border: 1px solid rgba(255,255,255,.18); background: #000049">
+          <img src="/_blob/00db1dbf62d47b7a83fd4b7e42c1bda6" alt="" aria-hidden="true" style="position: absolute; inset: 0; z-index: -3; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05)">
+          <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -2; background: #000049; mix-blend-mode: color"></div>
+          <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(0,0,73,.92) 8%, rgba(0,0,73,.45) 50%, rgba(0,0,73,.35))"></div>
+          <button class="dep-play" type="button" aria-label="Assistir depoimento em vídeo" style="position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); display: flex; width: 88px; height: 88px; align-items: center; justify-content: center; border: 0; border-radius: 999px; background: #40c1ac; color: #000049; cursor: pointer">
+            <svg viewBox="0 0 24 24" aria-hidden="true" style="display: block; width: 22px; height: 22px; margin-left: 3px"><path d="M6 4l14 8-14 8z" fill="currentColor"></path></svg>
+          </button>
+          <p style="margin: 0 0 14px; font-size: 0.875rem; font-weight: 600; color: #40c1ac; letter-spacing: -0.04em">Depoimento em vídeo · edição 2026</p>
+          <blockquote style="margin: 0 0 18px; max-width: 36rem; font-size: clamp(1.375rem, 2.2vw, 1.75rem); line-height: 1.3; font-weight: 300; letter-spacing: -0.04em">“O SmartSummit me trouxe uma visão completa das tendências de mercado e fiz conexões incríveis. Volto em 2027 ainda mais motivado!”</blockquote>
+          <figcaption style="font-size: 0.9375rem; letter-spacing: -0.04em"><b>Rafale Mendes</b> · <span style="color: #40c1ac">Diretor de Marketing</span></figcaption>
+        </figure>
+
+        <div style="display: flex; flex-direction: column; gap: 24px">
+        <figure class="dep-side" style="position: relative; overflow: hidden; margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: 28px; box-sizing: border-box; min-height: 258px; border: 1px solid rgba(255,255,255,.18); background: radial-gradient(120% 90% at 30% 100%, rgba(64,193,172,.14), transparent 60%), rgba(255,255,255,.04)">
+          <blockquote style="margin: 0; font-size: 1.0625rem; line-height: 1.5; letter-spacing: -0.04em">“Um evento que me fez conectar com ideias, pessoas e negócios. Saí com insights práticos para aplicar no meu dia a dia.”</blockquote>
+          <figcaption style="display: flex; flex-direction: column; gap: 4px; font-size: 0.9375rem; letter-spacing: -0.04em">
+            <span><b>Juliana Carvalho</b></span>
+            <span style="color: #40c1ac">CEO</span>
+          </figcaption>
+        </figure>
+        <figure class="dep-side" style="position: relative; overflow: hidden; margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: 28px; box-sizing: border-box; min-height: 258px; border: 1px solid rgba(255,255,255,.18); background: radial-gradient(120% 90% at 30% 100%, rgba(64,193,172,.14), transparent 60%), rgba(255,255,255,.04)">
+          <blockquote style="margin: 0; font-size: 1.0625rem; line-height: 1.5; letter-spacing: -0.04em">“O SmartSummit é o lugar certo para se atualizar, fazer networking de alto nível e encontrar novas oportunidades.”</blockquote>
+          <figcaption style="display: flex; flex-direction: column; gap: 4px; font-size: 0.9375rem; letter-spacing: -0.04em">
+            <span><b>Marcelo Ferreira</b></span>
+            <span style="color: #40c1ac">Head de Inovação</span>
+          </figcaption>
+        </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-titulo" style="background: #ffffff; color: #000049; padding: 120px 40px; box-sizing: border-box">
+    <div class="faq-wrap" style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start">
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        <p style="display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em"><svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 16px; width: 12px"><polygon points="0,0 65,0 115,78 50,78" fill="#40c1ac"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#2b9d8b"></polygon></svg>FAQ</p>
+        <h2 id="faq-titulo" style="margin: 0; font-size: clamp(2rem, 1.1rem + 3.2vw, 3.5rem); font-weight: 300; line-height: 1.1">Perguntas <b style="color: #4e008e">frequentes</b></h2>
+        <p style="margin: 0; max-width: 28rem; font-size: 1.125rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Tudo o que você precisa saber antes de garantir seu ingresso. Não achou sua dúvida? Fale com a gente: <a href="mailto:contato@smartsummit.com.br" style="color: #4e008e; font-weight: 600">contato@smartsummit.com.br</a></p>
+      </div>
+      <div style="display: flex; flex-direction: column; border-top: 1px solid rgba(0,0,73,.14)">
+          <details class="faq" open="" style="border-bottom: 1px solid rgba(0,0,73,.14)">
+            <summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; padding: 16px 0; box-sizing: border-box; cursor: pointer; list-style: none; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.04em">Quando e onde acontece o Smart Summit 2027?<span class="faq-ic" aria-hidden="true" style="position: relative; display: block; flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; background: #40c1ac"><span style="position: absolute; left: 9px; right: 9px; top: 15px; height: 2px; background: #000049"></span><span style="position: absolute; top: 9px; bottom: 9px; left: 15px; width: 2px; background: #000049"></span></span></summary>
+            <p style="margin: 0; padding: 0 56px 24px 0; font-size: 1.0625rem; color: rgba(0,0,73,.8); letter-spacing: -0.04em">Nos dias 4 e 5 de março de 2027, na ExpoRio, no Rio de Janeiro.</p>
+          </details>
+          <details class="faq" style="border-bottom: 1px solid rgba(0,0,73,.14)">
+            <summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; padding: 16px 0; box-sizing: border-box; cursor: pointer; list-style: none; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.04em">Qual a diferença entre Summit VIP e Smart Pass?<span class="faq-ic" aria-hidden="true" style="position: relative; display: block; flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; background: #40c1ac"><span style="position: absolute; left: 9px; right: 9px; top: 15px; height: 2px; background: #000049"></span><span style="position: absolute; top: 9px; bottom: 9px; left: 15px; width: 2px; background: #000049"></span></span></summary>
+            <p style="margin: 0; padding: 0 56px 24px 0; font-size: 1.0625rem; color: rgba(0,0,73,.8); letter-spacing: -0.04em">O Summit VIP dá acesso à Área VIP do evento, com Open Bar &amp; Food, além da feira de negócios e da plenária. O Smart Pass dá acesso à feira de negócios e à plenária nos dois dias.</p>
+          </details>
+          <details class="faq" style="border-bottom: 1px solid rgba(0,0,73,.14)">
+            <summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; padding: 16px 0; box-sizing: border-box; cursor: pointer; list-style: none; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.04em">O que muda entre Somente evento, Standard, Premium e Full?<span class="faq-ic" aria-hidden="true" style="position: relative; display: block; flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; background: #40c1ac"><span style="position: absolute; left: 9px; right: 9px; top: 15px; height: 2px; background: #000049"></span><span style="position: absolute; top: 9px; bottom: 9px; left: 15px; width: 2px; background: #000049"></span></span></summary>
+            <p style="margin: 0; padding: 0 56px 24px 0; font-size: 1.0625rem; color: rgba(0,0,73,.8); letter-spacing: -0.04em">O nível de show. Somente evento não inclui o show. Standard inclui pista, Premium inclui pista premium e Full inclui a área VIP do show. O conteúdo do evento é o mesmo dentro de cada linha.</p>
+          </details>
+          <details class="faq" style="border-bottom: 1px solid rgba(0,0,73,.14)">
+            <summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; padding: 16px 0; box-sizing: border-box; cursor: pointer; list-style: none; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.04em">Quando acontece o show de 10 anos?<span class="faq-ic" aria-hidden="true" style="position: relative; display: block; flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; background: #40c1ac"><span style="position: absolute; left: 9px; right: 9px; top: 15px; height: 2px; background: #000049"></span><span style="position: absolute; top: 9px; bottom: 9px; left: 15px; width: 2px; background: #000049"></span></span></summary>
+            <p style="margin: 0; padding: 0 56px 24px 0; font-size: 1.0625rem; color: rgba(0,0,73,.8); letter-spacing: -0.04em">Na noite de 05/03. Ele está incluído nos ingressos Standard, Premium e Full das duas linhas.</p>
+          </details>
+          <details class="faq" style="border-bottom: 1px solid rgba(0,0,73,.14)">
+            <summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; padding: 16px 0; box-sizing: border-box; cursor: pointer; list-style: none; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.04em">Existe ingresso para um dia só?<span class="faq-ic" aria-hidden="true" style="position: relative; display: block; flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; background: #40c1ac"><span style="position: absolute; left: 9px; right: 9px; top: 15px; height: 2px; background: #000049"></span><span style="position: absolute; top: 9px; bottom: 9px; left: 15px; width: 2px; background: #000049"></span></span></summary>
+            <p style="margin: 0; padding: 0 56px 24px 0; font-size: 1.0625rem; color: rgba(0,0,73,.8); letter-spacing: -0.04em">Sim, o Smart Pass de 1 dia, a partir de R$ 69 na pré-venda. A versão Somente evento vale para 04/03 ou 05/03. As versões com show incluem a noite de 05/03.</p>
+          </details>
+          <details class="faq" style="border-bottom: 1px solid rgba(0,0,73,.14)">
+            <summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; padding: 16px 0; box-sizing: border-box; cursor: pointer; list-style: none; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.04em">Os preços vão subir?<span class="faq-ic" aria-hidden="true" style="position: relative; display: block; flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; background: #40c1ac"><span style="position: absolute; left: 9px; right: 9px; top: 15px; height: 2px; background: #000049"></span><span style="position: absolute; top: 9px; bottom: 9px; left: 15px; width: 2px; background: #000049"></span></span></summary>
+            <p style="margin: 0; padding: 0 56px 24px 0; font-size: 1.0625rem; color: rgba(0,0,73,.8); letter-spacing: -0.04em">Sim, a cada lote: pré-venda de 06/01 a 13/01, Lote 1 de 14/01 a 25/01, Lote 2 de 26/01 a 15/02 e Lote 3 de 16/02 a 05/03. Quanto antes, menor o preço.</p>
+          </details>
+          <details class="faq" style="border-bottom: 1px solid rgba(0,0,73,.14)">
+            <summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; padding: 16px 0; box-sizing: border-box; cursor: pointer; list-style: none; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.04em">Há condições para grupos e empresas?<span class="faq-ic" aria-hidden="true" style="position: relative; display: block; flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; background: #40c1ac"><span style="position: absolute; left: 9px; right: 9px; top: 15px; height: 2px; background: #000049"></span><span style="position: absolute; top: 9px; bottom: 9px; left: 15px; width: 2px; background: #000049"></span></span></summary>
+            <p style="margin: 0; padding: 0 56px 24px 0; font-size: 1.0625rem; color: rgba(0,0,73,.8); letter-spacing: -0.04em">[CONDIÇÕES PARA GRUPOS: quantidade mínima de ingressos, desconto e como solicitar.]</p>
+          </details>
+          <details class="faq" style="border-bottom: 1px solid rgba(0,0,73,.14)">
+            <summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; padding: 16px 0; box-sizing: border-box; cursor: pointer; list-style: none; font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.04em">Posso transferir ou cancelar meu ingresso?<span class="faq-ic" aria-hidden="true" style="position: relative; display: block; flex-shrink: 0; width: 32px; height: 32px; border-radius: 999px; background: #40c1ac"><span style="position: absolute; left: 9px; right: 9px; top: 15px; height: 2px; background: #000049"></span><span style="position: absolute; top: 9px; bottom: 9px; left: 15px; width: 2px; background: #000049"></span></span></summary>
+            <p style="margin: 0; padding: 0 56px 24px 0; font-size: 1.0625rem; color: rgba(0,0,73,.8); letter-spacing: -0.04em">[POLÍTICA DE TRANSFERÊNCIA, CANCELAMENTO E MEIA-ENTRADA.]</p>
+          </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="patrocinadores" aria-labelledby="pat-titulo" style="background: #f6f6fa; color: #000049; padding: 120px 40px; box-sizing: border-box">
+    <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+      <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <p style="display: inline-flex; align-items: center; gap: 10px; margin: 0; font-size: 1rem; font-weight: 600; color: #4e008e; letter-spacing: -0.04em"><svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 16px; width: 12px"><polygon points="0,0 65,0 115,78 50,78" fill="#40c1ac"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="#2b9d8b"></polygon></svg>Patrocinadores</p>
+          <h2 id="pat-titulo" style="margin: 0; max-width: 44rem; font-size: clamp(2rem, 1.1rem + 3.2vw, 3.5rem); font-weight: 300; line-height: 1.1; text-wrap: balance">Quem faz o Smart Summit <b style="color: #4e008e">acontecer</b></h2>
+        </div>
+        <a href="./Patrocine.dc.html" style="display: inline-flex; height: 48px; align-items: center; gap: 10px; padding: 0 24px; border: 2px solid #40c1ac; color: #000049; text-decoration: none; font-weight: 600; font-size: 1rem; white-space: nowrap">Seja um patrocinador<svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 0.9em; width: 0.66em"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor" opacity="0.72"></polygon></svg></a>
+      </div>
+      <sc-if value="{{sponsorsEmpty}}" hint-placeholder-val="{{ false }}">
+        <p style="margin: 0; padding: 24px; background: #ffffff; border-left: 3px solid #4e008e; font-size: 1.0625rem; letter-spacing: -0.04em">As marcas da edição de 10 anos serão anunciadas em breve. Quer a sua entre elas? <a href="./Patrocine.dc.html" style="color: #4e008e; font-weight: 600">Conheça as cotas</a>.</p>
+      </sc-if>
+      <sc-for list="{{sponsorTiers}}" as="tier" hint-placeholder-count="7">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <div style="display: flex; align-items: center; gap: 16px">
+            <h3 style="margin: 0; font-size: {{tier.labelSize}}; font-weight: 600; letter-spacing: 0.02em; white-space: nowrap">{{tier.name}}</h3>
+            <span aria-hidden="true" style="flex: 1; height: 1px; background: rgba(0,0,73,.14)"></span>
+          </div>
+          <ul class="logo-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min({{tier.min}}, 100%), 1fr)); gap: {{tier.gap}}; margin: 0; padding: 0; list-style: none">
+            <sc-for list="{{tier.logos}}" as="logo" hint-placeholder-count="4">
+              <li class="logo-cell" style="display: flex; align-items: center; justify-content: center; height: {{logo.h}}; background: #ffffff; border: 1px solid rgba(0,0,73,.1); font-size: {{logo.fs}}; font-weight: 600; letter-spacing: 0.04em; color: {{logo.color}}; text-align: center">
+                <sc-if value="{{logo.hasLink}}" hint-placeholder-val="{{ false }}"><a href="{{logo.url}}" target="_blank" rel="noopener sponsored" aria-label="{{logo.nome}} (abre em nova aba)"><sc-if value="{{logo.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{logo.img}}" alt="{{logo.nome}}" loading="lazy"></sc-if><sc-if value="{{logo.noImg}}" hint-placeholder-val="{{ false }}"><span>{{logo.label}}</span></sc-if></a></sc-if>
+                <sc-if value="{{logo.noLink}}" hint-placeholder-val="{{ true }}"><sc-if value="{{logo.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{logo.img}}" alt="{{logo.nome}}" loading="lazy"></sc-if><sc-if value="{{logo.noImg}}" hint-placeholder-val="{{ true }}"><span>{{logo.label}}</span></sc-if></sc-if>
+              </li>
+            </sc-for>
+          </ul>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+    <div class="cta-bar" role="region" aria-label="Garantir ingresso">
+      <div class="cta-inner">
+        <p class="cta-text"><b>Garanta seu ingresso</b> com preço da pré-venda.</p>
+        <a class="ss-btn cta-btn" href="#ingressos" data-loc="sticky" onClick="{{ctaClick}}">Garantir meu ingresso<svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 0.9em; width: 0.66em"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor" opacity="0.72"></polygon></svg></a>
+      </div>
+    </div>
+  </div>
+  <footer aria-labelledby="rod-titulo" style="position: relative; overflow: hidden; background: #000049; color: #ffffff">
+    <div aria-hidden="true" style="height: 6px; background: linear-gradient(90deg, #4e008e, #40c1ac)"></div>
+    <img src="/_blob/4fbb552ad3683095680d1d7bc794a5c3" alt="" aria-hidden="true" style="position: absolute; right: -80px; bottom: -120px; width: 520px; height: auto; opacity: .06; pointer-events: none">
+    <div style="position: relative; max-width: 1280px; margin: 0 auto; padding: 88px 40px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 64px">
+      <h2 id="rod-titulo" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Rodapé institucional</h2>
+      <div class="rod-grid" style="display: grid; grid-template-columns: minmax(0,1.4fr) repeat(3, minmax(0,1fr)); gap: 48px">
+        <div style="display: flex; flex-direction: column; gap: 24px; max-width: 26rem">
+          <a href="#" aria-label="Smart Summit 2027 — voltar ao início" style="display: block; width: fit-content"><img src="/_blob/862c7ce52f06b1e226237bb03d237732" alt="Smart Summit 2027 — 10 anos" style="display: block; height: 38px; width: auto"></a>
+          <p style="margin: 0; font-size: 0.9375rem; color: rgba(255,255,255,.72); letter-spacing: -0.04em">Há 10 anos conectando pessoas, negócios e oportunidades no mercado de investimentos. Palestras, feira de negócios e networking em um só lugar.</p>
+          <p style="margin: 0; display: flex; flex-direction: column; gap: 4px; font-size: 0.9375rem; letter-spacing: -0.04em"><b style="color: #40c1ac">Rio de Janeiro · 2027</b><span style="color: rgba(255,255,255,.72)">ExpoRio · Rua Beatriz Larragoiti Lucas, s/n — Cidade Nova, Rio de Janeiro</span></p>
+        </div>
+        <nav aria-label="O evento" style="display: flex; flex-direction: column; gap: 16px">
+          <h3 style="margin: 0; font-size: 0.875rem; font-weight: 600; color: #40c1ac; letter-spacing: 0.02em">O EVENTO</h3>
+          <ul class="rod-links" style="display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0; list-style: none">
+            <li><a href="#sobre">Sobre o evento</a></li>
+            <li><a href="#territorios">Conteúdo</a></li>
+            <sc-if value="{{showSpeakers}}" hint-placeholder-val="{{ true }}"><li><a href="#palestrantes">Palestrantes</a></li></sc-if>
+            <sc-if value="{{showProg}}" hint-placeholder-val="{{ true }}"><li><a href="#programacao">Programação</a></li></sc-if>
+            <li><a href="#ingressos">Ingressos</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Institucional" style="display: flex; flex-direction: column; gap: 16px">
+          <h3 style="margin: 0; font-size: 0.875rem; font-weight: 600; color: #40c1ac; letter-spacing: 0.02em">INSTITUCIONAL</h3>
+          <ul class="rod-links" style="display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0; list-style: none">
+            <li><a href="#patrocinadores">Patrocinadores</a></li>
+            <li><a href="./Patrocine.dc.html">Seja um patrocinador</a></li>
+            <li><a href="#faq">Perguntas frequentes</a></li>
+          </ul>
+        </nav>
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <h3 style="margin: 0; font-size: 0.875rem; font-weight: 600; color: #40c1ac; letter-spacing: 0.02em">CONTATO</h3>
+          <ul class="rod-links" style="display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0; list-style: none">
+            <li><a href="mailto:contato@smartsummit.com.br">contato@smartsummit.com.br</a></li>
+            <li><button type="button" class="rod-msg" onClick="{{openContact}}" aria-haspopup="dialog">Envie sua mensagem<svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 0.8em; width: 0.6em"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor" opacity="0.72"></polygon></svg></button></li>
+          </ul>
+          <ul aria-label="Redes sociais" style="display: flex; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none">
+            <li><a class="rod-social" href="https://www.instagram.com/smart.summit/" target="_blank" rel="noopener" aria-label="Instagram do Smart Summit (abre em nova aba)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"></circle></svg></a></li>
+            
+            
+          </ul>
+        </div>
+      </div>
+      <div class="rod-legal" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.16); font-size: 0.8125rem; color: rgba(255,255,255,.6); letter-spacing: -0.04em">
+        <p style="margin: 0">© 2027 Smart Summit</p>
+        <p class="rod-links rod-inline" style="margin: 0; display: inline-flex; align-items: center; gap: 8px">Organização <a href="https://pivoagencia.com/" target="_blank" rel="noopener" style="color: #ffffff; font-weight: 600">Pivô Agência<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap"> (abre em nova aba)</span></a></p>
+      </div>
+    </div>
+  </footer>
+  <sc-if value="{{contactOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="ct-wrap" onKeyDown="{{contactKey}}">
+      <div class="ct-scrim" aria-hidden="true" onClick="{{closeContact}}"></div>
+      <div class="ct-panel" role="dialog" aria-modal="true" aria-labelledby="ct-titulo" aria-describedby="ct-desc" ref="{{setContactPanel}}">
+        <div aria-hidden="true" style="height: 6px; background: linear-gradient(90deg, #4e008e, #40c1ac)"></div>
+        <div style="display: flex; flex-direction: column; gap: 16px; padding: 32px; box-sizing: border-box">
+          <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 24px">
+            <h2 id="ct-titulo" style="margin: 0; font-size: clamp(1.25rem, 1.05rem + 0.75vw, 1.75rem); font-weight: 600; line-height: calc(1em + 10px)">Envie sua mensagem</h2>
+            <button type="button" class="ct-x" aria-label="Fechar" onClick="{{closeContact}}"><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 20px; height: 20px"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2"></path></svg></button>
+          </div>
+          <sc-if value="{{ctForm}}" hint-placeholder-val="{{ true }}">
+          <p id="ct-desc" style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.72); letter-spacing: -0.04em">Fale com a equipe do Smart Summit. Respondemos o mais rápido possível, ou escreva direto para contato@smartsummit.com.br.</p>
+          <form novalidate="" onSubmit="{{submitContact}}" style="display: flex; flex-direction: column; gap: 18px; margin-top: 8px">
+            <div class="ct-f">
+              <label for="ct-nome">Nome<span aria-hidden="true" style="color: #4e008e"> *</span></label>
+              <div class="ct-box" data-error="{{ctErr.nomeOn}}">
+                <input id="ct-nome" name="nome" type="text" autocomplete="name" required="" aria-invalid="{{ctErr.nomeOn}}" aria-describedby="ct-nome-err">
+                <span class="ct-line" aria-hidden="true"></span>
+              </div>
+              <sc-if value="{{ctErr.nomeOn}}" hint-placeholder-val="{{ false }}"><p id="ct-nome-err" role="alert" class="ct-err"><span aria-hidden="true">!</span>{{ctErr.nome}}</p></sc-if>
+            </div>
+            <div class="ct-f">
+              <label for="ct-email">E-mail<span aria-hidden="true" style="color: #4e008e"> *</span></label>
+              <div class="ct-box" data-error="{{ctErr.emailOn}}">
+                <input id="ct-email" name="email" type="email" autocomplete="email" required="" aria-invalid="{{ctErr.emailOn}}" aria-describedby="ct-email-err">
+                <span class="ct-line" aria-hidden="true"></span>
+              </div>
+              <sc-if value="{{ctErr.emailOn}}" hint-placeholder-val="{{ false }}"><p id="ct-email-err" role="alert" class="ct-err"><span aria-hidden="true">!</span>{{ctErr.email}}</p></sc-if>
+            </div>
+            <div class="ct-f">
+              <label for="ct-empresa">Empresa<span aria-hidden="true" style="color: #4e008e"> *</span></label>
+              <div class="ct-box" data-error="{{ctErr.empresaOn}}">
+                <input id="ct-empresa" name="empresa" type="text" autocomplete="organization" required="" aria-invalid="{{ctErr.empresaOn}}" aria-describedby="ct-empresa-err">
+                <span class="ct-line" aria-hidden="true"></span>
+              </div>
+              <sc-if value="{{ctErr.empresaOn}}" hint-placeholder-val="{{ false }}"><p id="ct-empresa-err" role="alert" class="ct-err"><span aria-hidden="true">!</span>{{ctErr.empresa}}</p></sc-if>
+            </div>
+            <div class="ct-f">
+              <label for="ct-mensagem">Mensagem<span aria-hidden="true" style="color: #4e008e"> *</span></label>
+              <div class="ct-box" data-error="{{ctErr.mensagemOn}}">
+                <textarea id="ct-mensagem" name="mensagem" required="" aria-invalid="{{ctErr.mensagemOn}}" aria-describedby="ct-mensagem-err"></textarea>
+                <span class="ct-line" aria-hidden="true"></span>
+              </div>
+              <sc-if value="{{ctErr.mensagemOn}}" hint-placeholder-val="{{ false }}"><p id="ct-mensagem-err" role="alert" class="ct-err"><span aria-hidden="true">!</span>{{ctErr.mensagem}}</p></sc-if>
+            </div>
+            <div style="display: flex; flex-wrap: wrap-reverse; justify-content: flex-end; gap: 12px; margin-top: 4px">
+              <sc-if value="{{ctErr.formOn}}" hint-placeholder-val="{{ false }}"><p role="alert" class="ct-err" style="flex-basis: 100%; color: #c0123c"><span aria-hidden="true">!</span>{{ctErr.form}}</p></sc-if>
+              <button type="button" class="ct-ghost" onClick="{{closeContact}}">Cancelar</button>
+              <button type="submit" class="ss-btn ct-send" disabled="{{ctSendingAttr}}">{{ctSendLabel}}<svg viewBox="0 0 115 156" aria-hidden="true" style="display: block; height: 0.9em; width: 0.66em"><polygon points="0,0 65,0 115,78 50,78" fill="currentColor"></polygon><polygon points="50,78 115,78 65,156 0,156" fill="currentColor" opacity="0.72"></polygon></svg></button>
+            </div>
+          </form>
+          </sc-if>
+          <sc-if value="{{ctSent}}" hint-placeholder-val="{{ false }}">
+          <div role="status" style="display: flex; flex-direction: column; gap: 16px; padding: 8px 0">
+            <p id="ct-desc" style="display: flex; align-items: center; gap: 12px; margin: 0; font-size: 1.125rem; font-weight: 600"><span aria-hidden="true" style="display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; background: #40c1ac; color: #000049"><svg viewBox="0 0 24 24" style="width: 16px; height: 16px"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square"></path></svg></span>Mensagem enviada!</p>
+            <p style="margin: 0; font-size: 1rem; color: rgba(0,0,73,.72); letter-spacing: -0.04em">Obrigado, {{ctName}}. Nossa equipe vai responder no e-mail informado.</p>
+            <button type="button" class="ss-btn ct-send" style="align-self: flex-end" onClick="{{closeContact}}">Fechar</button>
+          </div>
+          </sc-if>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"fase":{"editor":"enum","options":["sequência","contador","logo","oferta"],"default":"sequência","section":"Hero H5"},"palestrantes":{"editor":"enum","options":["ocultar","mostrar"],"default":"ocultar","label":"Seção Palestrantes","section":"Dados do Supabase"},"programacao":{"editor":"enum","options":["ocultar","mostrar"],"default":"ocultar","label":"Seção Programação","section":"Dados do Supabase"},"dadosPreview":{"editor":"enum","options":["exemplo","vazio"],"default":"exemplo","label":"Palestrantes, programação e patrocinadores (prévia)","section":"Dados do Supabase"},"contadorUrgencia":{"editor":"enum","options":["automático (últimos 3 dias)","sempre visível","oculto"],"default":"automático (últimos 3 dias)","section":"Hero H5"},"fundoTerritorios":{"editor":"enum","options":["radar","brilhos"],"default":"radar","section":"Territórios"},"$preview":{"width":1440,"height":11620}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { phase: 'count', n: 1, now: Date.now(), menuOpen: false, paused: false, cu: 1, mqPaused: false, terrHover: null, terrSel: 'investimentos', terrColors: true, tixMode: 'indiv', tixLine: 'vip', contactOpen: false, ctSent: false, ctErr: {}, ctName: '', ctSending: false, remote: null, progDay: 0 };
+    this.timers = [];
+  }
+  reduced() {
+    return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+  componentDidMount() {
+    this.tick = setInterval(() => this.setState({ now: Date.now() }), 1000);
+    this.mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    this.onMq = () => { this.syncVideo(); this.start(); this.parallax(); if (this.reduced()) this.setState({ cu: 1 }); };
+    if (this.mq && this.mq.addEventListener) this.mq.addEventListener('change', this.onMq);
+    this.start();
+    this.initPixel();
+    this.saveAttribution();
+    this.loadRemote().then((r) => { if (r) this.setState({ remote: r }); }).catch(() => this.setState({ remote: { palestrantes: [], programacao: [], patrocinadores: [], erro: true } }));
+    this.onFaq = (e) => this.faqToggle(e);
+    document.addEventListener('click', this.onFaq, true);
+    this.onScroll = (e) => { this.trackScroll(e); this.scrollDepth(); if (!this.praf) this.praf = requestAnimationFrame(() => { this.praf = 0; this.parallax(); }); };
+    window.addEventListener('scroll', this.onScroll, { passive: true, capture: true });
+    window.addEventListener('resize', this.onScroll);
+    this.parallax();
+    this.watchMetrics();
+    this.mx = 0; this.mdir = 1; this.boost = 0; this.lastSt = null;
+    let last = 0;
+    const loop = (ts) => {
+      const dt = last ? Math.min(0.05, (ts - last) / 1000) : 0;
+      last = ts;
+      const tr = this.trackEl;
+      if (tr && !this.state.mqPaused && !this.reduced()) {
+        const w = tr.scrollWidth / 2;
+        this.mx -= this.mdir * (70 + Math.min(this.boost, 1500) * 0.4) * dt;
+        if (this.mx <= -w) this.mx += w;
+        if (this.mx > 0) this.mx -= w;
+        tr.style.transform = 'translate3d(' + this.mx.toFixed(1) + 'px,0,0)';
+      }
+      this.boost *= 0.9;
+      this.mqRaf = requestAnimationFrame(loop);
+    };
+    this.mqRaf = requestAnimationFrame(loop);
+  }
+  trackScroll(e) {
+    const t = e && e.target;
+    const st = t && t.nodeType === 1 ? t.scrollTop : (window.scrollY || 0);
+    if (this.lastSt != null) {
+      const d = st - this.lastSt;
+      if (d < 0) this.mdir = -1; else if (d > 0) this.mdir = 1;
+      this.boost += Math.abs(d) * 6;
+    }
+    this.lastSt = st;
+  }
+  parallax() {
+    const vh = window.innerHeight || 900, red = this.reduced();
+    [this.about, this.tickets].forEach((root) => {
+      if (!root) return;
+      root.querySelectorAll('[data-parallax]').forEach((el) => {
+        if (red) { el.style.transform = ''; return; }
+        const s = parseFloat(el.getAttribute('data-parallax')) || 0;
+        const r = el.parentElement.getBoundingClientRect();
+        el.style.transform = 'translate3d(0,' + ((r.top + r.height / 2 - vh / 2) * s).toFixed(1) + 'px,0)';
+      });
+      root.querySelectorAll('[data-reveal]').forEach((el) => {
+        if (red) { el.style.transform = ''; el.style.borderRadius = ''; return; }
+        const r = el.parentElement.getBoundingClientRect();
+        const p = Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.7)));
+        const rad = Math.round((1 - p) * 120);
+        el.style.transform = p >= 1 ? '' : 'scale(' + (0.9 + 0.1 * p).toFixed(4) + ')';
+        el.style.borderRadius = rad ? rad + 'px ' + rad + 'px 0 0' : '';
+      });
+    });
+  }
+  watchMetrics() {
+    const el = this.metricsEl;
+    if (!el || this.io || typeof IntersectionObserver === 'undefined' || this.reduced()) return;
+    if (el.getBoundingClientRect().top < (window.innerHeight || 900)) return;
+    this.setState({ cu: 0 });
+    this.io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      this.io.disconnect();
+      if (this.reduced()) return this.setState({ cu: 1 });
+      let t0 = 0;
+      const step = (ts) => {
+        if (!t0) t0 = ts;
+        const t = Math.min(1, (ts - t0) / 1600);
+        this.setState({ cu: 1 - Math.pow(1 - t, 3) });
+        if (t < 1) this.cuRaf = requestAnimationFrame(step);
+      };
+      this.cuRaf = requestAnimationFrame(step);
+    }, { threshold: 0.4 });
+    this.io.observe(el);
+  }
+  componentDidUpdate(prev) {
+    if (prev.fase !== this.props.fase) this.start();
+  }
+  componentWillUnmount() {
+    if (this.onFaq) document.removeEventListener('click', this.onFaq, true);
+    clearInterval(this.tick);
+    this.stop();
+    if (this.mq && this.mq.removeEventListener) this.mq.removeEventListener('change', this.onMq);
+    window.removeEventListener('scroll', this.onScroll, { capture: true });
+    window.removeEventListener('resize', this.onScroll);
+    if (this.io) this.io.disconnect();
+    if (this.tixIo) this.tixIo.disconnect();
+    if (this.cuRaf) cancelAnimationFrame(this.cuRaf);
+    if (this.mqRaf) cancelAnimationFrame(this.mqRaf);
+  }
+  stop() {
+    this.timers.forEach(clearTimeout);
+    this.timers = [];
+    if (this.raf) cancelAnimationFrame(this.raf);
+    this.raf = 0;
+  }
+  start() {
+    this.stop();
+    const fase = this.props.fase ?? 'sequência';
+    if (fase === 'contador') return this.setState({ phase: 'count', n: 10 });
+    if (fase === 'logo') return this.setState({ phase: 'logo', n: 10 });
+    if (fase === 'oferta' || this.reduced()) return this.setState({ phase: 'info', n: 10 });
+    this.setState({ phase: 'count', n: 1 });
+    const dur = 6500, delay = 600;
+    const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    let t0 = 0;
+    const step = (ts) => {
+      if (!t0) t0 = ts;
+      const t = Math.min(1, Math.max(0, (ts - t0 - delay) / dur));
+      const n = Math.min(10, Math.max(1, Math.floor(1 + 9 * ease(t) + 0.0001)));
+      if (n !== this.state.n) this.setState({ n });
+      if (t < 1) { this.raf = requestAnimationFrame(step); return; }
+      this.raf = 0;
+      this.timers.push(setTimeout(() => this.setState({ phase: 'logo' }), 2200));
+      this.timers.push(setTimeout(() => this.setState({ phase: 'info' }), 7400));
+    };
+    this.raf = requestAnimationFrame(step);
+  }
+  syncVideo() {
+    const v = this.video;
+    if (!v) return;
+    if (this.reduced() || this.state.paused) { v.pause(); if (this.reduced()) this.setState({ paused: true }); }
+    else v.play().catch(() => this.setState({ paused: true }));
+  }
+  // ---- Configuração de rastreamento (preencher antes de subir) ----
+  // META_PIXEL_ID: ID numérico do pixel da Meta. Vazio = só registra no dataLayer.
+  // CHECKOUT_URL: link da bilheteria. Vazio = botões levam para #ingressos.
+  // Links de compra no Sympla, um por grupo de ingresso. 'padrao' vale para os grupos sem link próprio.
+  // Chaves: vip-evento, vip-standard, vip-premium, vip-full, smart-evento, smart-standard, smart-premium, smart-full.
+  sympla() {
+    return {
+      colab: '', // link do Sympla para colaboradores Be.St
+      padrao: 'https://www.sympla.com.br/evento/smart-summit-2027/3645571?token=cc80bea0b56ec03a7e0e392dbab0215a',
+    };
+  }
+  // ---- Dados e formulários ----
+  // No canvas, estes métodos não acessam a rede. No site publicado, o arquivo site.js os substitui
+  // para ler palestrantes, programação e patrocinadores do Supabase e gravar os formulários lá.
+  remoteMode() { return 'preview'; }
+  loadRemote() { return Promise.resolve(null); }
+  sendForm(kind, data) { return new Promise((res) => setTimeout(() => res({ ok: true }), 600)); }
+  // Guarda UTMs e IDs de clique (Meta/Google) da primeira visita para repassar ao Sympla mesmo depois de navegar no site.
+  attrKeys() { return ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'fbclid', 'gclid', 'gbraid', 'wbraid', 'ttclid']; }
+  saveAttribution() {
+    try {
+      const q = new URLSearchParams(window.location.search), got = {};
+      this.attrKeys().forEach((k) => { if (q.get(k)) got[k] = q.get(k); });
+      if (Object.keys(got).length) window.localStorage.setItem('ss_attr', JSON.stringify(Object.assign(got, { ts: Date.now() })));
+    } catch (e) {}
+  }
+  attribution() {
+    const out = {};
+    try {
+      const s = JSON.parse(window.localStorage.getItem('ss_attr') || 'null');
+      if (s && Date.now() - (s.ts || 0) < 90 * 864e5) this.attrKeys().forEach((k) => { if (s[k]) out[k] = s[k]; });
+    } catch (e) {}
+    try { const q = new URLSearchParams(window.location.search); this.attrKeys().forEach((k) => { if (q.get(k)) out[k] = q.get(k); }); } catch (e) {}
+    return out;
+  }
+  slideIn(el) {
+    if (!el || !el.animate || this.reduced()) return;
+    el.animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 480, easing: 'cubic-bezier(.16,1,.3,1)' });
+  }
+  faqToggle(e) {
+    const sum = e.target && e.target.closest && e.target.closest('.faq > summary');
+    if (!sum || this.reduced()) return;
+    const det = sum.parentElement, body = det.querySelector(':scope > :not(summary)');
+    if (!body || !body.animate) return;
+    e.preventDefault();
+    if (det.__anim) det.__anim.cancel();
+    if (det.open) {
+      const h = body.offsetHeight;
+      const a = det.__anim = body.animate([{ height: h + 'px', opacity: 1 }, { height: '0px', opacity: 0 }], { duration: 380, easing: 'cubic-bezier(.65,0,.35,1)' });
+      body.style.overflow = 'hidden';
+      a.onfinish = () => { det.open = false; body.style.overflow = ''; det.__anim = null; };
+    } else {
+      det.open = true;
+      const h = body.offsetHeight;
+      body.style.overflow = 'hidden';
+      const a = det.__anim = body.animate([{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }], { duration: 460, easing: 'cubic-bezier(.16,1,.3,1)' });
+      a.onfinish = () => { body.style.overflow = ''; det.__anim = null; };
+    }
+  }
+  cfg() {
+    return { variant: 'A', pixelId: '', checkoutUrl: '' };
+  }
+  initPixel() {
+    const { pixelId, variant } = this.cfg();
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'ab_view', ab_variant: variant, page: 'home' });
+    if (!/^\d{8,20}$/.test(pixelId) || typeof document === 'undefined') return;
+    if (!window.fbq) {
+      const n = window.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!window._fbq) window._fbq = n;
+      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+      const s = document.createElement('script'); s.async = true; s.src = 'https://connect.facebook.net/en_US/fbevents.js';
+      document.head.appendChild(s);
+      window.fbq('init', pixelId);
+    }
+    window.fbq('track', 'PageView');
+    this.track('ABVariantView', {}, true);
+  }
+  track(name, params, custom) {
+    const { variant } = this.cfg();
+    const p = Object.assign({ ab_variant: variant, page: 'home' }, params || {});
+    const eventID = name + '.' + Date.now() + '.' + Math.random().toString(36).slice(2, 8);
+    try { if (window.fbq) window.fbq(custom ? 'trackCustom' : 'track', name, p, { eventID }); } catch (e) {}
+    (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: 'meta_' + name, event_id: eventID }, p));
+  }
+  scrollDepth() {
+    const el = document.scrollingElement || document.documentElement;
+    const max = Math.max(1, el.scrollHeight - (window.innerHeight || 800));
+    const pct = (window.scrollY || el.scrollTop || 0) / max;
+    this.depth = this.depth || {};
+    [50, 90].forEach((d) => { if (pct * 100 >= d && !this.depth[d]) { this.depth[d] = true; this.track('ScrollDepth', { percent: d }, true); } });
+  }
+  watchTickets(el) {
+    if (!el || this.tixIo || typeof IntersectionObserver === 'undefined') return;
+    this.tixIo = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      this.tixIo.disconnect();
+      this.track('ViewContent', { content_name: 'Ingressos', content_category: 'tickets', currency: 'BRL', value: 139 });
+    }, { threshold: 0.3 });
+    this.tixIo.observe(el);
+  }
+  buyHref(sku) {
+    const { variant } = this.cfg();
+    const S = this.sympla();
+    const checkoutUrl = S[sku] || S.padrao || this.cfg().checkoutUrl;
+    if (!checkoutUrl) return '#ingressos';
+    try {
+      const u = new URL(checkoutUrl);
+      const A = this.attribution();
+      Object.keys(A).forEach((k) => u.searchParams.set(k, A[k]));
+      if (!u.searchParams.get('utm_source')) { u.searchParams.set('utm_source', 'site'); u.searchParams.set('utm_medium', 'referral'); }
+      if (!u.searchParams.get('utm_content')) u.searchParams.set('utm_content', 'site-' + variant + '-' + sku);
+      return u.toString();
+    } catch (e) { return checkoutUrl; }
+  }
+  dataVals() {
+    const live = this.remoteMode() === 'live';
+    const demo = !live && (this.props.dadosPreview ?? 'exemplo') === 'exemplo';
+    const R = this.state.remote || (demo || live ? null : { palestrantes: [], programacao: [], patrocinadores: [] });
+    // Palestrantes
+    const spk = R ? (R.palestrantes || []) : demo ? Array.from({ length: 8 }, () => ({ nome: '[NOME DO PALESTRANTE]', cargo: '[Cargo]', empresa: '[Empresa]' })) : [];
+    const speakers = spk.map((p) => {
+      const nome = p.nome || '', foto = p.foto_url || '';
+      const ini = nome.startsWith('[') ? '' : nome.replace(/\[|\]/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+      return { nome, sub: [p.cargo, p.empresa].filter(Boolean).join(' · '), foto, hasFoto: !!foto, noFoto: !foto, ini, alt: 'Foto de ' + nome };
+    });
+    // Programação
+    const prog = R ? (R.programacao || []) : demo ? [
+      ['2027-03-04', '09:00', 'Abertura oficial', 'Plenária'], ['2027-03-04', '10:00', '[TÍTULO DO PAINEL]', 'Plenária'], ['2027-03-04', '11:30', '[TÍTULO DA PALESTRA]', 'Palco 2'],
+      ['2027-03-04', '14:00', '[TÍTULO DO PAINEL]', 'Plenária'], ['2027-03-04', '16:00', '[TÍTULO DA PALESTRA]', 'Palco 2'], ['2027-03-05', '09:00', '[TÍTULO DO PAINEL]', 'Plenária'],
+      ['2027-03-05', '18:00', 'Show de encerramento', 'Arena']].map(([dia, hora_inicio, titulo, palco]) => ({ dia, hora_inicio, titulo, palco, palestrantes: titulo.startsWith('[') ? '[Palestrantes]' : '' })) : [];
+    const days = [...new Set(prog.map((p) => p.dia).filter(Boolean))].sort();
+    const dayIdx = Math.min(this.state.progDay || 0, Math.max(0, days.length - 1));
+    const WD = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
+    const hm = (t) => (t || '').slice(0, 5);
+    const progItems = prog.filter((p) => p.dia === days[dayIdx]).sort((a, b) => (a.hora_inicio || '').localeCompare(b.hora_inicio || '') || (a.ordem || 0) - (b.ordem || 0)).map((p) => {
+      const pal = Array.isArray(p.palestrantes) ? p.palestrantes.join(', ') : (p.palestrantes || '');
+      return { hora: hm(p.hora_inicio) + (p.hora_fim ? '–' + hm(p.hora_fim) : ''), titulo: p.titulo || '', descricao: p.descricao || '', hasDesc: !!p.descricao,
+        palestrantes: pal, hasPal: !!pal, palco: p.palco || 'Plenária', trilha: p.trilha || '', hasTrilha: !!p.trilha };
+    });
+    const n = Math.max(1, days.length);
+    // Patrocinadores
+    const TIERS = [['MASTER', 2, '420px', 160, '1.375rem'], ['PRIME', 4, '260px', 120, '1.25rem'], ['SMART PRO', 10, '210px', 100, '1.125rem'], ['SMART', 12, '175px', 88, '1.0625rem'], ['APOIO', 14, '150px', 76, '1rem'], ['BASIC PRO', 24, '130px', 68, '0.9375rem'], ['BASIC', 34, '104px', 60, '0.9375rem']];
+    const norm = (t) => (t || '').toString().trim().toUpperCase().replace(/[_-]+/g, ' ');
+    const sp = R ? (R.patrocinadores || []) : null;
+    // Com dados reais, as cotas seguem o cadastro (nome e ordem da cota); o tamanho do logo vem da tabela acima ou do padrão APOIO.
+    const SIZE = Object.fromEntries(TIERS.map((t) => [t[0], t]));
+    const liveTiers = sp ? [...new Map(sp.slice().sort((a, b) => (a.cota_ordem ?? 99) - (b.cota_ordem ?? 99)).map((x) => [norm(x.cota), x.cota])).entries()]
+      .map(([key, label]) => [key, label, SIZE[key] || SIZE.APOIO]) : null;
+    const sponsorTiers = (liveTiers || TIERS.map((t) => [t[0], t[0], t])).map(([key, label, [, count, min, h, labelSize]]) => {
+      const name = String(label).toUpperCase();
+      const list = sp ? sp.filter((x) => norm(x.cota) === key) : demo ? Array.from({ length: count }, () => null) : [];
+      return { name, min, labelSize, gap: h > 90 ? '16px' : '12px', has: list.length > 0,
+        logos: list.map((x) => ({ h: h + 'px', fs: (h > 100 ? 15 : 12) + 'px', nome: x ? x.nome : '', label: x ? x.nome : 'LOGO', color: x ? '#000049' : 'rgba(0,0,73,.38)',
+          img: x && x.logo_url ? x.logo_url : '', hasImg: !!(x && x.logo_url), noImg: !(x && x.logo_url), url: x && x.site_url ? x.site_url : '', hasLink: !!(x && x.site_url), noLink: !(x && x.site_url) })) };
+    }).filter((t) => t.has);
+    return {
+      speakers, showSpeakers: speakers.length > 0 && (this.props.palestrantes ?? 'ocultar') === 'mostrar', spkNote: demo ? 'Prévia: os nomes chegam do Supabase no site publicado.' : 'Novos nomes são anunciados ao longo da pré-venda.',
+      progDays: days.map((d, i) => { const dt = new Date(d + 'T12:00:00-03:00'); return { label: 'Dia ' + (i + 1) + ' · ' + String(dt.getDate()).padStart(2, '0') + '/' + String(dt.getMonth() + 1).padStart(2, '0') + ' · ' + WD[dt.getDay()],
+        on: i === dayIdx, pick: () => { if (i !== dayIdx) { this.setState({ progDay: i }); this.slideIn(this.progList); } } }; }),
+      dayPillW: 'calc((100% - 8px - ' + (n - 1) * 4 + 'px) / ' + n + ')', dayPos: 'calc(' + dayIdx + ' * (100% + 4px))',
+      progItems, showProg: progItems.length > 0 && (this.props.programacao ?? 'ocultar') === 'mostrar', setProgList: (el) => { this.progList = el || null; },
+      sponsorTiers, sponsorsEmpty: !!sp && sponsorTiers.length === 0,
+    };
+  }
+  renderVals() {
+    const ctE = this.state.ctErr || {};
+    const ctErr = { nome: ctE.nome || '', email: ctE.email || '', empresa: ctE.empresa || '', mensagem: ctE.mensagem || '',
+      nomeOn: !!ctE.nome, emailOn: !!ctE.email, empresaOn: !!ctE.empresa, mensagemOn: !!ctE.mensagem, form: ctE.form || '', formOn: !!ctE.form };
+    const contactVals = {
+      contactOpen: this.state.contactOpen, ctSent: this.state.ctSent, ctSendingAttr: this.state.ctSending ? true : null, ctSendLabel: this.state.ctSending ? 'Enviando…' : 'Enviar mensagem', ctForm: !this.state.ctSent, ctErr, ctName: this.state.ctName,
+      openContact: (e) => { this.ctTrigger = e && e.currentTarget; this.setState({ contactOpen: true, ctSent: false, ctErr: {} }); document.documentElement.style.overflow = 'hidden'; },
+      closeContact: () => { this.setState({ contactOpen: false }); document.documentElement.style.overflow = ''; const t = this.ctTrigger; if (t && t.focus) setTimeout(() => t.focus(), 0); },
+      setContactPanel: (el) => { if (el && el !== this.ctPanel) { this.ctPanel = el; setTimeout(() => { const f = el.querySelector('input,textarea,button'); if (f) f.focus(); }, 30); } if (!el) this.ctPanel = null; },
+      contactKey: (e) => {
+        if (e.key === 'Escape') { e.preventDefault(); contactVals.closeContact(); return; }
+        if (e.key !== 'Tab' || !this.ctPanel) return;
+        const nodes = [...this.ctPanel.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),textarea')];
+        if (!nodes.length) return;
+        const first = nodes[0], last = nodes[nodes.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      },
+      submitContact: (e) => {
+        e.preventDefault();
+        const f = e.currentTarget, v = (n) => ((f.elements[n] && f.elements[n].value) || '').trim();
+        const err = {};
+        if (!v('nome')) err.nome = 'Informe seu nome.';
+        if (!v('email')) err.email = 'Informe seu e-mail.';
+        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))) err.email = 'Digite um e-mail válido, como nome@empresa.com.';
+        if (!v('empresa')) err.empresa = 'Informe sua empresa.';
+        if (!v('mensagem')) err.mensagem = 'Escreva sua mensagem.';
+        if (Object.keys(err).length) {
+          this.setState({ ctErr: err });
+          const k = ['nome', 'email', 'empresa', 'mensagem'].find((n) => err[n]);
+          setTimeout(() => { const el = f.elements[k]; if (el) el.focus(); }, 0);
+          return;
+        }
+        if (this.state.ctSending) return;
+        const data = { nome: v('nome'), email: v('email'), empresa: v('empresa'), mensagem: v('mensagem') };
+        this.setState({ ctSending: true, ctErr: {} });
+        this.sendForm('contato', data).then((r) => {
+          if (!r || !r.ok) throw new Error((r && r.error) || 'falha');
+          this.setState({ ctSending: false, ctSent: true, ctName: data.nome.split(' ')[0] });
+          this.track('Lead', { content_name: 'Contato rodapé', content_category: 'contato' });
+        }).catch(() => this.setState({ ctSending: false, ctErr: { form: 'Não foi possível enviar agora. Tente de novo ou escreva para contato@smartsummit.com.br.' } }));
+      },
+    };
+    const price = 739, nextPrice = 919, left = 18, total = 30;
+    const brl = (v) => 'R$ ' + v.toLocaleString('pt-BR');
+    const pad = (v) => String(v).padStart(2, '0');
+    const ms = Math.max(0, new Date('2027-01-14T00:00:00-03:00').getTime() - this.state.now);
+    const sec = Math.floor(ms / 1000);
+    const d = Math.floor(sec / 86400), h = Math.floor((sec % 86400) / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    const raw = [[d, 'dias'], [h, 'horas'], [m, 'min'], [s, 'seg']];
+    const { phase, n, menuOpen, paused, cu } = this.state;
+    const fmt = (v) => Math.round(v * cu).toLocaleString('pt-BR');
+    const icons = ['/_blob/8064ad79f3164244b5aca741d13bf977', '/_blob/39989276b074b05766d7b1677cc97fe8', '/_blob/66fe0da192041e25301225affa19095f'];
+    const words = ['Investimentos', 'Negócios', 'Oportunidades', 'Rio de Janeiro', '10 anos'];
+    const row = words.map((t, i) => ({ text: t, accent: i % 2 === 1, plain: i % 2 === 0, icon: icons[i % 3] }));
+    const mqPaused = this.state.mqPaused;
+    const TERR = [
+      { id: 'investimentos', n: '01', title: 'Investimentos', color: '#0081e4', icon: 'M3 7a5 2 0 1 0 10 0a5 2 0 1 0 -10 0M3 7v4c0 1.1 2.2 2 5 2s5-.9 5-2V7M3 11v4c0 1.1 2.2 2 5 2s5-.9 5-2v-4M3 15v3c0 1.1 2.2 2 5 2s5-.9 5-2v-3M13 9a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M17 7.5v3M15.8 8.3h1.9a.8.8 0 0 1 0 1.5h-1.4', p1: 'Mercados, tendências e estratégias para impulsionar o crescimento e criar oportunidades para pessoas e negócios.', p2: 'Cenários econômicos, gestão de patrimônio e os movimentos que orientam decisões de investimento, com visão prática para investidores, assessores e empresas.' },
+      { id: 'empreendedorismo', n: '02', title: 'Empreendedorismo e Negócios', color: '#eed108', icon: 'M4.5 7h15a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-10A1.5 1.5 0 0 1 4.5 7zM9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18M11 12v2h2v-2', p1: 'Novos mercados, parcerias e modelos de negócio para transformar ideias em oportunidades.', p2: 'Estratégias de quem constrói empresas, da primeira ideia à expansão: gestão, crescimento, captação e as conexões que aceleram negócios de todos os tamanhos.' },
+      { id: 'marketing', n: '03', title: 'Marketing e Varejo', color: '#df32d6', icon: 'M4 4h16l1 5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 11v9h14v-9M9 20v-5h6v5', p1: 'Marcas, conteúdo, comportamento e influência em um mercado cada vez mais digital e conectado.', p2: 'Como as marcas conquistam atenção e geram vendas: experiência do cliente, criadores de conteúdo, dados e os novos caminhos do varejo físico e digital.' },
+      { id: 'educacao', n: '04', title: 'Educação e Performance', color: '#2b9d9d', icon: 'M2 9l10-5 10 5-10 5zM6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6', p1: 'Pessoas, competências e novas perspectivas para liderar transformações e preparar o futuro.', p2: 'Liderança, alta performance e aprendizado contínuo: as habilidades que fazem diferença em carreiras e times que querem crescer com consistência.' },
+      { id: 'ia', n: '05', title: 'IA + Inovação', color: '#4b337b', icon: 'M10 3l1.8 5.2L17 10l-5.2 1.8L10 17l-1.8-5.2L3 10l5.2-1.8zM18 14l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9z', p1: 'Tecnologias, soluções e ideias que estão redefinindo mercados, negócios e a sociedade.', p2: 'Inteligência artificial na prática, transformação digital e as ferramentas que já mudam a forma de trabalhar, vender e decidir, com olhar para o que vem a seguir.' },
+    ];
+    const INFO = {
+      investimentos: { stat: 'R$ 2', unit: 'trilhões', desc: 'é a projeção de investimentos em tecnologia no Brasil entre 2026 e 2029.', q: 'Onde estarão as próximas grandes', qHi: 'oportunidades?' },
+      empreendedorismo: { stat: '74%', unit: '', desc: 'dos empreendedores nascentes consideram a IA uma prioridade digital.', q: 'Seu negócio está pronto para crescer', qHi: 'e competir?' },
+      marketing: { stat: '68%', unit: '', desc: 'dos executivos globais do varejo esperam implementar IA agêntica em áreas estratégicas nos próximos 12 a 24 meses.', q: 'Como conquistar um consumidor que não', qHi: 'compra como antes?' },
+      educacao: { stat: '79,1%', unit: '', desc: 'dos empreendedores pesquisados pretendem investir em capacitação.', q: 'As suas habilidades estão acompanhando', qHi: 'o mercado?' },
+      ia: { stat: '95%', unit: '', desc: 'das empresas brasileiras pesquisadas já utilizam inteligência artificial.', q: 'Você está usando IA para fazer mais — ou para transformar', qHi: 'resultados?' },
+    };
+    const { terrHover, terrSel, terrColors, tixMode, tixLine } = this.state;
+    const brl2 = (v) => 'R$ ' + v.toLocaleString('pt-BR');
+    const PRICES = {
+      vip: { name: 'Summit VIP', desc: 'Área VIP no evento · Open Bar & Food · feira e plenária', pre: [739, 799, 969, 1039], l1: [919, 999, 1199, 1269], base: [739, 919, 1209, 1399],
+        incl: ['2 dias de evento', 'Área VIP do evento', 'Open Bar & Food na Área VIP', 'Feira de negócios', 'Plenária'] },
+      smart: { name: 'Smart Pass', desc: 'Feira e plenária nos dois dias de evento', pre: [139, 199, 369, 439], l1: [189, 259, 469, 539], base: [139, 189, 259, 399],
+        incl: ['2 dias de evento', 'Feira de negócios', 'Plenária'] },
+    };
+    const L = PRICES[tixLine], group = tixMode === 'group', colab = false, indiv = !group && !colab;
+    const TIERS = [['', 'Somente evento', null], [' Standard', '+ Pista no show', 'Pista no show'], [' Premium', '+ Pista Premium no show', 'Pista Premium no show'], [' Full', '+ Área VIP no show', 'Área VIP no show']];
+    const on = (a) => ({ bg: a ? '#40c1ac' : 'transparent', fg: '#000049' });
+    const LOTES = [['Pré-venda', '06/01 a 13/01/2027', 'Preço atual'], ['Lote 1', '14/01 a 25/01/2027', 'Próximo'], ['Lote 2', '26/01 a 15/02/2027', ''], ['Lote 3 final', '16/02 a 05/03/2027', 'Últimos dias']];
+    const openId = terrHover || terrSel;
+    const selT = TERR.find((t) => t.id === terrSel) || TERR[0];
+    const dataVals = this.dataVals();
+    return {
+      ...contactVals,
+      terrs: TERR.map((t, i) => {
+        const span = [7, 5, 4, 5, 3][i];
+        const D = INFO[t.id];
+        return { ...t, ...D, span, hasUnit: !!D.unit, titleSize: span >= 5 ? '1.375rem' : '1.125rem', statSize: span >= 5 ? 'clamp(3.5rem, 2rem + 3vw, 5rem)' : 'clamp(3rem, 2rem + 2.4vw, 4rem)', delay: ((i + 1) * 0.7) + 's' };
+      }),
+      terrLeave: () => this.setState({ terrHover: null }),
+      terrBlob: terrColors ? selT.color : '#40c1ac',
+      terrRadar: (this.props.fundoTerritorios ?? 'radar') === 'radar',
+      setVideo2: (el) => { if (el && el !== this.video2) { this.video2 = el; el.muted = true; el.loop = true; el.playsInline = true; if (this.reduced()) { el.pause(); if (!this.state.v2Paused) this.setState({ v2Paused: true }); } else el.play().catch(() => this.setState({ v2Paused: true })); } },
+      v2Paused: !!this.state.v2Paused, v2Label: this.state.v2Paused ? 'Reproduzir vídeo' : 'Pausar vídeo',
+      toggleVideo2: () => { const v = this.video2; if (!v) return; if (v.paused) v.play().then(() => this.setState({ v2Paused: false })).catch(() => {}); else { v.pause(); this.setState({ v2Paused: true }); } },
+      ...dataVals,
+      setTickets: (el) => { if (el && el !== this.tickets) { this.tickets = el; this.parallax(); this.watchTickets(el); } },
+      ctaClick: (e) => { const loc = e && e.currentTarget && e.currentTarget.getAttribute('data-loc'); this.track('CTAClick', { location: loc || 'cta' }, true); },
+      isIndiv: indiv, isGroup: group, isVip: tixLine === 'vip', isSmart: tixLine === 'smart',
+      indivBg: on(indiv).bg, indivFg: on(indiv).fg, groupBg: on(group).bg, groupFg: on(group).fg,
+      vipBg: on(tixLine === 'vip').bg, vipFg: on(tixLine === 'vip').fg, smartBg: on(tixLine === 'smart').bg, smartFg: on(tixLine === 'smart').fg,
+      setIndiv: () => { if (tixMode !== 'indiv') { this.setState({ tixMode: 'indiv' }); this.slideIn(this.tixGrid); } },
+      setGroup: () => { if (tixMode !== 'group') { this.setState({ tixMode: 'group' }); this.slideIn(this.tixGrid); } },
+      setVip: () => { if (tixLine !== 'vip') { this.setState({ tixLine: 'vip' }); this.slideIn(this.tixGrid); } },
+      setSmart: () => { if (tixLine !== 'smart') { this.setState({ tixLine: 'smart' }); this.slideIn(this.tixGrid); } },
+      setTixGrid: (el) => { this.tixGrid = el || null; },
+      tipoPos: group ? 'calc(100% + 4px)' : '0px', linhaPos: tixLine === 'smart' ? 'calc(100% + 4px)' : '0px',
+      lineDesc: L.desc, lineName: L.name,
+      tiers: TIERS.map(([suf, sub, show], i) => {
+        const f = i === 3;
+        const sku = tixLine + '-' + ['evento', 'standard', 'premium', 'full'][i];
+        const tname = L.name + suf, value = L.pre[i];
+        return { name: tname, sub, featured: f, indiv, group, colab,
+          href: group ? '#ingressos' : colab ? (this.sympla().colab ? this.buyHref('colab') : '#ingressos') : this.buyHref(sku),
+          target: group || (colab && !this.sympla().colab) ? '_self' : '_blank',
+          wa: 'https://wa.me/?text=' + encodeURIComponent('Bora pro Smart Summit 2027? ' + tname + ' por ' + brl2(value) + ' na pré-venda: ' + this.buyHref(sku)),
+          shareWa: () => this.track('Share', { method: 'whatsapp', content_ids: [sku] }, true),
+          copyLabel: this.state.copied === sku ? 'Link copiado' : 'Copiar link',
+          copy: () => { const url = this.buyHref(sku); const done = () => { this.setState({ copied: sku }); clearTimeout(this.copyT); this.copyT = setTimeout(() => this.setState({ copied: null }), 2200); };
+            if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, () => { window.prompt('Copie o link:', url); }); else window.prompt('Copie o link:', url);
+            this.track('Share', { method: 'copy_link', content_ids: [sku] }, true); },
+          buy: () => (group ? this.track('GroupQuote', { content_name: tname, content_ids: [sku] }, true)
+            : colab ? this.track('InitiateCheckout', { content_name: tname + ' · Colaborador Be.St', content_ids: ['colab-' + sku], content_type: 'product', currency: 'BRL', num_items: 1 })
+            : this.track('InitiateCheckout', { content_name: tname, content_ids: [sku], content_type: 'product', value, currency: 'BRL', num_items: 1 })),
+          price: brl2(L.pre[i]), next: brl2(L.l1[i]),
+          features: show ? ['Tudo do ' + L.name, show] : L.incl,
+          bg: f ? '#000049' : '#ffffff', fg: f ? '#ffffff' : '#000049', border: f ? 'rgba(255,255,255,.16)' : 'rgba(0,0,73,.14)',
+          muted: f ? 'rgba(255,255,255,.75)' : 'rgba(0,0,73,.72)', accent: f ? '#40c1ac' : '#4e008e', check: f ? '#40c1ac' : '#4e008e',
+          btnBg: '#40c1ac', btnFg: '#000049', cta: group ? 'Solicitar proposta' : 'Garantir ingresso' };
+      }),
+      lotes: LOTES.map(([name, dates, status], i) => ({ name, dates, status: status || '\u00a0', price: 'a partir de ' + brl2(L.base[i]),
+        bg: i === 0 ? '#000049' : '#ffffff', fg: i === 0 ? '#ffffff' : '#000049', bar: i === 0 ? '#40c1ac' : 'rgba(0,0,73,.14)', tag: i === 0 ? '#40c1ac' : '#4e008e' })),
+      terrBrilhos: (this.props.fundoTerritorios ?? 'radar') === 'brilhos',
+      terrColors, toggleTerrColors: () => this.setState({ terrColors: !terrColors }),
+      marquee: row.concat(row),
+      setTrack: (el) => { if (el) this.trackEl = el; },
+      mqPaused, mqLabel: mqPaused ? 'Retomar faixa' : 'Pausar faixa',
+      showMqBtn: !this.reduced(),
+      toggleMarquee: () => this.setState({ mqPaused: !mqPaused }),
+      metrics: [
+        { value: '+' + fmt(9936), label: 'Participantes' },
+        { value: '+' + fmt(300), label: 'Palestras' },
+        { value: '+' + fmt(85), label: 'Parceiros' },
+        { value: fmt(5500) + 'm²', label: 'de estrutura' },
+      ],
+      setAbout: (el) => { if (el && el !== this.about) { this.about = el; this.parallax(); } },
+      setMetrics: (el) => { if (el && el !== this.metricsEl) { this.metricsEl = el; this.watchMetrics(); } },
+      isCount: phase === 'count', isLogo: phase === 'logo', isInfo: phase === 'info', notInfo: phase !== 'info',
+      n, anosLabel: n === 1 ? 'ano' : 'anos', numColor: n === 10 ? '#40c1ac' : '#ffffff', trackScale: n / 10,
+      goInfo: () => { this.stop(); this.setState({ phase: 'info' }); },
+      left, total, soldCount: total - left, soldPct: ((total - left) / total * 100) + '%',
+      priceLabel: brl(price), nextPriceLabel: brl(nextPrice),
+      showUrgency: (() => { const mode = this.props.contadorUrgencia ?? 'automático (últimos 3 dias)'; if (mode === 'sempre visível') return true; if (mode === 'oculto') return false; return ms > 0 && ms <= 3 * 86400000; })(),
+      cells: raw.map(([v, l], k) => ({ v: pad(v), l, big: k >= 2, small: k < 2 })),
+      countdownLabel: 'Faltam ' + d + ' dias, ' + h + ' horas, ' + m + ' minutos e ' + s + ' segundos',
+      menuOpen, menuLabel: menuOpen ? 'Fechar menu' : 'Abrir menu',
+      burgerA: menuOpen ? 'M6 6l12 12' : 'M4 7h16', burgerB: menuOpen ? 'M6 18L18 6' : 'M4 17h16',
+      toggleMenu: () => this.setState({ menuOpen: !menuOpen }),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      setVideo: (el) => { if (el && el !== this.video) { this.video = el; el.muted = true; el.loop = true; el.playsInline = true; this.syncVideo(); } },
+      paused, videoLabel: paused ? 'Reproduzir vídeo' : 'Pausar vídeo',
+      toggleVideo: () => {
+        const v = this.video; if (!v) return;
+        if (v.paused) v.play().then(() => this.setState({ paused: false })).catch(() => {});
+        else { v.pause(); this.setState({ paused: true }); }
+      },
+    };
+  }
+}
+</script>
+</body>
+</html>
