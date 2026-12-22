@@ -9,6 +9,9 @@
 (function (root) {
   'use strict';
 
+  // Endereço cadastrado sem https:// (ex.: www.marca.com.br) viraria um link interno quebrado.
+  const absUrl = (u) => { const s = (u || '').trim(); return !s ? null : /^https?:\/\//i.test(s) ? s : 'https://' + s.replace(/^\/+/, ''); };
+
   async function loadSmartSystem(opts) {
     const base = opts.url.replace(/\/$/, '') + '/rest/v1/';
     const headers = { apikey: opts.key, Authorization: 'Bearer ' + opts.key };
@@ -31,6 +34,10 @@
 
     const nameOf = Object.fromEntries(speakers.map((s) => [s.id, s.name]));
     const catOf = Object.fromEntries(cats.map((c) => [c.id, c]));
+    // No site, BASIC vem logo abaixo de BASIC PRO (antes de Parceiro Estratégico e Media Partner), seja qual for a ordem no cadastro.
+    const catKey = (c) => (c.name || '').trim().toUpperCase().replace(/[\s_-]+/g, ' ');
+    const basicPro = cats.find((c) => catKey(c) === 'BASIC PRO');
+    const orderOf = (c) => (basicPro && catKey(c) === 'BASIC' ? basicPro.sort_order + 0.5 : c.sort_order);
 
     return {
       eventId: id,
@@ -49,9 +56,9 @@
       patrocinadores: sponsors.filter((s) => catOf[s.category_id]).map((s) => ({
         nome: s.company,
         cota: catOf[s.category_id].name,
-        cota_ordem: catOf[s.category_id].sort_order,
+        cota_ordem: orderOf(catOf[s.category_id]),
         logo_url: s.logo_url || null,
-        site_url: s.website || null,
+        site_url: absUrl(s.website),
       })),
     };
   }

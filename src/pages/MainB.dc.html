@@ -406,7 +406,7 @@ class Component extends DCLogic {
       const u = new URL(checkoutUrl);
       const A = this.attribution();
       Object.keys(A).forEach((k) => u.searchParams.set(k, A[k]));
-      if (!u.searchParams.get('utm_source')) { u.searchParams.set('utm_source', 'site'); u.searchParams.set('utm_medium', 'referral'); }
+      if (!u.searchParams.get('utm_source')) { u.searchParams.set('utm_source', 'SmartSummit2027'); u.searchParams.set('utm_medium', 'referral'); }
       if (!u.searchParams.get('utm_content')) u.searchParams.set('utm_content', 'site-' + variant + '-' + sku);
       return u.toString();
     } catch (e) { return checkoutUrl; }

@@ -357,7 +357,7 @@ O backoffice já avisa pelo sino. Para também receber um e-mail em contato@smar
    - as UTMs (`utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`);
    - os IDs de clique: `fbclid` (Meta) e `gclid`, `gbraid`, `wbraid` (Google).
 2. **Quando ela clica em comprar**, tudo isso vai junto no link do Sympla.
-   - Sem campanha, o link leva `utm_source=site` e `utm_content=site-A-vip-full` (versão + ingresso), para saber qual botão vendeu.
+   - Sem campanha, o link leva `utm_source=SmartSummit2027` e `utm_content=site-A-vip-full` (versão + ingresso), para saber qual botão vendeu.
 3. **No mesmo clique**, o site dispara `InitiateCheckout` (Pixel) e `begin_checkout` (GA4).
 4. **No Sympla**, o mesmo Pixel e o mesmo GA4 registram a compra e a ligam ao anúncio.
 

@@ -123,8 +123,8 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){.terr-box::before{animation:none}.terr-box,.terr-glow{transition:none}.terr-box:hover{transform:none}}
 /* território: carrossel 3D em órbita (desktop). O JS posiciona cada card via transform. */
 @media (min-width:1024px){
-  .terr-grid.is-orbit{display:block !important;position:relative;height:470px;margin:0 !important;padding:0 !important}
-  .terr-grid.is-orbit>.terr-box{position:absolute !important;left:50%;top:20px;width:min(470px,46%);height:410px;min-height:0 !important;grid-column:auto !important;cursor:pointer;will-change:transform,opacity;transition:border-color .4s !important;transform-origin:50% 50%}
+  .terr-grid.is-orbit{display:block !important;position:relative;height:550px;margin:0 !important;padding:0 !important}
+  .terr-grid.is-orbit>.terr-box{position:absolute !important;left:50%;top:100px;width:min(470px,46%);height:410px;min-height:0 !important;grid-column:auto !important;cursor:pointer;will-change:transform,opacity;transition:border-color .4s !important;transform-origin:50% 50%}
   .terr-grid.is-orbit>.terr-box:hover{transform:none}
   .terr-grid.is-orbit>.terr-box:not(.is-front){user-select:none}
   .terr-grid.is-orbit>.terr-box:not(.is-front)>*{pointer-events:none}
@@ -414,7 +414,7 @@ html{scroll-behavior:smooth}
           <p style="margin: 0; max-width: 42rem; font-size: 1.125rem; color: rgba(0,0,73,.78); letter-spacing: -0.04em">Palestras, feira de negócios e um dos ambientes de networking mais concorridos do setor — tudo pensado para gerar conhecimento, conexões e oportunidades reais. É por isso que vale colocar o Smart Summit na sua agenda.</p>
         </div>
         <div class="ab-3d" style="position: relative; width: 100%; max-width: 440px; justify-self: end">
-          <img data-parallax="-0.12" src="/_blob/4fbb552ad3683095680d1d7bc794a5c3" alt="Cubos 3D da marca com a assinatura de 10 anos" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 40px 50px rgba(0,0,40,.35))">
+          <img data-parallax="-0.12" src="/_blob/9a2cabbdebd998864585e4e3c56881bd" alt="Cubos 3D da marca com a assinatura de 10 anos" style="display: block; width: 100%; height: auto; filter: drop-shadow(0 40px 50px rgba(0,0,40,.35))">
         </div>
       </div>
 
@@ -848,7 +848,7 @@ html{scroll-behavior:smooth}
   </div>
   <footer aria-labelledby="rod-titulo" style="position: relative; overflow: hidden; background: #000049; color: #ffffff">
     <div aria-hidden="true" style="height: 6px; background: linear-gradient(90deg, #4e008e, #40c1ac)"></div>
-    <img src="/_blob/4fbb552ad3683095680d1d7bc794a5c3" alt="" aria-hidden="true" style="position: absolute; right: -80px; bottom: -120px; width: 520px; height: auto; opacity: .06; pointer-events: none">
+    <img src="/_blob/9a2cabbdebd998864585e4e3c56881bd" alt="" aria-hidden="true" style="position: absolute; right: -80px; bottom: -120px; width: 520px; height: auto; opacity: .06; pointer-events: none">
     <div class="m-foot" style="position: relative; max-width: 1280px; margin: 0 auto; padding: 88px 40px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 64px">
       <h2 id="rod-titulo" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Rodapé institucional</h2>
       <div class="rod-grid" style="display: grid; grid-template-columns: minmax(0,1.4fr) repeat(3, minmax(0,1fr)); gap: 48px">
@@ -959,7 +959,7 @@ html{scroll-behavior:smooth}
   </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"fase":{"editor":"enum","options":["sequência","contador","logo","oferta"],"default":"sequência","section":"Hero H5"},"palestrantes":{"editor":"enum","options":["ocultar","mostrar"],"default":"ocultar","label":"Seção Palestrantes","section":"Dados do Supabase"},"programacao":{"editor":"enum","options":["ocultar","mostrar"],"default":"ocultar","label":"Seção Programação","section":"Dados do Supabase"},"dadosPreview":{"editor":"enum","options":["exemplo","vazio"],"default":"exemplo","label":"Palestrantes, programação e patrocinadores (prévia)","section":"Dados do Supabase"},"contadorUrgencia":{"editor":"enum","options":["automático (últimos 3 dias)","sempre visível","oculto"],"default":"automático (últimos 3 dias)","section":"Hero H5"},"fundoTerritorios":{"editor":"enum","options":["radar","brilhos"],"default":"radar","section":"Territórios"},"$preview":{"width":1440,"height":11620}}'>
+<script type="text/x-dc" data-dc-script data-props='{"fase":{"editor":"enum","options":["sequência","contador","logo","oferta"],"default":"sequência","section":"Hero H5"},"palestrantes":{"editor":"enum","options":["ocultar","mostrar"],"default":"ocultar","label":"Seção Palestrantes","section":"Dados do Supabase"},"programacao":{"editor":"enum","options":["ocultar","mostrar"],"default":"ocultar","label":"Seção Programação","section":"Dados do Supabase"},"dadosPreview":{"editor":"enum","options":["exemplo","vazio"],"default":"exemplo","label":"Palestrantes, programação e patrocinadores (prévia)","section":"Dados do Supabase"},"contadorUrgencia":{"editor":"enum","options":["automático (últimos 3 dias)","sempre visível","oculto"],"default":"automático (últimos 3 dias)","section":"Hero H5"},"fundoTerritorios":{"editor":"enum","options":["nenhum","radar","brilhos"],"default":"nenhum","section":"Territórios"},"$preview":{"width":1440,"height":11620}}'>
 class Component extends DCLogic {
   constructor(props) {
     super(props);
@@ -1052,7 +1052,7 @@ class Component extends DCLogic {
       const getCards = () => Array.from(el.children).filter((c) => c.classList.contains('terr-box'));
       const render = () => {
         const w = el.clientWidth;
-        const rx = w * 0.38, rz = 1100;
+        const rx = w * 0.38, rz = 1100, tilt = 180;   // tilt: inclinação da órbita (px que o fundo sobe)
         cards.forEach((c, i) => {
           let a = i - pos;
           a = a - n * Math.round(a / n);               // [-n/2, n/2]
@@ -1061,7 +1061,7 @@ class Component extends DCLogic {
           const depth = (1 - co) / 2;                   // 0 frente → 1 fundo
           const x = s * rx, z = -(1 - co) * rz * 0.5;
           const sc = 1 - depth * 0.32;
-          c.style.transform = 'translateX(-50%) translate3d(' + x.toFixed(1) + 'px,' + (-depth * 26).toFixed(1) + 'px,0) perspective(1400px) translateZ(' + z.toFixed(1) + 'px) rotateY(' + (-s * 40).toFixed(1) + 'deg) scale(' + sc.toFixed(3) + ')';
+          c.style.transform = 'translateX(-50%) translate3d(' + x.toFixed(1) + 'px,' + (-depth * tilt).toFixed(1) + 'px,0) perspective(1400px) translateZ(' + z.toFixed(1) + 'px) rotateY(' + (-s * 40).toFixed(1) + 'deg) scale(' + sc.toFixed(3) + ')';
           c.style.zIndex = String(Math.round((co + 1) * 100));
           c.style.opacity = String((1 - depth * 0.5).toFixed(3));
           c.style.filter = 'brightness(' + (1 - depth * 0.45).toFixed(3) + ')';
@@ -1359,7 +1359,7 @@ class Component extends DCLogic {
       const u = new URL(checkoutUrl);
       const A = this.attribution();
       Object.keys(A).forEach((k) => u.searchParams.set(k, A[k]));
-      if (!u.searchParams.get('utm_source')) { u.searchParams.set('utm_source', 'site'); u.searchParams.set('utm_medium', 'referral'); }
+      if (!u.searchParams.get('utm_source')) { u.searchParams.set('utm_source', 'SmartSummit2027'); u.searchParams.set('utm_medium', 'referral'); }
       if (!u.searchParams.get('utm_content')) u.searchParams.set('utm_content', 'site-' + variant + '-' + sku);
       return u.toString();
     } catch (e) { return checkoutUrl; }
@@ -1391,7 +1391,7 @@ class Component extends DCLogic {
     });
     const n = Math.max(1, days.length);
     // Patrocinadores
-    const TIERS = [['MASTER', 2, '420px', 160, '1.375rem'], ['PRIME', 4, '260px', 120, '1.25rem'], ['SMART PRO', 10, '210px', 100, '1.125rem'], ['SMART', 12, '175px', 88, '1.0625rem'], ['APOIO', 14, '150px', 76, '1rem'], ['BASIC PRO', 24, '130px', 68, '0.9375rem'], ['BASIC', 34, '104px', 60, '0.9375rem']];
+    const TIERS = [['MASTER', 2, '420px', 160, '1.375rem'], ['PRIME', 4, '260px', 120, '1.25rem'], ['SMART PRO', 10, '210px', 100, '1.125rem'], ['SMART', 12, '175px', 88, '1.0625rem'], ['APOIO', 14, '150px', 76, '1rem'], ['BASIC PRO', 24, '150px', 76, '0.9375rem'], ['BASIC', 34, '150px', 76, '0.9375rem']];
     const norm = (t) => (t || '').toString().trim().toUpperCase().replace(/[_-]+/g, ' ');
     const sp = R ? (R.patrocinadores || []) : null;
     // Com dados reais, as cotas seguem o cadastro (nome e ordem da cota); o tamanho do logo vem da tabela acima ou do padrão APOIO.

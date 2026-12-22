@@ -73,6 +73,18 @@
     return out;
   }
 
+  // ---------- UTM nos links externos ----------
+  // Todo <a> que sai do site leva utm_source. Links internos ficam de fora: o UTM neles apagaria a campanha de origem do visitante.
+  // Um utm_source já presente (ex.: campanha repassada ao Sympla) é mantido.
+  const UTM = 'utm_source=SmartSummit2027';
+  function withUtm(href) {
+    const m = /^https?:\/\/([^/?#:]+)/i.exec(href);
+    if (!m || /(^|\.)smartsummit\.com\.br$/i.test(m[1]) || /[?&]utm_source=/i.test(href)) return href;
+    const i = href.indexOf('#');
+    const base = i < 0 ? href : href.slice(0, i), hash = i < 0 ? '' : href.slice(i);
+    return base + (base.indexOf('?') < 0 ? '?' : /[?&]$/.test(base) ? '' : '&') + UTM + hash;
+  }
+
   // ---------- render: template + escopo -> vnodes ----------
   function render(tpls, scope, keyPrefix, out) {
     for (const t of tpls) {
@@ -95,6 +107,7 @@
           }
           if (v == null || typeof v === 'function') continue;
           attrs[a.name] = typeof v === 'string' ? v : String(v);
+          if (t.tag === 'a' && a.name === 'href') attrs.href = withUtm(attrs.href);
         }
         const kids = [];
         render(t.kids, scope, key, kids);
@@ -216,7 +229,7 @@
     return comp;
   }
 
-  const api = { DCLogic, mount, readProps, compile, render };
+  const api = { DCLogic, mount, readProps, compile, render, withUtm };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.DCLite = api;
 })(typeof window !== 'undefined' ? window : globalThis);
