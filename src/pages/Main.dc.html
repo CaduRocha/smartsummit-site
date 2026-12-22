@@ -121,6 +121,18 @@ html{scroll-behavior:smooth}
 @media (max-width:1023px){.terr-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.terr-box{grid-column:auto !important}.terr-box:first-child{grid-column:1/-1 !important}}
 @media (max-width:640px){.terr-grid{grid-template-columns:minmax(0,1fr) !important}.terr-box{min-height:240px !important}}
 @media (prefers-reduced-motion:reduce){.terr-box::before{animation:none}.terr-box,.terr-glow{transition:none}.terr-box:hover{transform:none}}
+/* território: carrossel 3D em órbita (desktop). O JS posiciona cada card via transform. */
+@media (min-width:1024px){
+  .terr-grid.is-orbit{display:block !important;position:relative;height:470px;margin:0 !important;padding:0 !important}
+  .terr-grid.is-orbit>.terr-box{position:absolute !important;left:50%;top:20px;width:min(470px,46%);height:410px;min-height:0 !important;grid-column:auto !important;cursor:pointer;will-change:transform,opacity;transition:border-color .4s !important;transform-origin:50% 50%}
+  .terr-grid.is-orbit>.terr-box:hover{transform:none}
+  .terr-grid.is-orbit>.terr-box:not(.is-front){user-select:none}
+  .terr-grid.is-orbit>.terr-box:not(.is-front)>*{pointer-events:none}
+  .terr-grid.is-orbit>.terr-box.is-front{cursor:default;border-color:rgba(64,193,172,.55) !important}
+  .terr-grid.is-orbit>.terr-box.is-front .terr-line{transform:scaleX(1)}
+  .terr-grid.is-orbit>.terr-box:not(.is-front):focus-visible{outline:2px solid #40c1ac;outline-offset:2px}
+}
+@media (prefers-reduced-motion:reduce){.terr-grid.is-orbit>.terr-box{transition:none !important}}
 .terr-gridbg{position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(64,193,172,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(64,193,172,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%)}
 .terr-stat,.terr-glowtxt{text-shadow:0 0 28px rgba(64,193,172,.45)}
 .hud{position:absolute;width:18px;height:18px;z-index:4;pointer-events:none;border-color:#40c1ac;border-style:solid;opacity:.8;transition:width .4s cubic-bezier(.16,1,.3,1),height .4s cubic-bezier(.16,1,.3,1)}.hud.tl{left:0;top:0;border-width:2px 0 0 2px}.hud.br{right:0;bottom:0;border-width:0 2px 2px 0}
@@ -523,7 +535,7 @@ html{scroll-behavior:smooth}
         </div>
       </div>
 
-      <ul class="terr-grid rail" data-rail="terr" ref="{{setRail}}" aria-roledescription="carrossel" aria-label="Territórios" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none">
+      <ul class="terr-grid rail" data-rail="terr" ref="{{setTerr}}" aria-roledescription="carrossel" aria-label="Territórios" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none">
         <sc-for list="{{terrs}}" as="t" hint-placeholder-count="5">
           <li class="terr-box" style="position: relative; grid-column: span {{t.span}}; display: flex; min-height: 420px; overflow: hidden; isolation: isolate; border: 1px solid rgba(255,255,255,.15); background: rgba(255,255,255,.07); backdrop-filter: blur(24px); box-shadow: inset 0 1px 0 rgba(255,255,255,.25); --d: {{t.delay}}; --c: {{t.color}}">
             <svg viewBox="0 0 154 154" aria-hidden="true" style="position: absolute; right: -24px; top: 72px; width: 112px; height: 112px; opacity: .35; overflow: visible; pointer-events: none"><circle class="alvo-rip" cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="2"></circle><circle class="alvo-rip r2" cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="2"></circle><circle class="alvo-rip r3" cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="2"></circle><circle cx="77" cy="77" r="60" fill="none" stroke="#40c1ac" stroke-width="34"></circle></svg>
@@ -1027,6 +1039,79 @@ class Component extends DCLogic {
       el.__rail = { sync };
       sync();
     };
+    // Territórios (desktop ≥1024px): cards numa órbita 3D. 1 na frente, os demais atrás;
+    // passar o mouse (ou focar/clicar/setas) num card de trás o traz para a frente girando o anel.
+    // No mobile/tablet volta ao grid/swipe normal (setRail).
+    this.setTerr = (el) => {
+      if (!el || typeof window === 'undefined') return;
+      this.setRail(el);
+      if (el.__orbit) { el.__orbit.items(); return; }
+      const mq = window.matchMedia('(min-width: 1024px)');
+      let cards = [], n = 0, pos = 0, target = 0, raf = 0, hoverT = 0, lockUntil = 0;
+      const wrap = (v) => ((v % n) + n) % n;
+      const getCards = () => Array.from(el.children).filter((c) => c.classList.contains('terr-box'));
+      const render = () => {
+        const w = el.clientWidth;
+        const rx = w * 0.38, rz = 1100;
+        cards.forEach((c, i) => {
+          let a = i - pos;
+          a = a - n * Math.round(a / n);               // [-n/2, n/2]
+          const th = a * 2 * Math.PI / n;
+          const s = Math.sin(th), co = Math.cos(th);
+          const depth = (1 - co) / 2;                   // 0 frente → 1 fundo
+          const x = s * rx, z = -(1 - co) * rz * 0.5;
+          const sc = 1 - depth * 0.32;
+          c.style.transform = 'translateX(-50%) translate3d(' + x.toFixed(1) + 'px,' + (-depth * 26).toFixed(1) + 'px,0) perspective(1400px) translateZ(' + z.toFixed(1) + 'px) rotateY(' + (-s * 40).toFixed(1) + 'deg) scale(' + sc.toFixed(3) + ')';
+          c.style.zIndex = String(Math.round((co + 1) * 100));
+          c.style.opacity = String((1 - depth * 0.5).toFixed(3));
+          c.style.filter = 'brightness(' + (1 - depth * 0.45).toFixed(3) + ')';
+          const front = Math.abs(a) < 0.5;
+          c.classList.toggle('is-front', front);
+          c.setAttribute('aria-current', front ? 'true' : 'false');
+          c.tabIndex = front ? -1 : 0;
+        });
+      };
+      const loop = () => {
+        raf = 0;
+        // caminho mais curto no anel
+        let d = target - pos; d = d - n * Math.round(d / n);
+        if (this.reduced() || Math.abs(d) < 0.002) { pos = wrap(target); render(); lockUntil = performance.now() + 350; return; }
+        pos = wrap(pos + d * 0.12);
+        render();
+        raf = requestAnimationFrame(loop);
+      };
+      const go = (i) => { target = wrap(i); lockUntil = Infinity; if (!raf) raf = requestAnimationFrame(loop); };
+      const frontIdx = () => wrap(Math.round(target));
+      const enable = () => {
+        cards = getCards(); n = cards.length;
+        if (n < 2) return;
+        el.classList.add('is-orbit');
+        cards.forEach((c, i) => {
+          if (c.__orbit) return;
+          c.__orbit = true;
+          c.addEventListener('mouseenter', () => { if (!mq.matches || i === frontIdx()) return; clearTimeout(hoverT); hoverT = setTimeout(() => { if (performance.now() >= lockUntil && i !== frontIdx()) go(i); }, 90); });
+          c.addEventListener('mouseleave', () => clearTimeout(hoverT));
+          c.addEventListener('click', () => { if (mq.matches && i !== frontIdx()) go(i); });
+          c.addEventListener('focus', () => { if (mq.matches && i !== frontIdx()) go(i); });
+        });
+        render();
+      };
+      const disable = () => {
+        cancelAnimationFrame(raf); raf = 0;
+        el.classList.remove('is-orbit');
+        cards.forEach((c) => { ['transform', 'zIndex', 'opacity', 'filter'].forEach((p) => { c.style[p] = ''; }); c.classList.remove('is-front'); c.removeAttribute('aria-current'); c.removeAttribute('tabindex'); });
+      };
+      const apply = () => { if (mq.matches) enable(); else disable(); };
+      el.addEventListener('keydown', (e) => {
+        if (!mq.matches) return;
+        if (e.key === 'ArrowRight') { go(frontIdx() + 1); e.preventDefault(); }
+        else if (e.key === 'ArrowLeft') { go(frontIdx() - 1); e.preventDefault(); }
+      });
+      window.addEventListener('resize', () => { if (mq.matches) render(); });
+      if (mq.addEventListener) mq.addEventListener('change', apply);
+      el.__orbit = { items: () => { if (mq.matches && getCards().length !== n) { cards = getCards(); n = cards.length; } } };
+      apply();
+    };
   }
   reduced() {
     return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1478,6 +1563,7 @@ class Component extends DCLogic {
         { value: fmt(5500) + 'm²', label: 'de estrutura' },
       ],
       setRail: this.setRail,
+      setTerr: this.setTerr,
       setAbout: (el) => { if (el && el !== this.about) { this.about = el; this.parallax(); } },
       setMetrics: (el) => { if (el && el !== this.metricsEl) { this.metricsEl = el; this.watchMetrics(); } },
       isCount: phase === 'count', isLogo: phase === 'logo', isInfo: phase === 'info', notInfo: phase !== 'info',
